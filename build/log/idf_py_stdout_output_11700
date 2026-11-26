@@ -1,0 +1,234 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a5b2
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=cc104h (835844) map[0m
+[0;32mI (228) esp_image: segment 1: paddr=000dc12c vaddr=3fc98100 size=03eech ( 16108) load[0m
+[0;32mI (232) esp_image: segment 2: paddr=000e0020 vaddr=42000020 size=a29ach (666028) map[0m
+[0;32mI (352) esp_image: segment 3: paddr=001829d4 vaddr=3fc9bfec size=02280h (  8832) load[0m
+[0;32mI (354) esp_image: segment 4: paddr=00184c5c vaddr=40374000 size=14018h ( 81944) load[0m
+[0;32mI (374) esp_image: segment 5: paddr=00198c7c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (383) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (389) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (389) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (389) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (391) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (395) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (400) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (404) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (409) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (414) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (418) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (423) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (427) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (432) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (435) esp_psram: Speed: 80MHz[0m
+[0;32mI (438) cpu_start: Multicore app[0m
+[0;32mI (874) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (882) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (883) cpu_start: Pro cpu start user code[0m
+[0;32mI (883) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (885) app_init: Application information:[0m
+[0;32mI (888) app_init: Project name:     my_first_esp32[0m
+[0;32mI (893) app_init: App version:      1[0m
+[0;32mI (896) app_init: Compile time:     Nov 25 2026 22:10:13[0m
+[0;32mI (901) app_init: ELF file SHA256:  787929f7d...[0m
+[0;32mI (906) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (909) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (913) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (917) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (921) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (927) heap_init: At 3FCAF918 len 00039DF8 (231 KiB): RAM[0m
+[0;32mI (933) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (938) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (943) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (948) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (956) spi_flash: detected chip: generic[0m
+[0;32mI (958) spi_flash: flash io: dio[0m
+[0;32mI (962) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (968) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (975) main_task: Started on CPU0[0m
+[0;32mI (975) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (985) main_task: Calling app_main()[0m
+[0;32mI (985) APP: Starting multi-sensor application[0m
+[0;32mI (995) BOARD: Board initialized[0m
+[0;32mI (995) APP: Scanning I2C bus[0m
+[0;32mI (995) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1005) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1025) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1025) DISPLAY: Initializing LCD[0m
+[0;32mI (1205) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1355) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1355) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1355) DISPLAY: Touch initialized[0m
+[0;32mI (1355) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1365) UI: Creating five LVGL screens[0m
+[0;32mI (1405) UI: UI initialization complete[0m
+[0;32mI (1405) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1405) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1405) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1405) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1405) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1415) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1415) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1425) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1425) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1425) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1435) APP: Audio task started[0m
+[0;32mI (1435) APP: GUI task started[0m
+[0;32mI (1435) MODEL_LOADER: The storage free size is 23040 KB[0m
+[0;32mI (1445) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1455) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1455) DIRECT_MN_TEST: Selected model: mn7_en[0m
+[0;32mI (1435) APP: Voice recognition started[0m
+[0;32mI (1495) APP: Application initialized successfully[0m
+[0;32mI (1495) main_task: Returned from app_main()[0m
+[1;31mE (1515) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1515) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1515) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1525) SPD2010: read_data(161): read data failed[0m
+[1;31mE (1565) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1565) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1565) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1565) SPD2010: read_data(161): read data failed[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2115) DIRECT_MN_TEST: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2175) DIRECT_MN_TEST: Five commands registered[0m
+[0;32mI (2175) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2175) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2185) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2185) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2195) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2195) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2205) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2215) DIRECT_MN_TEST: ================================[0m
+[0;32mI (2215) DIRECT_MN_TEST: DIRECT MULTINET TEST READY[0m
+[0;32mI (2225) DIRECT_MN_TEST: Microphone gain: 8[0m
+[0;32mI (2225) DIRECT_MN_TEST: Recording duration: 3 seconds[0m
+[0;32mI (2225) DIRECT_MN_TEST: Automatic VAD disabled[0m
+[0;32mI (2235) DIRECT_MN_TEST: AFE disabled[0m
+[0;32mI (2235) DIRECT_MN_TEST: Voice navigation disabled for testing[0m
+[0;32mI (2245) DIRECT_MN_TEST: ================================[0m
+[0;32mI (2245) DIRECT_MN_TEST: Next recording in 5 seconds[0m
+[0;32mI (7255) DIRECT_MN_TEST: Microphone initialized: 16000 Hz[0m
+[0;32mI (7255) DIRECT_MN_TEST: ================================[0m
+[0;32mI (7255) DIRECT_MN_TEST: RECORDING NOW - SAY ONE COMMAND[0m
+[0;32mI (7265) DIRECT_MN_TEST: ================================[0m
+[0;32mI (10275) DIRECT_MN_TEST: Recording completed[0m
+[0;32mI (10275) DIRECT_MN_TEST: Samples: 48000[0m
+[0;32mI (10275) DIRECT_MN_TEST: Recording time: 3.01 seconds[0m
+[0;32mI (10275) DIRECT_MN_TEST: Average amplitude: 1279[0m
+[0;32mI (10275) DIRECT_MN_TEST: Peak amplitude: 32767[0m
+[0;32mI (10285) DIRECT_MN_TEST: Clipped samples: 16[0m
+[0;32mI (10285) DIRECT_MN_TEST: ================================[0m
+[0;32mI (10295) DIRECT_MN_TEST: DIRECT MULTINET PROCESSING[0m
+[0;32mI (10295) DIRECT_MN_TEST: AFE and VAD bypassed[0m
+[0;32mI (10295) DIRECT_MN_TEST: ================================[0m
+[0;32mI (12575) DIRECT_MN_TEST: ================================[0m
+[0;32mI (12575) DIRECT_MN_TEST: COMMAND DETECTED[0m
+[0;32mI (12575) DIRECT_MN_TEST: Command ID: 1[0m
+[0;32mI (12585) DIRECT_MN_TEST: Command name: START[0m
+[0;32mI (12585) DIRECT_MN_TEST: Confidence: 0.190[0m
+[0;32mI (12585) DIRECT_MN_TEST: ================================[0m
+[0;32mI (12595) DIRECT_MN_TEST: Processing time: 2.31 seconds[0m
+[0;32mI (12595) DIRECT_MN_TEST: Next recording in 5 seconds[0m
+[0;32mI (17605) DIRECT_MN_TEST: Microphone initialized: 16000 Hz[0m
+[0;32mI (17605) DIRECT_MN_TEST: ================================[0m
+[0;32mI (17605) DIRECT_MN_TEST: RECORDING NOW - SAY ONE COMMAND[0m
+[0;32mI (17615) DIRECT_MN_TEST: ================================[0m
+[0;32mI (20355) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (20355) APP: State change: 0 -> 1[0m
+[0;32mI (20355) APP: Speaker active[0m
+[0;32mI (20355) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (20355) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (20355) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;33mW (20365) DIRECT_MN_TEST: Recording failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (20375) DIRECT_MN_TEST: Next recording in 5 seconds[0m
+[0;32mI (21135) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (21545) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (21945) APP: Speaker finished; microphone enabled[0m
+[0;32mI (25375) DIRECT_MN_TEST: Microphone initialized: 16000 Hz[0m
+[0;32mI (25375) DIRECT_MN_TEST: ================================[0m
+[0;32mI (25375) DIRECT_MN_TEST: RECORDING NOW - SAY ONE COMMAND[0m
+[0;32mI (25385) DIRECT_MN_TEST: ================================[0m
+[0;32mI (28395) DIRECT_MN_TEST: Recording completed[0m
+[0;32mI (28395) DIRECT_MN_TEST: Samples: 48000[0m
+[0;32mI (28395) DIRECT_MN_TEST: Recording time: 3.01 seconds[0m
+[0;32mI (28395) DIRECT_MN_TEST: Average amplitude: 2901[0m
+[0;32mI (28395) DIRECT_MN_TEST: Peak amplitude: 32768[0m
+[0;32mI (28405) DIRECT_MN_TEST: Clipped samples: 69[0m
+[0;32mI (28405) DIRECT_MN_TEST: ================================[0m
+[0;32mI (28415) DIRECT_MN_TEST: DIRECT MULTINET PROCESSING[0m
+[0;32mI (28415) DIRECT_MN_TEST: AFE and VAD bypassed[0m
+[0;32mI (28415) DIRECT_MN_TEST: ================================[0m
+[0;32mI (31105) DIRECT_MN_TEST: ================================[0m
+[0;32mI (31105) DIRECT_MN_TEST: COMMAND DETECTED[0m
+[0;32mI (31105) DIRECT_MN_TEST: Command ID: 2[0m
+[0;32mI (31105) DIRECT_MN_TEST: Command name: OPEN QMI[0m
+[0;32mI (31105) DIRECT_MN_TEST: Confidence: 0.151[0m
+[0;32mI (31115) DIRECT_MN_TEST: ================================[0m
+[0;32mI (31115) DIRECT_MN_TEST: Processing time: 2.71 seconds[0m
+[0;32mI (31125) DIRECT_MN_TEST: Next recording in 5 seconds[0m
+[0;32mI (31145) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (31145) APP: State change: 1 -> 2[0m
+[0;32mI (31145) APP: Speaker active[0m
+[0;32mI (31145) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (31145) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (31155) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (32525) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (32935) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (33335) APP: Speaker finished; microphone enabled[0m
+[0;32mI (34415) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (34415) APP: State change: 2 -> 1[0m
+[0;32mI (35185) APP: TOUCHSCREEN EVENT: 3[0m
+[0;32mI (35185) APP: State change: 1 -> 4[0m
+[0;32mI (35185) APP: Speaker active[0m
+[0;32mI (35185) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (35185) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (35195) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (36125) DIRECT_MN_TEST: Next recording in 5 seconds[0m
+[0;32mI (36405) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (36725) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (36725) APP: State change: 4 -> 1[0m
+[0;32mI (36805) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (37205) APP: Speaker finished; microphone enabled[0m
+[0;32mI (41125) DIRECT_MN_TEST: Microphone initialized: 16000 Hz[0m
+[0;32mI (41125) DIRECT_MN_TEST: ================================[0m
+[0;32mI (41125) DIRECT_MN_TEST: RECORDING NOW - SAY ONE COMMAND[0m
+[0;32mI (41135) DIRECT_MN_TEST: ================================[0m
+[0;32mI (44145) DIRECT_MN_TEST: Recording completed[0m
+[0;32mI (44145) DIRECT_MN_TEST: Samples: 48000[0m
+[0;32mI (44145) DIRECT_MN_TEST: Recording time: 3.01 seconds[0m
+[0;32mI (44145) DIRECT_MN_TEST: Average amplitude: 1072[0m
+[0;32mI (44145) DIRECT_MN_TEST: Peak amplitude: 11584[0m
+[0;32mI (44155) DIRECT_MN_TEST: Clipped samples: 0[0m
+[0;32mI (44155) DIRECT_MN_TEST: ================================[0m
+[0;32mI (44165) DIRECT_MN_TEST: DIRECT MULTINET PROCESSING[0m
+[0;32mI (44165) DIRECT_MN_TEST: AFE and VAD bypassed[0m
+[0;32mI (44165) DIRECT_MN_TEST: ================================[0m

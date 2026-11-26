@@ -1,0 +1,490 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037998e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 12 2026 13:43:29[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (65) esp_image: segment 0: paddr=00010020 vaddr=3c070020 size=152a0h ( 86688) map[0m
+[0;32mI (87) esp_image: segment 1: paddr=000252c8 vaddr=3fc95b00 size=0386ch ( 14444) load[0m
+[0;32mI (91) esp_image: segment 2: paddr=00028b3c vaddr=40374000 size=074dch ( 29916) load[0m
+[0;32mI (98) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=63740h (407360) map[0m
+[0;32mI (172) esp_image: segment 4: paddr=00093768 vaddr=4037b4dc size=0a604h ( 42500) load[0m
+[0;32mI (182) esp_image: segment 5: paddr=0009dd74 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (189) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (195) cpu_start: Multicore app[0m
+[0;32mI (203) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (204) cpu_start: Pro cpu start user code[0m
+[0;32mI (204) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     my_first_esp32[0m
+[0;32mI (214) app_init: App version:      1[0m
+[0;32mI (217) app_init: Compile time:     Nov 12 2026 13:10:57[0m
+[0;32mI (222) app_init: ELF file SHA256:  dff4b8ad5...[0m
+[0;32mI (227) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (231) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (234) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (238) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (242) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (249) heap_init: At 3FCAA008 len 0003F708 (253 KiB): RAM[0m
+[0;32mI (254) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (259) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (264) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (271) spi_flash: detected chip: generic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;33mW (276) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (289) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (295) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (312) MAIN: ESP32 application starting[0m
+[0;32mI (312) APP: Application initialization started[0m
+[0;32mI (312) DISPLAY: Initializing LCD[0m
+[0;32mI (462) DISPLAY: LCD reset completed[0m
+[0;32mI (462) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (622) DISPLAY: LCD and LVGL initialized[0m
+[0;32mI (622) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (622) QMI8658: QMI8658 initialized successfully[0m
+[0;32mI (622) APP: QMI8658 initialized successfully[0m
+[0;32mI (632) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (632) APP: Application initialization completed[0m
+[0;32mI (642) main_task: Returned from app_main()[0m
+[0;32mI (732) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (832) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (932) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1032) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1132) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1232) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1332) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1432) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1532) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1632) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1732) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1832) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (1932) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2032) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2132) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2232) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2332) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2432) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2532) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2632) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2732) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2832) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (2932) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (3032) APP: X: -0.15 g | Y: -0.17 g | Z: -0.96 g[0m
+[0;32mI (3132) APP: X: -0.39 g | Y: -0.32 g | Z: -1.24 g[0m
+[0;32mI (3232) APP: X: -0.15 g | Y: -0.18 g | Z: -0.95 g[0m
+[0;32mI (3332) APP: X: -0.14 g | Y: -0.22 g | Z: -0.94 g[0m
+[0;32mI (3432) APP: X: -0.38 g | Y: -0.44 g | Z: -0.86 g[0m
+[0;32mI (3532) APP: X: -0.05 g | Y: -0.67 g | Z: -0.64 g[0m
+[0;32mI (3632) APP: X: 0.06 g | Y: -0.57 g | Z: -0.67 g[0m
+[0;32mI (3732) APP: X: 0.28 g | Y: -0.58 g | Z: -0.70 g[0m
+[0;32mI (3832) APP: X: 0.33 g | Y: -0.43 g | Z: -0.70 g[0m
+[0;32mI (3932) APP: X: 0.37 g | Y: -0.46 g | Z: -0.72 g[0m
+[0;32mI (4032) APP: X: 0.37 g | Y: -0.50 g | Z: -0.77 g[0m
+[0;32mI (4132) APP: X: 0.44 g | Y: -0.43 g | Z: -0.73 g[0m
+[0;32mI (4232) APP: X: 0.42 g | Y: -0.30 g | Z: -0.86 g[0m
+[0;32mI (4332) APP: X: 0.49 g | Y: -0.17 g | Z: -0.95 g[0m
+[0;32mI (4432) APP: X: 0.50 g | Y: -0.19 g | Z: -0.85 g[0m
+[0;32mI (4532) APP: X: 0.50 g | Y: -0.21 g | Z: -0.84 g[0m
+[0;32mI (4632) APP: X: 0.53 g | Y: -0.16 g | Z: -0.89 g[0m
+[0;32mI (4732) APP: X: 0.50 g | Y: -0.13 g | Z: -0.90 g[0m
+[0;32mI (4832) APP: X: 0.47 g | Y: -0.08 g | Z: -0.82 g[0m
+[0;32mI (4932) APP: X: 0.49 g | Y: -0.11 g | Z: -0.88 g[0m
+[0;32mI (5032) APP: X: 0.47 g | Y: -0.02 g | Z: -0.87 g[0m
+[0;32mI (5132) APP: X: 0.47 g | Y: 0.15 g | Z: -0.87 g[0m
+[0;32mI (5232) APP: X: 0.46 g | Y: 0.26 g | Z: -0.88 g[0m
+[0;32mI (5332) APP: X: 0.46 g | Y: 0.30 g | Z: -0.91 g[0m
+[0;32mI (5432) APP: X: 0.47 g | Y: 0.30 g | Z: -0.90 g[0m
+[0;32mI (5532) APP: X: 0.45 g | Y: 0.37 g | Z: -0.89 g[0m
+[0;32mI (5632) APP: X: 0.45 g | Y: 0.32 g | Z: -0.87 g[0m
+[0;32mI (5732) APP: X: 0.44 g | Y: 0.35 g | Z: -0.89 g[0m
+[0;32mI (5832) APP: X: 0.41 g | Y: 0.33 g | Z: -0.88 g[0m
+[0;32mI (5932) APP: X: 0.43 g | Y: 0.26 g | Z: -0.87 g[0m
+[0;32mI (6032) APP: X: 0.39 g | Y: 0.16 g | Z: -0.85 g[0m
+[0;32mI (6132) APP: X: 0.22 g | Y: 0.22 g | Z: -1.01 g[0m
+[0;32mI (6232) APP: X: 0.05 g | Y: 0.07 g | Z: -1.03 g[0m
+[0;32mI (6332) APP: X: 0.05 g | Y: 0.19 g | Z: -0.79 g[0m
+[0;32mI (6432) APP: X: -0.28 g | Y: -0.08 g | Z: -0.93 g[0m
+[0;32mI (6532) APP: X: -0.10 g | Y: 0.05 g | Z: -1.01 g[0m
+[0;32mI (6632) APP: X: -0.12 g | Y: 0.07 g | Z: -1.13 g[0m
+[0;32mI (6732) APP: X: -0.08 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (6832) APP: X: -0.08 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (6932) APP: X: -0.08 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (7032) APP: X: -0.08 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (7132) APP: X: -0.07 g | Y: 0.06 g | Z: -1.00 g[0m
+[0;32mI (7232) APP: X: -0.04 g | Y: 0.02 g | Z: -1.00 g[0m
+[0;32mI (7332) APP: X: -0.05 g | Y: 0.03 g | Z: -1.01 g[0m
+[0;32mI (7432) APP: X: -0.05 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (7532) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (7632) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (7732) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (7832) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (7932) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (8032) APP: X: -0.03 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (8132) APP: X: -0.03 g | Y: -0.01 g | Z: -1.00 g[0m
+[0;32mI (8232) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (8332) APP: X: -0.05 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (8432) APP: X: -0.04 g | Y: 0.03 g | Z: -1.00 g[0m
+I (8532) APP: X: -0.07 g | Y: 0.04 g | Z: -1.00 g
+[0;32mI (8632) APP: X: -0.06 g | Y: -0.08 g | Z: -0.89 g[0m
+[0;32mI (8732) APP: X: -0.05 g | Y: 0.11 g | Z: -1.09 g[0m
+[0;32mI (8832) APP: X: -0.06 g | Y: -0.38 g | Z: -0.91 g[0m
+[0;32mI (8932) APP: X: -0.19 g | Y: -0.51 g | Z: -1.02 g[0m
+[0;32mI (9032) APP: X: 0.01 g | Y: -0.90 g | Z: -0.26 g[0m
+[0;32mI (9132) APP: X: 0.12 g | Y: -0.69 g | Z: -0.23 g[0m
+[0;32mI (9232) APP: X: 0.34 g | Y: -0.85 g | Z: 0.14 g[0m
+[0;32mI (9332) APP: X: 0.30 g | Y: -0.74 g | Z: 0.29 g[0m
+[0;32mI (9432) APP: X: 0.34 g | Y: -0.57 g | Z: 0.69 g[0m
+[0;32mI (9532) APP: X: 0.36 g | Y: -0.39 g | Z: 0.81 g[0m
+[0;32mI (9632) APP: X: 0.36 g | Y: -0.36 g | Z: 1.03 g[0m
+[0;32mI (9732) APP: X: 0.35 g | Y: -0.39 g | Z: 1.17 g[0m
+[0;32mI (9832) APP: X: 0.41 g | Y: 0.00 g | Z: 1.08 g[0m
+[0;32mI (9932) APP: X: 0.41 g | Y: 0.04 g | Z: 0.89 g[0m
+[0;32mI (10032) APP: X: 0.41 g | Y: 0.09 g | Z: 0.98 g[0m
+[0;32mI (10132) APP: X: 0.36 g | Y: -0.06 g | Z: 1.01 g[0m
+[0;32mI (10232) APP: X: 0.37 g | Y: 0.22 g | Z: 0.95 g[0m
+[0;32mI (10332) APP: X: 0.32 g | Y: 0.19 g | Z: 0.92 g[0m
+[0;32mI (10432) APP: X: 0.30 g | Y: -0.08 g | Z: 0.87 g[0m
+[0;32mI (10532) APP: X: 0.28 g | Y: 0.21 g | Z: 0.79 g[0m
+[0;32mI (10632) APP: X: 0.31 g | Y: 0.06 g | Z: 0.92 g[0m
+[0;32mI (10732) APP: X: 0.34 g | Y: 0.05 g | Z: 0.72 g[0m
+[0;32mI (10832) APP: X: 0.36 g | Y: -0.01 g | Z: 0.79 g[0m
+[0;32mI (10932) APP: X: 0.35 g | Y: 0.10 g | Z: 0.89 g[0m
+[0;32mI (11032) APP: X: 0.34 g | Y: 0.08 g | Z: 0.91 g[0m
+[0;32mI (11132) APP: X: 0.34 g | Y: 0.06 g | Z: 0.95 g[0m
+[0;32mI (11232) APP: X: 0.31 g | Y: 0.09 g | Z: 0.92 g[0m
+[0;32mI (11332) APP: X: 0.31 g | Y: 0.08 g | Z: 0.91 g[0m
+[0;32mI (11432) APP: X: 0.30 g | Y: 0.08 g | Z: 0.88 g[0m
+[0;32mI (11532) APP: X: 0.28 g | Y: 0.13 g | Z: 0.96 g[0m
+[0;32mI (11632) APP: X: 0.27 g | Y: 0.13 g | Z: 0.94 g[0m
+[0;32mI (11732) APP: X: 0.27 g | Y: 0.12 g | Z: 1.03 g[0m
+[0;32mI (11832) APP: X: 0.26 g | Y: 0.13 g | Z: 0.95 g[0m
+[0;32mI (11932) APP: X: 0.26 g | Y: 0.21 g | Z: 0.91 g[0m
+[0;32mI (12032) APP: X: 0.27 g | Y: 0.21 g | Z: 0.97 g[0m
+[0;32mI (12132) APP: X: 0.27 g | Y: 0.22 g | Z: 0.98 g[0m
+[0;32mI (12232) APP: X: 0.26 g | Y: 0.20 g | Z: 0.92 g[0m
+[0;32mI (12332) APP: X: 0.26 g | Y: 0.22 g | Z: 0.96 g[0m
+[0;32mI (12432) APP: X: 0.27 g | Y: 0.15 g | Z: 0.96 g[0m
+[0;32mI (12532) APP: X: 0.27 g | Y: 0.19 g | Z: 0.98 g[0m
+[0;32mI (12632) APP: X: 0.27 g | Y: 0.20 g | Z: 0.93 g[0m
+[0;32mI (12732) APP: X: 0.27 g | Y: 0.23 g | Z: 0.93 g[0m
+[0;32mI (12832) APP: X: 0.27 g | Y: 0.25 g | Z: 0.98 g[0m
+I (12932) APP: X: 0.25 g | Y: 0.33 g | Z: 0.91 g
+[0;32mI (13032) APP: X: 0.26 g | Y: 0.33 g | Z: 0.94 g[0m
+[0;32mI (13132) APP: X: 0.27 g | Y: 0.34 g | Z: 0.93 g[0m
+[0;32mI (13232) APP: X: 0.25 g | Y: 0.36 g | Z: 0.93 g[0m
+[0;32mI (13332) APP: X: 0.25 g | Y: 0.31 g | Z: 1.01 g[0m
+[0;32mI (13432) APP: X: 0.25 g | Y: 0.29 g | Z: 0.93 g[0m
+[0;32mI (13532) APP: X: 0.25 g | Y: 0.18 g | Z: 1.00 g[0m
+[0;32mI (13632) APP: X: 0.25 g | Y: 0.20 g | Z: 0.92 g[0m
+[0;32mI (13732) APP: X: 0.26 g | Y: 0.17 g | Z: 0.93 g[0m
+[0;32mI (13832) APP: X: 0.26 g | Y: 0.20 g | Z: 0.93 g[0m
+[0;32mI (13932) APP: X: 0.26 g | Y: 0.11 g | Z: 0.87 g[0m
+[0;32mI (14032) APP: X: 0.26 g | Y: 0.12 g | Z: 0.97 g[0m
+[0;32mI (14132) APP: X: 0.26 g | Y: -0.08 g | Z: 0.96 g[0m
+[0;32mI (14232) APP: X: 0.27 g | Y: -0.12 g | Z: 0.96 g[0m
+[0;32mI (14332) APP: X: 0.28 g | Y: -0.48 g | Z: 0.74 g[0m
+[0;32mI (14432) APP: X: 0.31 g | Y: -0.67 g | Z: 0.53 g[0m
+[0;32mI (14532) APP: X: 0.32 g | Y: -0.84 g | Z: 0.33 g[0m
+[0;32mI (14632) APP: X: 0.31 g | Y: -0.91 g | Z: 0.21 g[0m
+[0;32mI (14732) APP: X: 0.33 g | Y: -0.85 g | Z: 0.09 g[0m
+[0;32mI (14832) APP: X: 0.37 g | Y: -0.84 g | Z: 0.03 g[0m
+[0;32mI (14932) APP: X: 0.33 g | Y: -0.82 g | Z: -0.12 g[0m
+[0;32mI (15032) APP: X: 0.38 g | Y: -0.98 g | Z: -0.18 g[0m
+[0;32mI (15132) APP: X: 0.33 g | Y: -1.06 g | Z: 0.00 g[0m
+[0;32mI (15232) APP: X: 0.27 g | Y: -0.86 g | Z: 0.06 g[0m
+[0;32mI (15332) APP: X: 0.28 g | Y: -0.94 g | Z: 0.16 g[0m
+[0;32mI (15432) APP: X: 0.25 g | Y: -0.85 g | Z: 0.15 g[0m
+[0;32mI (15532) APP: X: 0.25 g | Y: -0.91 g | Z: 0.14 g[0m
+[0;32mI (15632) APP: X: 0.26 g | Y: -0.86 g | Z: 0.11 g[0m
+[0;32mI (15732) APP: X: 0.26 g | Y: -0.86 g | Z: 0.14 g[0m
+[0;32mI (15832) APP: X: 0.25 g | Y: -0.92 g | Z: 0.12 g[0m
+[0;32mI (15932) APP: X: 0.25 g | Y: -0.87 g | Z: 0.12 g[0m
+[0;32mI (16032) APP: X: 0.24 g | Y: -0.81 g | Z: 0.07 g[0m
+[0;32mI (16132) APP: X: 0.23 g | Y: -0.88 g | Z: -0.09 g[0m
+[0;32mI (16232) APP: X: 0.30 g | Y: -0.57 g | Z: -0.43 g[0m
+[0;32mI (16332) APP: X: 0.20 g | Y: -0.58 g | Z: -0.43 g[0m
+[0;32mI (16432) APP: X: 0.15 g | Y: -0.57 g | Z: -0.72 g[0m
+[0;32mI (16532) APP: X: -0.04 g | Y: -0.91 g | Z: -0.35 g[0m
+[0;32mI (16632) APP: X: -0.05 g | Y: -0.83 g | Z: -0.48 g[0m
+[0;32mI (16732) APP: X: -0.11 g | Y: -0.75 g | Z: -0.64 g[0m
+I (16832) APP: X: -0.11 g | Y: -0.02 g | Z: -0.97 g
+[0;32mI (16932) APP: X: -0.08 g | Y: 0.01 g | Z: -0.99 g[0m
+[0;32mI (17032) APP: X: -0.09 g | Y: 0.07 g | Z: -1.00 g[0m
+[0;32mI (17132) APP: X: -0.14 g | Y: 0.08 g | Z: -0.99 g[0m
+[0;32mI (17232) APP: X: -0.06 g | Y: 0.17 g | Z: -1.10 g[0m
+[0;32mI (17332) APP: X: 0.29 g | Y: 0.18 g | Z: -0.91 g[0m
+[0;32mI (17432) APP: X: -0.09 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (17532) APP: X: -0.08 g | Y: 0.05 g | Z: -1.01 g[0m
+[0;32mI (17632) APP: X: -0.08 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (17732) APP: X: -0.08 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (17832) APP: X: -0.06 g | Y: 0.03 g | Z: -1.08 g[0m
+[0;32mI (17932) APP: X: -0.08 g | Y: 0.08 g | Z: -1.00 g[0m
+[0;32mI (18032) APP: X: -0.09 g | Y: 0.07 g | Z: -1.00 g[0m
+[0;32mI (18132) APP: X: -0.08 g | Y: 0.18 g | Z: -1.12 g[0m
+I (18232) APP: X: -0.08 g | Y: -0.06 g | Z: -1.02 g
+[0;32mI (18332) APP: X: -0.07 g | Y: -0.03 g | Z: -1.03 g[0m
+[0;32mI (18432) APP: X: -0.09 g | Y: -0.04 g | Z: -1.00 g[0m
+[0;32mI (18532) APP: X: -0.07 g | Y: -0.09 g | Z: -1.05 g[0m
+[0;32mI (18632) APP: X: -0.04 g | Y: -0.09 g | Z: -1.01 g[0m
+[0;32mI (18732) APP: X: -0.10 g | Y: -0.09 g | Z: -0.99 g[0m
+[0;32mI (18832) APP: X: -0.08 g | Y: -0.07 g | Z: -0.98 g[0m
+[0;32mI (18932) APP: X: -0.08 g | Y: -0.07 g | Z: -1.01 g[0m
+[0;32mI (19032) APP: X: -0.08 g | Y: -0.06 g | Z: -0.99 g[0m
+[0;32mI (19132) APP: X: -0.08 g | Y: -0.13 g | Z: -0.98 g[0m
+[0;32mI (19232) APP: X: -0.08 g | Y: -0.09 g | Z: -0.95 g[0m
+[0;32mI (19332) APP: X: -0.09 g | Y: -0.08 g | Z: -0.98 g[0m
+[0;32mI (19432) APP: X: -0.09 g | Y: -0.15 g | Z: -1.07 g[0m
+[0;32mI (19532) APP: X: -0.08 g | Y: -0.09 g | Z: -0.96 g[0m
+[0;32mI (19632) APP: X: -0.09 g | Y: -0.06 g | Z: -0.94 g[0m
+[0;32mI (19732) APP: X: -0.10 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (19832) APP: X: -0.12 g | Y: 0.07 g | Z: -1.00 g[0m
+[0;32mI (19932) APP: X: -0.14 g | Y: 0.15 g | Z: -1.00 g[0m
+[0;32mI (20032) APP: X: -0.07 g | Y: 0.08 g | Z: -0.90 g[0m
+[0;32mI (20132) APP: X: 0.01 g | Y: 0.26 g | Z: -1.03 g[0m
+[0;32mI (20232) APP: X: 0.15 g | Y: 0.21 g | Z: -0.84 g[0m
+[0;32mI (20332) APP: X: 0.07 g | Y: 0.45 g | Z: -0.93 g[0m
+[0;32mI (20432) APP: X: 0.11 g | Y: 0.57 g | Z: -0.90 g[0m
+[0;32mI (20532) APP: X: 0.11 g | Y: 0.56 g | Z: -0.68 g[0m
+[0;32mI (20632) APP: X: 0.20 g | Y: 0.85 g | Z: -0.76 g[0m
+[0;32mI (20732) APP: X: 0.20 g | Y: 0.95 g | Z: -0.77 g[0m
+[0;32mI (20832) APP: X: 0.19 g | Y: 0.79 g | Z: -0.61 g[0m
+[0;32mI (20932) APP: X: 0.20 g | Y: 0.79 g | Z: -0.66 g[0m
+[0;32mI (21032) APP: X: 0.19 g | Y: 0.89 g | Z: -0.77 g[0m
+[0;32mI (21132) APP: X: 0.20 g | Y: 0.82 g | Z: -0.56 g[0m
+[0;32mI (21232) APP: X: 0.19 g | Y: 0.80 g | Z: -0.59 g[0m
+[0;32mI (21332) APP: X: 0.17 g | Y: 0.84 g | Z: -0.60 g[0m
+[0;32mI (21432) APP: X: 0.17 g | Y: 0.86 g | Z: -0.56 g[0m
+[0;32mI (21532) APP: X: 0.19 g | Y: 0.76 g | Z: -0.65 g[0m
+[0;32mI (21632) APP: X: 0.19 g | Y: 0.87 g | Z: -0.57 g[0m
+[0;32mI (21732) APP: X: 0.17 g | Y: 0.91 g | Z: -0.61 g[0m
+[0;32mI (21832) APP: X: 0.18 g | Y: 0.87 g | Z: -0.55 g[0m
+[0;32mI (21932) APP: X: 0.16 g | Y: 0.92 g | Z: -0.56 g[0m
+[0;32mI (22032) APP: X: 0.15 g | Y: 0.96 g | Z: -0.50 g[0m
+[0;32mI (22132) APP: X: 0.15 g | Y: 0.93 g | Z: -0.48 g[0m
+[0;32mI (22232) APP: X: 0.14 g | Y: 1.01 g | Z: -0.49 g[0m
+[0;32mI (22332) APP: X: 0.15 g | Y: 0.97 g | Z: -0.49 g[0m
+[0;32mI (22432) APP: X: 0.15 g | Y: 0.94 g | Z: -0.43 g[0m
+[0;32mI (22532) APP: X: 0.14 g | Y: 0.94 g | Z: -0.42 g[0m
+
+***ERROR*** A stack overflow in task GUILabelTask has been detected.
+
+
+Backtrace: 0x4037b889:0x3fceba70 0x4037b851:0x3fceba90 0x4037c8f6:0x3fcebab0 0x4037db03:0x3fcebb30 0x4037c9bc:0x3fcebb50 0x4037c9b2:0xa5a5a5a5 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: dff4b8ad5
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b9d8
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 12 2026 13:43:29[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (35) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (64) esp_image: segment 0: paddr=00010020 vaddr=3c070020 size=152a0h ( 86688) map[0m
+[0;32mI (87) esp_image: segment 1: paddr=000252c8 vaddr=3fc95b00 size=0386ch ( 14444) load[0m
+[0;32mI (90) esp_image: segment 2: paddr=00028b3c vaddr=40374000 size=074dch ( 29916) load[0m
+[0;32mI (98) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=63740h (407360) map[0m
+[0;32mI (171) esp_image: segment 4: paddr=00093768 vaddr=4037b4dc size=0a604h ( 42500) load[0m
+[0;32mI (181) esp_image: segment 5: paddr=0009dd74 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (188) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (194) cpu_start: Multicore app[0m
+[0;32mI (203) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (204) cpu_start: Pro cpu start user code[0m
+[0;32mI (204) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (205) app_init: Application information:[0m
+[0;32mI (209) app_init: Project name:     my_first_esp32[0m
+[0;32mI (214) app_init: App version:      1[0m
+[0;32mI (217) app_init: Compile time:     Nov 12 2026 13:10:57[0m
+[0;32mI (222) app_init: ELF file SHA256:  dff4b8ad5...[0m
+[0;32mI (226) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (230) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (234) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (238) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (242) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (248) heap_init: At 3FCAA008 len 0003F708 (253 KiB): RAM[0m
+[0;32mI (253) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (258) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (264) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (270) spi_flash: detected chip: generic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;33mW (276) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (288) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (294) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (301) main_task: Started on CPU0[0m
+[0;32mI (301) main_task: Calling app_main()[0m
+[0;32mI (311) MAIN: ESP32 application starting[0m
+[0;32mI (311) APP: Application initialization started[0m
+[0;32mI (311) DISPLAY: Initializing LCD[0m
+[0;32mI (461) DISPLAY: LCD reset completed[0m
+[0;32mI (461) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (621) DISPLAY: LCD and LVGL initialized[0m
+[0;32mI (621) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (621) QMI8658: QMI8658 initialized successfully[0m
+[0;32mI (621) APP: QMI8658 initialized successfully[0m
+[0;32mI (631) APP: X: 0.13 g | Y: 1.06 g | Z: -0.36 g[0m
+[0;32mI (631) APP: Application initialization completed[0m
+[0;32mI (641) main_task: Returned from app_main()[0m
+[0;32mI (731) APP: X: 0.14 g | Y: 0.99 g | Z: -0.38 g[0m
+[0;32mI (831) APP: X: 0.14 g | Y: 0.99 g | Z: -0.41 g[0m
+[0;32mI (931) APP: X: 0.12 g | Y: 0.99 g | Z: -0.47 g[0m
+[0;32mI (1031) APP: X: 0.11 g | Y: 0.92 g | Z: -0.64 g[0m
+[0;32mI (1131) APP: X: 0.11 g | Y: 0.82 g | Z: -0.64 g[0m
+[0;32mI (1231) APP: X: 0.10 g | Y: 0.74 g | Z: -0.75 g[0m
+[0;32mI (1331) APP: X: 0.10 g | Y: 0.65 g | Z: -0.83 g[0m
+[0;32mI (1431) APP: X: 0.09 g | Y: 0.56 g | Z: -0.90 g[0m
+[0;32mI (1531) APP: X: 0.08 g | Y: 0.42 g | Z: -0.96 g[0m
+[0;32mI (1631) APP: X: 0.11 g | Y: 0.19 g | Z: -0.92 g[0m
+[0;32mI (1731) APP: X: 0.12 g | Y: 0.03 g | Z: -0.96 g[0m
+[0;32mI (1831) APP: X: 0.12 g | Y: -0.22 g | Z: -0.94 g[0m
+[0;32mI (1931) APP: X: 0.12 g | Y: -0.33 g | Z: -0.93 g[0m
+[0;32mI (2031) APP: X: 0.14 g | Y: -0.47 g | Z: -0.84 g[0m
+[0;32mI (2131) APP: X: 0.12 g | Y: -0.52 g | Z: -0.77 g[0m
+[0;32mI (2231) APP: X: 0.15 g | Y: -0.60 g | Z: -0.70 g[0m
+[0;32mI (2331) APP: X: 0.14 g | Y: -0.64 g | Z: -0.70 g[0m
+[0;32mI (2431) APP: X: 0.13 g | Y: -0.73 g | Z: -0.55 g[0m
+[0;32mI (2531) APP: X: 0.14 g | Y: -0.79 g | Z: -0.49 g[0m
+[0;32mI (2631) APP: X: 0.17 g | Y: -0.81 g | Z: -0.39 g[0m
+[0;32mI (2731) APP: X: 0.17 g | Y: -0.84 g | Z: -0.32 g[0m
+[0;32mI (2831) APP: X: 0.17 g | Y: -0.84 g | Z: -0.32 g[0m
+[0;32mI (2931) APP: X: 0.15 g | Y: -0.85 g | Z: -0.32 g[0m
+[0;32mI (3031) APP: X: 0.16 g | Y: -0.90 g | Z: -0.31 g[0m
+[0;32mI (3131) APP: X: 0.20 g | Y: -0.84 g | Z: -0.24 g[0m
+[0;32mI (3231) APP: X: 0.22 g | Y: -0.82 g | Z: -0.29 g[0m
+[0;32mI (3331) APP: X: 0.22 g | Y: -0.84 g | Z: -0.29 g[0m
+[0;32mI (3431) APP: X: 0.22 g | Y: -0.85 g | Z: -0.29 g[0m
+[0;32mI (3531) APP: X: 0.22 g | Y: -0.86 g | Z: -0.33 g[0m
+[0;32mI (3631) APP: X: 0.25 g | Y: -0.72 g | Z: -0.42 g[0m
+[0;32mI (3731) APP: X: 0.22 g | Y: -0.68 g | Z: -0.55 g[0m
+[0;32mI (3831) APP: X: 0.22 g | Y: -0.71 g | Z: -0.59 g[0m
+[0;32mI (3931) APP: X: 0.23 g | Y: -0.70 g | Z: -0.61 g[0m
+[0;32mI (4031) APP: X: 0.25 g | Y: -0.69 g | Z: -0.65 g[0m
+[0;32mI (4131) APP: X: 0.26 g | Y: -0.67 g | Z: -0.65 g[0m
+[0;32mI (4231) APP: X: 0.28 g | Y: -0.65 g | Z: -0.65 g[0m
+[0;32mI (4331) APP: X: 0.29 g | Y: -0.57 g | Z: -0.64 g[0m
+[0;32mI (4431) APP: X: 0.30 g | Y: -0.55 g | Z: -0.67 g[0m
+[0;32mI (4531) APP: X: 0.29 g | Y: -0.59 g | Z: -0.70 g[0m
+[0;32mI (4631) APP: X: 0.29 g | Y: -0.56 g | Z: -0.72 g[0m
+[0;32mI (4731) APP: X: 0.29 g | Y: -0.55 g | Z: -0.74 g[0m
+[0;32mI (4831) APP: X: 0.29 g | Y: -0.52 g | Z: -0.72 g[0m
+[0;32mI (4931) APP: X: 0.29 g | Y: -0.52 g | Z: -0.73 g[0m
+[0;32mI (5031) APP: X: 0.28 g | Y: -0.53 g | Z: -0.74 g[0m
+[0;32mI (5131) APP: X: 0.29 g | Y: -0.55 g | Z: -0.76 g[0m
+[0;32mI (5231) APP: X: 0.29 g | Y: -0.56 g | Z: -0.74 g[0m
+[0;32mI (5331) APP: X: 0.28 g | Y: -0.55 g | Z: -0.73 g[0m
+[0;32mI (5431) APP: X: 0.27 g | Y: -0.54 g | Z: -0.72 g[0m
+[0;32mI (5531) APP: X: 0.27 g | Y: -0.51 g | Z: -0.73 g[0m
+[0;32mI (5631) APP: X: 0.27 g | Y: -0.53 g | Z: -0.74 g[0m
+[0;32mI (5731) APP: X: 0.27 g | Y: -0.55 g | Z: -0.73 g[0m
+[0;32mI (5831) APP: X: 0.27 g | Y: -0.52 g | Z: -0.75 g[0m
+[0;32mI (5931) APP: X: 0.27 g | Y: -0.53 g | Z: -0.74 g[0m
+[0;32mI (6031) APP: X: 0.27 g | Y: -0.49 g | Z: -0.78 g[0m
+[0;32mI (6131) APP: X: 0.27 g | Y: -0.50 g | Z: -0.78 g[0m
+[0;32mI (6231) APP: X: 0.27 g | Y: -0.53 g | Z: -0.75 g[0m
+[0;32mI (6331) APP: X: 0.27 g | Y: -0.54 g | Z: -0.74 g[0m
+[0;32mI (6431) APP: X: 0.27 g | Y: -0.52 g | Z: -0.73 g[0m
+[0;32mI (6531) APP: X: 0.27 g | Y: -0.50 g | Z: -0.77 g[0m
+[0;32mI (6631) APP: X: 0.27 g | Y: -0.50 g | Z: -0.76 g[0m
+[0;32mI (6731) APP: X: 0.27 g | Y: -0.52 g | Z: -0.75 g[0m
+[0;32mI (6831) APP: X: 0.27 g | Y: -0.56 g | Z: -0.73 g[0m
+[0;32mI (6931) APP: X: 0.27 g | Y: -0.53 g | Z: -0.74 g[0m
+[0;32mI (7031) APP: X: 0.27 g | Y: -0.53 g | Z: -0.74 g[0m
+[0;32mI (7131) APP: X: 0.27 g | Y: -0.56 g | Z: -0.73 g[0m
+[0;32mI (7231) APP: X: 0.28 g | Y: -0.55 g | Z: -0.73 g[0m
+[0;32mI (7331) APP: X: 0.27 g | Y: -0.49 g | Z: -0.75 g[0m
+[0;32mI (7431) APP: X: 0.27 g | Y: -0.53 g | Z: -0.77 g[0m
+[0;32mI (7531) APP: X: 0.27 g | Y: -0.51 g | Z: -0.75 g[0m
+[0;32mI (7631) APP: X: 0.27 g | Y: -0.49 g | Z: -0.72 g[0m
+[0;32mI (7731) APP: X: 0.27 g | Y: -0.50 g | Z: -0.76 g[0m
+[0;32mI (7831) APP: X: 0.27 g | Y: -0.50 g | Z: -0.79 g[0m
+[0;32mI (7931) APP: X: 0.27 g | Y: -0.50 g | Z: -0.75 g[0m
+I (8031) APP: X: 0.27 g | Y: -0.52 g | Z: -0.75 g
+[0;32mI (8131) APP: X: 0.27 g | Y: -0.53 g | Z: -0.77 g[0m
+[0;32mI (8231) APP: X: 0.28 g | Y: -0.49 g | Z: -0.74 g[0m
+[0;32mI (8331) APP: X: 0.27 g | Y: -0.54 g | Z: -0.78 g[0m
+[0;32mI (8431) APP: X: 0.27 g | Y: -0.54 g | Z: -0.73 g[0m
+[0;32mI (8531) APP: X: 0.27 g | Y: -0.51 g | Z: -0.76 g[0m
+[0;32mI (8631) APP: X: 0.27 g | Y: -0.53 g | Z: -0.77 g[0m
+[0;32mI (8731) APP: X: 0.27 g | Y: -0.50 g | Z: -0.77 g[0m
+[0;32mI (8831) APP: X: 0.27 g | Y: -0.49 g | Z: -0.77 g[0m
+[0;32mI (8931) APP: X: 0.27 g | Y: -0.46 g | Z: -0.76 g[0m
+[0;32mI (9031) APP: X: 0.28 g | Y: -0.42 g | Z: -0.76 g[0m
+[0;32mI (9131) APP: X: 0.28 g | Y: -0.48 g | Z: -0.83 g[0m
+[0;32mI (9231) APP: X: 0.25 g | Y: -0.41 g | Z: -0.89 g[0m
+[0;32mI (9331) APP: X: 0.25 g | Y: -0.31 g | Z: -0.95 g[0m
+[0;32mI (9431) APP: X: 0.23 g | Y: -0.08 g | Z: -0.92 g[0m
+[0;32mI (9531) APP: X: 0.25 g | Y: -0.08 g | Z: -1.00 g[0m
+[0;32mI (9631) APP: X: 0.24 g | Y: 0.09 g | Z: -0.98 g[0m
+[0;32mI (9731) APP: X: 0.23 g | Y: 0.16 g | Z: -1.00 g[0m
+[0;32mI (9831) APP: X: 0.27 g | Y: 0.24 g | Z: -1.03 g[0m
+[0;32mI (9931) APP: X: 0.18 g | Y: 0.06 g | Z: -1.15 g[0m
+[0;32mI (10031) APP: X: 0.31 g | Y: 0.05 g | Z: -0.92 g[0m
+[0;32mI (10131) APP: X: 0.25 g | Y: -0.05 g | Z: -0.65 g[0m
+[0;32mI (10231) APP: X: 0.18 g | Y: 0.29 g | Z: -1.09 g[0m
+[0;32mI (10331) APP: X: 0.11 g | Y: 0.25 g | Z: -1.19 g[0m
+[0;32mI (10431) APP: X: 0.19 g | Y: 0.39 g | Z: -0.81 g[0m
+[0;32mI (10531) APP: X: 0.05 g | Y: 0.48 g | Z: -0.82 g[0m
+[0;32mI (10631) APP: X: -0.09 g | Y: 0.38 g | Z: -0.95 g[0m
+[0;32mI (10731) APP: X: -0.09 g | Y: 0.04 g | Z: -1.11 g[0m
+I (10831) APP: X: -0.10 g | Y: -0.03 g | Z: -0.81 g
+[0;32mI (10931) APP: X: -0.10 g | Y: -0.14 g | Z: -0.90 g[0m
+[0;32mI (11031) APP: X: -0.14 g | Y: 0.08 g | Z: -0.98 g[0m
+[0;32mI (11131) APP: X: -0.13 g | Y: 0.09 g | Z: -1.00 g[0m
+[0;32mI (11231) APP: X: -0.12 g | Y: 0.11 g | Z: -0.94 g[0m
+[0;32mI (11331) APP: X: -0.08 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (11431) APP: X: -0.07 g | Y: 0.06 g | Z: -1.01 g[0m
+[0;32mI (11531) APP: X: -0.08 g | Y: 0.07 g | Z: -1.00 g[0m
+[0;32mI (11631) APP: X: -0.06 g | Y: 0.04 g | Z: -0.99 g[0m
+[0;32mI (11731) APP: X: -0.04 g | Y: 0.06 g | Z: -1.01 g[0m
+[0;32mI (11831) APP: X: -0.10 g | Y: 0.07 g | Z: -1.00 g[0m
+[0;32mI (11931) APP: X: -0.07 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (12031) APP: X: -0.06 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (12131) APP: X: -0.05 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (12231) APP: X: -0.04 g | Y: 0.06 g | Z: -1.00 g[0m
+[0;32mI (12331) APP: X: -0.12 g | Y: 0.09 g | Z: -1.01 g[0m
+[0;32mI (12431) APP: X: -0.07 g | Y: 0.04 g | Z: -0.95 g[0m
+[0;32mI (12531) APP: X: -0.02 g | Y: 0.03 g | Z: -1.00 g[0m
+[0;32mI (12631) APP: X: -0.06 g | Y: 0.05 g | Z: -1.01 g[0m
+[0;32mI (12731) APP: X: -0.06 g | Y: 0.04 g | Z: -0.99 g[0m
+[0;32mI (12831) APP: X: -0.06 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (12931) APP: X: -0.06 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (13031) APP: X: -0.07 g | Y: 0.04 g | Z: -1.00 g[0m
+[0;32mI (13131) APP: X: -0.07 g | Y: 0.04 g | Z: -1.01 g[0m
+[0;32mI (13231) APP: X: -0.06 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (13331) APP: X: -0.06 g | Y: 0.05 g | Z: -1.00 g[0m
+[0;32mI (13431) APP: X: -0.06 g | Y: 0.05 g | Z: -1.00 g[0m

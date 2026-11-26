@@ -1,0 +1,282 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037998e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 12 2026 13:43:29[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (65) esp_image: segment 0: paddr=00010020 vaddr=3c070020 size=15378h ( 86904) map[0m
+[0;32mI (88) esp_image: segment 1: paddr=000253a0 vaddr=3fc95b00 size=0386ch ( 14444) load[0m
+[0;32mI (91) esp_image: segment 2: paddr=00028c14 vaddr=40374000 size=07404h ( 29700) load[0m
+[0;32mI (98) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=638f8h (407800) map[0m
+[0;32mI (172) esp_image: segment 4: paddr=00093920 vaddr=4037b404 size=0a6dch ( 42716) load[0m
+[0;32mI (182) esp_image: segment 5: paddr=0009e004 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (189) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (195) cpu_start: Multicore app[0m
+[0;32mI (204) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (204) cpu_start: Pro cpu start user code[0m
+[0;32mI (204) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     my_first_esp32[0m
+[0;32mI (214) app_init: App version:      1[0m
+[0;32mI (218) app_init: Compile time:     Nov 12 2026 13:10:57[0m
+[0;32mI (223) app_init: ELF file SHA256:  f536c07fa...[0m
+[0;32mI (227) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (231) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (235) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (239) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (242) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (249) heap_init: At 3FCAA008 len 0003F708 (253 KiB): RAM[0m
+[0;32mI (254) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (259) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (264) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (271) spi_flash: detected chip: generic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;33mW (276) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (289) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (295) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (312) MY_FIRST_ESP32: Application starting[0m
+[0;32mI (312) MY_FIRST_ESP32: I2C initialized[0m
+[0;32mI (312) MY_FIRST_ESP32: Initializing LCD[0m
+[0;32mI (462) MY_FIRST_ESP32: LCD reset completed[0m
+[0;32mI (462) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (622) MY_FIRST_ESP32: LCD and LVGL initialized[0m
+[0;32mI (622) MY_FIRST_ESP32: Scanning I2C bus...[0m
+[0;32mI (632) MY_FIRST_ESP32: I2C device found at 0x20[0m
+[0;32mI (632) MY_FIRST_ESP32: I2C device found at 0x51[0m
+[0;32mI (632) MY_FIRST_ESP32: I2C device found at 0x53[0m
+[0;32mI (642) MY_FIRST_ESP32: I2C device found at 0x6B[0m
+[0;32mI (642) MY_FIRST_ESP32: I2C device found at 0x7E[0m
+[0;32mI (642) MY_FIRST_ESP32: QMI8658 WHO_AM_I = 0x05[0m
+[0;32mI (642) MY_FIRST_ESP32: QMI8658 initialized successfully[0m
+[0;32mI (652) MY_FIRST_ESP32: AccelerometerTask started[0m
+[0;32mI (652) MY_FIRST_ESP32: All tasks created successfully[0m
+[0;32mI (662) MY_FIRST_ESP32: GUI task started[0m
+[0;32mI (662) main_task: Returned from app_main()[0m
+[1;31mE (5702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (5702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (5702) task_wdt: Tasks currently running:[0m
+[1;31mE (5702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (5702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (5702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x420098DD:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (10702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (10702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (10702) task_wdt: Tasks currently running:[0m
+[1;31mE (10702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (10702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (10702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (15702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (15702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (15702) task_wdt: Tasks currently running:[0m
+[1;31mE (15702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (15702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (15702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4205B304:0x3FCEC8B0 0x42018188:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (20702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (20702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (20702) task_wdt: Tasks currently running:[0m
+[1;31mE (20702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (20702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (20702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x42018177:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (25702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (25702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (25702) task_wdt: Tasks currently running:[0m
+[1;31mE (25702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (25702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (25702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (30702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (30702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (30702) task_wdt: Tasks currently running:[0m
+[1;31mE (30702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (30702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (30702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (35702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (35702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (35702) task_wdt: Tasks currently running:[0m
+[1;31mE (35702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (35702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (35702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (40702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (40702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (40702) task_wdt: Tasks currently running:[0m
+[1;31mE (40702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (40702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (40702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (45702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (45702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (45702) task_wdt: Tasks currently running:[0m
+[1;31mE (45702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (45702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (45702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4037DFF1:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (50702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (50702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (50702) task_wdt: Tasks currently running:[0m
+[1;31mE (50702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (50702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (50702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4037DFF1:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (55702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (55702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (55702) task_wdt: Tasks currently running:[0m
+[1;31mE (55702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (55702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (55702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4037DFF1:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (60702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (60702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (60702) task_wdt: Tasks currently running:[0m
+[1;31mE (60702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (60702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (60702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4037DFF1:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (65702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (65702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (65702) task_wdt: Tasks currently running:[0m
+[1;31mE (65702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (65702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (65702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4205B304:0x3FCEC8B0 0x42018188:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (70702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (70702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (70702) task_wdt: Tasks currently running:[0m
+[1;31mE (70702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (70702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (70702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (75702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (75702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (75702) task_wdt: Tasks currently running:[0m
+[1;31mE (75702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (75702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (75702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (80702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (80702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (80702) task_wdt: Tasks currently running:[0m
+[1;31mE (80702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (80702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (80702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x4205B304:0x3FCEC8B0 0x42018188:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (85702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (85702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (85702) task_wdt: Tasks currently running:[0m
+[1;31mE (85702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (85702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (85702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x400559DD:0x3FCEC880 0x4037E026:0x3FCEC890 0x4037C23C:0x3FCEC8B0 0x42009887:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (90702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (90702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (90702) task_wdt: Tasks currently running:[0m
+[1;31mE (90702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (90702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (90702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x420180B9:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (95702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (95702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (95702) task_wdt: Tasks currently running:[0m
+[1;31mE (95702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (95702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (95702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x420181A7:0x3FCEC8D0 0x420098D5:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (100702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (100702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (100702) task_wdt: Tasks currently running:[0m
+[1;31mE (100702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (100702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (100702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x420098DD:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+
+[1;31mE (105702) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (105702) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (105702) task_wdt: Tasks currently running:[0m
+[1;31mE (105702) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (105702) task_wdt: CPU 1: GUILabelTask[0m
+[1;31mE (105702) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40377D26:0x3FC978E0 0x40377179:0x3FC97900 0x420098DD:0x3FCEC8F0 0x4037C51D:0x3FCEC990
+

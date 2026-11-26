@@ -1,0 +1,94 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40056f64: memcpy in ROM
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x4037bc49: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037bc11: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038373d: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x42001fab: do_global_ctors at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:104
+--- 0x42002092: start_cpu0_default at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:207
+--- 0x403755cd: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/esp_system/port/cpu_start.c:988
+--- 0x403ccc19: set_cache_and_start_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:1153(inlined by) unpack_load_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:888(inlined by) load_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:798
+--- 0x403cd055: bootloader_utility_load_boot_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:600
+--- 0x403c8981: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:64
+--- 0x40045c01: ets_run_flash_bootloader in ROM
+--- 0x40043ab6: main in ROM
+--- 0x40034c45: .stack_ok in ROM
+--- 0x4037bd98: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x4037bc49: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037bc11: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038373d: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x42001fab: do_global_ctors at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:104
+--- 0x42002092: start_cpu0_default at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:207
+--- 0x403755cd: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/esp_system/port/cpu_start.c:988
+--- 0x403ccc19: set_cache_and_start_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:1153(inlined by) unpack_load_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:888(inlined by) load_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:798
+--- 0x403cd055: bootloader_utility_load_boot_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:600
+--- 0x403c8981: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:64
+--- 0x40045c01: ets_run_flash_bootloader in ROM
+--- 0x40043ab6: main in ROM
+--- 0x40034c45: .stack_ok in ROM
+--- 0x4037bd98: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x4037bc49: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037bc11: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038373d: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x42001fab: do_global_ctors at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:104
+--- 0x42002092: start_cpu0_default at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:207
+--- 0x403755cd: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/esp_system/port/cpu_start.c:988
+--- 0x403ccc19: set_cache_and_start_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:1153(inlined by) unpack_load_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:888(inlined by) load_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:798
+--- 0x403cd055: bootloader_utility_load_boot_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:600
+--- 0x403c8981: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:64
+--- 0x40045c01: ets_run_flash_bootloader in ROM
+--- 0x40043ab6: main in ROM
+--- 0x40034c45: .stack_ok in ROM
+--- 0x4037bd98: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x4037bc49: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037bc11: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038373d: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x42001fab: do_global_ctors at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:104
+--- 0x42002092: start_cpu0_default at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:207
+--- 0x403755cd: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/esp_system/port/cpu_start.c:988
+--- 0x403ccc19: set_cache_and_start_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:1153(inlined by) unpack_load_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:888(inlined by) load_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:798
+--- 0x403cd055: bootloader_utility_load_boot_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:600
+--- 0x403c8981: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:64
+--- 0x40045c01: ets_run_flash_bootloader in ROM
+--- 0x40043ab6: main in ROM
+--- 0x40034c45: .stack_ok in ROM
+--- 0x4037bd98: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- NOTE: IDF Monitor will decode all received data and close. If you want to stop the monitor immediately, press exit key again.
+--- 0x4037bc49: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037bc11: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038373d: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x42055fe3: check_i2c_driver_conflict at C:/esp/v5.5.6/esp-idf/components/driver/i2c/i2c.c:1738
+--- 0x42001fab: do_global_ctors at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:104
+--- 0x42002092: start_cpu0_default at C:/esp/v5.5.6/esp-idf/components/esp_system/startup.c:207
+--- 0x403755cd: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/esp_system/port/cpu_start.c:988
+--- 0x403ccc19: set_cache_and_start_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:1153(inlined by) unpack_load_app at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:888(inlined by) load_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:798
+--- 0x403cd055: bootloader_utility_load_boot_image at C:/esp/v5.5.6/esp-idf/components/bootloader_support/src/bootloader_utility.c:600
+--- 0x403c8981: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:64
+--- 0x40045c01: ets_run_flash_bootloader in ROM
+--- 0x40043ab6: main in ROM
+--- 0x40034c45: .stack_ok in ROM
+--- Multiple stop commands received, forcing quit monitor
+--- 0x4037bd98: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+

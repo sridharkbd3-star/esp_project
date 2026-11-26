@@ -1,0 +1,129 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x4209831d: uart_ll_get_txfifo_len at C:/esp/v5.5.6/esp-idf/components/hal/esp32s3/include/hal/uart_ll.h:432(inlined by) panic_print_char_uart at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:96
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40056f60: memcpy in ROM
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x40056f5d: memcpy in ROM
+--- 0x4206d3b1: read_model_params_copy at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:211
+--- 0x4206d466: read_model_params at /builds/speech-internal/esp_sr_lib/components/hufzip/hufzip_model.c:138
+--- 0x42054fe6: model_create at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:620
+--- 0x42055e5d: model_init at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1757
+--- 0x42052209: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:359
+--- 0x4037d1d5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037c54c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- NOTE: IDF Monitor will decode all received data and close. If you want to stop the monitor immediately, press exit key again.
+--- Multiple stop commands received, forcing quit monitor
+--- Multiple stop commands received, forcing quit monitor
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+

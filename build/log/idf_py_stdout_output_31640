@@ -1,0 +1,1008 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+f60  PS      : 0x00060d30  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8     ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4209831d
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (240) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (269) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (283) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (284) cpu_start: Pro cpu start user code[0m
+[0;32mI (284) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (289) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (297) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (302) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (314) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (318) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (322) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (344) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (350) spi_flash: detected chip: generic[0m
+[0;32mI (353) spi_flash: flash io: dio[0m
+[0;32mI (356) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (362) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (369) main_task: Started on CPU0[0m
+[0;32mI (369) main_task: Calling app_main()[0m
+[0;32mI (379) APP: Starting multi-sensor application[0m
+[0;32mI (379) BOARD: Board initialized[0m
+[0;32mI (379) APP: Scanning I2C bus[0m
+[0;32mI (389) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (389) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (399) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (399) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (409) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (409) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (409) DISPLAY: Initializing LCD[0m
+[0;32mI (589) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (749) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (749) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (749) DISPLAY: Touch initialized[0m
+[0;32mI (749) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (759) UI: Creating five LVGL screens[0m
+[0;32mI (799) UI: UI initialization complete[0m
+[0;32mI (799) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (799) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (809) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (809) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (809) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (809) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (819) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (819) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (829) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (829) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (839) APP: Audio task started[0m
+[0;32mI (839) APP: GUI task started[0m
+[0;32mI (839) APP: Starting offline voice recognition[0m
+[0;32mI (849) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (849) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (859) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (859) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (859) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (879) APP: Voice-recognition task created[0m
+[0;32mI (879) APP: Application initialized successfully[0m
+[0;32mI (879) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 sizeI (263) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (271) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (277) cpu_start: Multicore app[0m
+[0;32mI (285) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (286) cpu_start: Pro cpu start user code[0m
+[0;32mI (286) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (288) app_init: Application information:[0m
+[0;32mI (292) app_init: Project name:     my_first_esp32[0m
+[0;32mI (296) app_init: App version:      1[0m
+[0;32mI (300) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (305) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (309) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (313) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (317) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (321) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (324) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (331) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (336) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (341) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (346) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (353) spi_flash: detected chip: generic[0m
+[0;32mI (355) spi_flash: flash io: dio[0m
+[0;32mI (358) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (365) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (372) main_task: Started on CPU0[0m
+[0;32mI (372) main_task: Calling app_main()[0m
+[0;32mI (382) APP: Starting multi-sensor application[0m
+[0;32mI (382) BOARD: Board initialized[0m
+[0;32mI (382) APP: Scanning I2C bus[0m
+[0;32mI (392) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (392) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (402) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (402) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (412) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (412) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (412) DISPLAY: Initializing LCD[0m
+[0;32mI (592) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (752) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (752) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (752) DISPLAY: Touch initialized[0m
+[0;32mI (752) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (762) UI: Creating five LVGL screens[0m
+[0;32mI (802) UI: UI initialization complete[0m
+[0;32mI (802) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (802) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (812) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (812) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (812) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (812) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (822) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (822) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (832) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (832) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (842) APP: Audio task started[0m
+[0;32mI (842) APP: GUI task started[0m
+[0;32mI (842) APP: Starting offline voice recognition[0m
+[0;32mI (852) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (852) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (862) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (862) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (862) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (882) APP: Voice-recognition task created[0m
+[0;32mI (882) APP: Application initialized successfully[0m
+[0;32mI (882) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (289) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (350) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (362) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (878) APP: Voice-recognition task created[0m
+[0;32mI (878) APP: Application initialized successfully[0m
+[0;32mI (878) main_task: Returned from app_main()[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060330  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3bb50h (244560) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0004bb78 vaddr=3fc96900 size=044a0h ( 17568) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=996c0h (628416) map[0m
+[0;32mI (239) esp_image: segment 3: paddr=000e96e8 vaddr=3fc9ada0 size=0180ch (  6156) load[0m
+[0;32mI (241) esp_image: segment 4: paddr=000eaefc vaddr=40374000 size=1284ch ( 75852) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000fd750 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (274) cpu_start: Multicore app[0m
+[0;32mI (282) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (283) cpu_start: Pro cpu start user code[0m
+[0;32mI (283) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (285) app_init: Application information:[0m
+[0;32mI (288) app_init: Project name:     my_first_esp32[0m
+[0;32mI (293) app_init: App version:      1[0m
+[0;32mI (296) app_init: Compile time:     Nov 23 2026 19:46:22[0m
+[0;32mI (301) app_init: ELF file SHA256:  4e019c2ae...[0m
+[0;32mI (306) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (310) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (313) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (317) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (321) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (328) heap_init: At 3FCAD360 len 0003C3B0 (240 KiB): RAM[0m
+[0;32mI (333) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (338) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (343) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (368) main_task: Calling app_main()[0m
+[0;32mI (378) APP: Starting multi-sensor application[0m
+[0;32mI (378) BOARD: Board initialized[0m
+[0;32mI (378) APP: Scanning I2C bus[0m
+[0;32mI (388) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (388) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (398) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (408) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (408) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (408) DISPLAY: Initializing LCD[0m
+[0;32mI (588) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (748) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (748) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (748) DISPLAY: Touch initialized[0m
+[0;32mI (748) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (758) UI: Creating five LVGL screens[0m
+[0;32mI (798) UI: UI initialization complete[0m
+[0;32mI (798) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (798) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (808) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (808) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (808) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (808) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (818) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (818) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (828) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (838) APP: Audio task started[0m
+[0;32mI (838) APP: GUI task started[0m
+[0;32mI (838) APP: Starting offline voice recognition[0m
+[0;32mI (848) VOICE_RECOGNITION: Starting offline voice recognition[0m
+[0;32mI (848) MODEL_LOADER: The storage free size is 31872 KB[0m
+[0;32mI (858) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (858) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (858) VOICE_RECOGNITION: English model: mn6_en[0m
+Item psram alloc failed. Size: 36884 = 36864 x 1 + 16 + 4
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x40056f60  PS      : 0x00060f30  A0      : 0x8206d3b4  A1      : 0x3fcc8a60  
+A2      : 0x00000000  A3      : 0x3c0ffa0c  A4      : 0x00009000  A5      : 0x00000000  
+A6      : 0xf4ebe3fc  A7      : 0xe8edf3c8  A8      : 0x00000000  A9      : 0x3fcc8a00  
+A10     : 0x0000003a  A11     : 0x00009014  A12     : 0x00009000  A13     : 0x00000001  
+A14     : 0x00000010  A15     : 0x00000004  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x000008ff  
+
+
+Backtrace: 0x40056f5d:0x3fcc8a60 0x4206d3b1:0x3fcc8a70 0x4206d466:0x3fcc8aa0 0x42054fe6:0x3fcc8ac0 0x42055e5d:0x3fcc8da0 0x42052209:0x3fcc8dd0 0x4037d1d5:0x3fcc8e10
+
+
+
+
+ELF file SHA256: 4e019c2ae
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c54c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918

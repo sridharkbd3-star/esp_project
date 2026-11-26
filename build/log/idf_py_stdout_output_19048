@@ -1,0 +1,391 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42007d8f
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c110020 size=47ba4h (293796) map[0m
+[0;32mI (131) esp_image: segment 1: paddr=00057bcc vaddr=3fc99f00 size=06dc4h ( 28100) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=0005e998 vaddr=40374000 size=01680h (  5760) load[0m
+[0;32mI (139) esp_image: segment 3: paddr=00060020 vaddr=42000020 size=10c6cch (1099468) map[0m
+[0;32mI (340) esp_image: segment 4: paddr=0016c6f4 vaddr=40375680 size=147f0h ( 83952) load[0m
+[0;32mI (359) esp_image: segment 5: paddr=00180eec vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (369) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (375) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (375) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (375) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (377) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (381) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (386) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (390) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (395) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (399) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (404) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (409) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (413) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (418) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (421) esp_psram: Speed: 80MHz[0m
+[0;32mI (424) cpu_start: Multicore app[0m
+[0;32mI (860) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (868) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (869) cpu_start: Pro cpu start user code[0m
+[0;32mI (869) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (870) app_init: Application information:[0m
+[0;32mI (874) app_init: Project name:     my_first_esp32[0m
+[0;32mI (879) app_init: App version:      1[0m
+[0;32mI (882) app_init: Compile time:     Nov 25 2026 13:08:15[0m
+[0;32mI (887) app_init: ELF file SHA256:  5ca3ec786...[0m
+[0;32mI (891) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (895) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (899) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (903) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (907) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (913) heap_init: At 3FCB7BC8 len 00031B48 (198 KiB): RAM[0m
+[0;32mI (918) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (923) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (929) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (934) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (941) spi_flash: detected chip: generic[0m
+[0;32mI (944) spi_flash: flash io: dio[0m
+[0;32mI (947) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (954) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (960) main_task: Started on CPU0[0m
+[0;32mI (960) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (970) main_task: Calling app_main()[0m
+[0;32mI (970) APP: Starting multi-sensor application[0m
+[0;32mI (980) BOARD: Board initialized[0m
+[0;32mI (980) APP: Scanning I2C bus[0m
+[0;32mI (980) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (990) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1000) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1000) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1000) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1010) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1010) DISPLAY: Initializing LCD[0m
+[0;32mI (1190) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1340) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1340) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1340) DISPLAY: Touch initialized[0m
+[0;32mI (1340) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1350) UI: Creating five LVGL screens[0m
+[0;32mI (1390) UI: UI initialization complete[0m
+[0;32mI (1390) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1390) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1390) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1400) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1400) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1400) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1410) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1410) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1420) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1420) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1420) APP: Audio task started[0m
+[0;32mI (1420) APP: GUI task started[0m
+[0;32mI (1430) VOICE_RECOGNITION: Starting independent voice recognition[0m
+[0;32mI (1440) MODEL_LOADER: The storage free size is 23168 KB[0m
+[0;32mI (1440) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1450) MODEL_LOADER: Successfully load srmodels[0m
+[0;33mW (1450) AFE_CONFIG: wakenet model not found. please load wakenet model...[0m
+[0;32mI (1460) AFE: AFE Version: (1MIC_V251128)[0m
+[0;32mI (1460) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000[0m
+[0;32mI (1470) AFE: AFE Pipeline: [input] -> |AGC(WebRTC)| -> |VAD(WebRTC)| -> [output][0m
+[0;32mI (1480) AFE: AFE Version: (1MIC_V251128)[0m
+[0;32mI (1480) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000[0m
+[0;32mI (1420) APP: Voice recognition started[0m
+[0;32mI (1490) AFE: AFE Pipeline: [input] -> |AGC(WebRTC)| -> |VAD(WebRTC)| -> [output][0m
+[1;31mE (1500) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[0;32mI (1500) VOICE_RECOGNITION: AFE feed samples: 160[0m
+[1;31mE (1510) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[0;32mI (1510) VOICE_RECOGNITION: AFE feed channels: 1[0m
+[1;31mE (1510) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[0;32mI (1520) VOICE_RECOGNITION: AFE fetch samples: 512[0m
+[1;31mE (1520) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1530) VOICE_RECOGNITION: AFE fetch channels: 1[0m
+[0;32mI (1490) APP: Application initialized successfully[0m
+[0;32mI (1540) VOICE_RECOGNITION: English model: mn6_en[0m
+[1;31mE (1550) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1550) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1560) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1560) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1540) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet6:rnnt_ctc_1.0, name:mn6_en
+Quantized MultiNet6 search method: 2, time out:6.0 s
+Build fst from commands.
+[0;32mI (2380) VOICE_RECOGNITION: Five voice commands registered[0m
+[0;32mI (2380) MN_COMMAND: ---------------------ACTIVE SPEECH COMMANDS---------------------[0m
+5 active speech commands:
+Command 1: START
+Command 2: OPEN CUE EM EYE
+Command 3: OPEN MAX
+Command 4: OPEN BEE EM PEE
+Command 5: GO BACK
+[0;32mI (2390) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2400) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+[0;32mI (2400) VOICE_RECOGNITION: PSRAM recording buffer: 128000 bytes[0m
+[0;32mI (2410) VOICE_RECOGNITION: Microphone initialized: 16000 Hz, 32-bit stereo input[0m
+[0;32mI (2420) VOICE_RECOGNITION: AFE capture task started on core 0[0m
+[0;32mI (2420) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2420) VOICE_RECOGNITION: Microphone feed task started on core 0[0m
+[0;32mI (2430) VOICE_RECOGNITION: VOICE RECOGNITION READY[0m
+[0;32mI (2440) VOICE_RECOGNITION: Stereo to mono conversion enabled[0m
+[0;32mI (2440) VOICE_RECOGNITION: Expected sample rate: 16000 Hz[0m
+[0;32mI (2450) VOICE_RECOGNITION: Noise suppression disabled[0m
+[0;32mI (2450) VOICE_RECOGNITION: Waiting for microphone rate verification[0m
+[0;32mI (2460) VOICE_RECOGNITION: ================================[0m
+[0;32mI (4430) VOICE_RECOGNITION: AFE output rate: 15970 samples/sec[0m
+[0;32mI (4440) VOICE_RECOGNITION: Mic input rate: 16037 samples/sec[0m
+[0;32mI (4440) VOICE_RECOGNITION: Mic channel: RIGHT, level: 36, peak: 106, clipped: 0[0m
+[0;32mI (4440) VOICE_RECOGNITION: Channel energy: L=0, R=346166[0m
+[0;32mI (4450) VOICE_RECOGNITION: Microphone rate verified; listening enabled[0m
+[0;32mI (5290) VOICE_RECOGNITION: Speech capture started: -24.7 dBFS[0m
+[0;32mI (6440) VOICE_RECOGNITION: Mic input rate: 16013 samples/sec[0m
+[0;32mI (6440) VOICE_RECOGNITION: Mic channel: RIGHT, level: 28, peak: 337, clipped: 0[0m
+[0;32mI (6450) VOICE_RECOGNITION: Channel energy: L=0, R=312582[0m
+[0;32mI (6460) VOICE_RECOGNITION: AFE output rate: 15927 samples/sec[0m
+[0;32mI (8450) VOICE_RECOGNITION: Mic input rate: 16000 samples/sec[0m
+[0;32mI (8450) VOICE_RECOGNITION: Mic channel: RIGHT, level: 52, peak: 159, clipped: 0[0m
+[0;32mI (8460) VOICE_RECOGNITION: Channel energy: L=0, R=668493[0m
+[0;32mI (8470) VOICE_RECOGNITION: AFE output rate: 16047 samples/sec[0m
+[0;32mI (9260) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (9270) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (10060) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (10060) APP: State change: 0 -> 1[0m
+[0;32mI (10060) APP: Speaker active[0m
+[0;32mI (10060) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (10060) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (10070) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (10110) VOICE_RECOGNITION: Recognition cancelled[0m
+[0;32mI (10120) VOICE_RECOGNITION: Recognition processing time: 0.86 sec[0m
+[0;32mI (10130) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (10460) VOICE_RECOGNITION: Mic input rate: 15999 samples/sec[0m
+[0;32mI (10470) VOICE_RECOGNITION: Mic channel: RIGHT, level: 369, peak: 447, clipped: 0[0m
+[0;32mI (10470) VOICE_RECOGNITION: Channel energy: L=0, R=24657123[0m
+[0;32mI (10480) VOICE_RECOGNITION: AFE output rate: 16048 samples/sec[0m
+[0;32mI (10840) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (11250) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (11650) APP: Speaker finished; microphone enabled[0m
+[0;32mI (12470) VOICE_RECOGNITION: Mic input rate: 15999 samples/sec[0m
+[0;32mI (12480) VOICE_RECOGNITION: Mic channel: RIGHT, level: 224, peak: 800, clipped: 12[0m
+[0;32mI (12480) VOICE_RECOGNITION: Channel energy: L=0, R=28093126[0m
+[0;32mI (12490) VOICE_RECOGNITION: AFE output rate: 16046 samples/sec[0m
+[0;32mI (12490) VOICE_RECOGNITION: Speech capture started: -12.9 dBFS[0m
+[0;32mI (14480) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (14490) VOICE_RECOGNITION: Mic channel: RIGHT, level: 23, peak: 615, clipped: 0[0m
+[0;32mI (14490) VOICE_RECOGNITION: Channel energy: L=0, R=261384[0m
+[0;32mI (14510) VOICE_RECOGNITION: AFE output rate: 15935 samples/sec[0m
+[0;32mI (16460) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (16470) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (16500) VOICE_RECOGNITION: Mic input rate: 15995 samples/sec[0m
+[0;32mI (16500) VOICE_RECOGNITION: Mic channel: RIGHT, level: 32, peak: 240, clipped: 0[0m
+[0;32mI (16500) VOICE_RECOGNITION: Channel energy: L=0, R=421353[0m
+[0;32mI (16540) VOICE_RECOGNITION: AFE output rate: 15926 samples/sec[0m
+[0;32mI (17340) VOICE_RECOGNITION: Detected ID: 4, confidence: 0.203[0m
+[0;32mI (17350) VOICE_RECOGNITION: Recognition processing time: 0.88 sec[0m
+[0;32mI (17350) VOICE_RECOGNITION: Accepted command: 4[0m
+[0;32mI (17370) APP: VOICE EVENT: 4[0m
+[0;32mI (17370) APP: State change: 1 -> 3[0m
+[0;32mI (17370) APP: Speaker active[0m
+[0;32mI (17370) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (17370) SPEAKER_TEST: Playing voice: Opened BMP[0m
+[0;32mI (17370) SPEAKER_TEST: Samples: 18048, duration: 1.13 seconds[0m
+[0;32mI (18500) VOICE_RECOGNITION: Mic input rate: 16005 samples/sec[0m
+[0;32mI (18510) VOICE_RECOGNITION: Mic channel: RIGHT, level: 84, peak: 127, clipped: 0[0m
+[0;32mI (18510) VOICE_RECOGNITION: Channel energy: L=0, R=1297270[0m
+[0;32mI (18550) VOICE_RECOGNITION: AFE output rate: 16050 samples/sec[0m
+[0;32mI (18660) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (19050) SPEAKER_TEST: Voice playback completed: Opened BMP[0m
+[0;32mI (19450) APP: Speaker finished; microphone enabled[0m
+[0;32mI (20310) VOICE_RECOGNITION: Speech capture started: -26.4 dBFS[0m
+[0;32mI (20510) VOICE_RECOGNITION: Mic input rate: 16001 samples/sec[0m
+[0;32mI (20520) VOICE_RECOGNITION: Mic channel: RIGHT, level: 34, peak: 156, clipped: 0[0m
+[0;32mI (20520) VOICE_RECOGNITION: Channel energy: L=0, R=320117[0m
+[0;32mI (20560) VOICE_RECOGNITION: AFE output rate: 16044 samples/sec[0m
+[0;32mI (22520) VOICE_RECOGNITION: Mic input rate: 16001 samples/sec[0m
+[0;32mI (22530) VOICE_RECOGNITION: Mic channel: RIGHT, level: 33, peak: 149, clipped: 0[0m
+[0;32mI (22530) VOICE_RECOGNITION: Channel energy: L=0, R=255649[0m
+[0;32mI (22570) VOICE_RECOGNITION: AFE output rate: 16048 samples/sec[0m
+[0;32mI (22990) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (22990) APP: State change: 3 -> 1[0m
+[0;32mI (23780) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (23780) APP: State change: 1 -> 0[0m
+[0;32mI (24280) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (24290) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (24540) VOICE_RECOGNITION: Mic input rate: 15991 samples/sec[0m
+[0;32mI (24540) VOICE_RECOGNITION: Mic channel: RIGHT, level: 22, peak: 185, clipped: 0[0m
+[0;32mI (24540) VOICE_RECOGNITION: Channel energy: L=0, R=299577[0m
+[0;32mI (24600) VOICE_RECOGNITION: AFE output rate: 15927 samples/sec[0m
+[0;32mI (26540) VOICE_RECOGNITION: Mic input rate: 16004 samples/sec[0m
+[0;32mI (26550) VOICE_RECOGNITION: Mic channel: RIGHT, level: 37, peak: 1262, clipped: 168[0m
+[0;32mI (26550) VOICE_RECOGNITION: Channel energy: L=0, R=294632[0m
+[0;32mI (26620) VOICE_RECOGNITION: AFE output rate: 15930 samples/sec[0m
+[0;32mI (28520) VOICE_RECOGNITION: Recognition processing time: 4.24 sec[0m
+[0;32mI (28520) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (28550) VOICE_RECOGNITION: Mic input rate: 16006 samples/sec[0m
+[0;32mI (28550) VOICE_RECOGNITION: Mic channel: RIGHT, level: 29, peak: 79, clipped: 0[0m
+[0;32mI (28560) VOICE_RECOGNITION: Channel energy: L=0, R=226341[0m
+[0;32mI (28630) VOICE_RECOGNITION: AFE output rate: 16051 samples/sec[0m
+[0;32mI (28850) VOICE_RECOGNITION: Speech capture started: -30.2 dBFS[0m
+[0;32mI (30560) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (30570) VOICE_RECOGNITION: Mic channel: RIGHT, level: 30, peak: 112, clipped: 0[0m
+[0;32mI (30570) VOICE_RECOGNITION: Channel energy: L=0, R=331528[0m
+[0;32mI (30640) VOICE_RECOGNITION: AFE output rate: 16045 samples/sec[0m
+[0;32mI (32570) VOICE_RECOGNITION: Mic input rate: 16001 samples/sec[0m
+[0;32mI (32580) VOICE_RECOGNITION: Mic channel: RIGHT, level: 41, peak: 315, clipped: 0[0m
+[0;32mI (32580) VOICE_RECOGNITION: Channel energy: L=0, R=1347257[0m
+[0;32mI (32650) VOICE_RECOGNITION: AFE output rate: 16049 samples/sec[0m
+[0;32mI (32810) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (32820) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (34580) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (34590) VOICE_RECOGNITION: Mic channel: RIGHT, level: 31, peak: 111, clipped: 0[0m
+[0;32mI (34590) VOICE_RECOGNITION: Channel energy: L=0, R=355397[0m
+[0;32mI (34680) VOICE_RECOGNITION: AFE output rate: 15929 samples/sec[0m
+[0;32mI (36600) VOICE_RECOGNITION: Mic input rate: 15995 samples/sec[0m
+[0;32mI (36600) VOICE_RECOGNITION: Mic channel: RIGHT, level: 27, peak: 191, clipped: 0[0m
+[0;32mI (36600) VOICE_RECOGNITION: Channel energy: L=0, R=242990[0m
+[0;32mI (36700) VOICE_RECOGNITION: AFE output rate: 15931 samples/sec[0m
+[0;32mI (36980) VOICE_RECOGNITION: Recognition processing time: 4.16 sec[0m
+[0;32mI (36980) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (37330) VOICE_RECOGNITION: Speech capture started: -33.8 dBFS[0m
+[0;32mI (38600) VOICE_RECOGNITION: Mic input rate: 16006 samples/sec[0m
+[0;32mI (38610) VOICE_RECOGNITION: Mic channel: RIGHT, level: 46, peak: 224, clipped: 0[0m
+[0;32mI (38610) VOICE_RECOGNITION: Channel energy: L=0, R=1939672[0m
+[0;32mI (38710) VOICE_RECOGNITION: AFE output rate: 16051 samples/sec[0m
+[0;32mI (40610) VOICE_RECOGNITION: Mic input rate: 16003 samples/sec[0m
+[0;32mI (40610) VOICE_RECOGNITION: Mic channel: RIGHT, level: 178, peak: 239, clipped: 0[0m
+[0;32mI (40620) VOICE_RECOGNITION: Channel energy: L=0, R=4014908[0m
+[0;32mI (40720) VOICE_RECOGNITION: AFE output rate: 16042 samples/sec[0m
+[0;32mI (41290) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (41300) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (42620) VOICE_RECOGNITION: Mic input rate: 15997 samples/sec[0m
+[0;32mI (42630) VOICE_RECOGNITION: Mic channel: RIGHT, level: 29, peak: 887, clipped: 38[0m
+[0;32mI (42630) VOICE_RECOGNITION: Channel energy: L=0, R=268770[0m
+[0;32mI (42730) VOICE_RECOGNITION: AFE output rate: 16042 samples/sec[0m
+[0;32mI (44630) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (44640) VOICE_RECOGNITION: Mic channel: RIGHT, level: 346, peak: 346, clipped: 0[0m
+[0;32mI (44640) VOICE_RECOGNITION: Channel energy: L=0, R=10364722[0m
+[0;32mI (44760) VOICE_RECOGNITION: AFE output rate: 15935 samples/sec[0m
+[0;32mI (45450) VOICE_RECOGNITION: Recognition processing time: 4.16 sec[0m
+[0;32mI (45450) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (45770) VOICE_RECOGNITION: Speech capture started: -32.5 dBFS[0m
+[0;32mI (46650) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (46650) VOICE_RECOGNITION: Mic channel: RIGHT, level: 38, peak: 496, clipped: 0[0m
+[0;32mI (46650) VOICE_RECOGNITION: Channel energy: L=0, R=486704[0m
+[0;32mI (46780) VOICE_RECOGNITION: AFE output rate: 15933 samples/sec[0m
+[0;32mI (48190) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (48190) APP: State change: 0 -> 1[0m
+[0;32mI (48190) APP: Speaker active[0m
+[0;32mI (48190) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (48190) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (48200) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (48650) VOICE_RECOGNITION: Mic input rate: 16003 samples/sec[0m
+[0;32mI (48660) VOICE_RECOGNITION: Mic channel: RIGHT, level: 37, peak: 339, clipped: 0[0m
+[0;32mI (48660) VOICE_RECOGNITION: Channel energy: L=0, R=8875960[0m
+[0;32mI (48790) VOICE_RECOGNITION: AFE output rate: 16046 samples/sec[0m
+[0;32mI (48970) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (49380) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (49780) APP: Speaker finished; microphone enabled[0m
+[0;32mI (50620) VOICE_RECOGNITION: Speech capture started: -12.0 dBFS[0m
+[0;32mI (50660) VOICE_RECOGNITION: Mic input rate: 16004 samples/sec[0m
+[0;32mI (50660) VOICE_RECOGNITION: Mic channel: RIGHT, level: 415, peak: 867, clipped: 14[0m
+[0;32mI (50670) VOICE_RECOGNITION: Channel energy: L=0, R=38557471[0m
+[0;32mI (50800) VOICE_RECOGNITION: AFE output rate: 16044 samples/sec[0m
+[0;32mI (52670) VOICE_RECOGNITION: Mic input rate: 15997 samples/sec[0m
+[0;32mI (52680) VOICE_RECOGNITION: Mic channel: RIGHT, level: 41, peak: 502, clipped: 6[0m
+[0;32mI (52680) VOICE_RECOGNITION: Channel energy: L=0, R=246515[0m
+[0;32mI (52810) VOICE_RECOGNITION: AFE output rate: 16051 samples/sec[0m
+[0;32mI (54580) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (54590) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (54680) VOICE_RECOGNITION: Mic input rate: 15998 samples/sec[0m
+[0;32mI (54690) VOICE_RECOGNITION: Mic channel: RIGHT, level: 25, peak: 83, clipped: 0[0m
+[0;32mI (54690) VOICE_RECOGNITION: Channel energy: L=0, R=337010[0m
+[0;32mI (54840) VOICE_RECOGNITION: AFE output rate: 15926 samples/sec[0m
+[0;32mI (56700) VOICE_RECOGNITION: Mic input rate: 15997 samples/sec[0m
+[0;32mI (56700) VOICE_RECOGNITION: Mic channel: RIGHT, level: 70, peak: 151, clipped: 0[0m
+[0;32mI (56700) VOICE_RECOGNITION: Channel energy: L=0, R=511621[0m
+[0;32mI (56860) VOICE_RECOGNITION: AFE output rate: 15930 samples/sec[0m
+[0;32mI (58710) VOICE_RECOGNITION: Mic input rate: 15997 samples/sec[0m
+[0;32mI (58710) VOICE_RECOGNITION: Mic channel: RIGHT, level: 43, peak: 231, clipped: 0[0m
+[0;32mI (58710) VOICE_RECOGNITION: Channel energy: L=0, R=427576[0m
+[0;32mI (58800) VOICE_RECOGNITION: Recognition processing time: 4.22 sec[0m
+[0;32mI (58800) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (58870) VOICE_RECOGNITION: AFE output rate: 16049 samples/sec[0m
+[0;32mI (59120) VOICE_RECOGNITION: Speech capture started: -27.8 dBFS[0m
+[0;32mI (60710) VOICE_RECOGNITION: Mic input rate: 16008 samples/sec[0m
+[0;32mI (60720) VOICE_RECOGNITION: Mic channel: RIGHT, level: 28, peak: 72, clipped: 0[0m
+[0;32mI (60720) VOICE_RECOGNITION: Channel energy: L=0, R=244579[0m
+[0;32mI (60880) VOICE_RECOGNITION: AFE output rate: 16046 samples/sec[0m
+[0;32mI (62660) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (62660) APP: State change: 1 -> 0[0m
+[0;32mI (62720) VOICE_RECOGNITION: Mic input rate: 16000 samples/sec[0m
+[0;32mI (62730) VOICE_RECOGNITION: Mic channel: RIGHT, level: 47, peak: 66, clipped: 0[0m
+[0;32mI (62730) VOICE_RECOGNITION: Channel energy: L=0, R=386785[0m
+[0;32mI (62890) VOICE_RECOGNITION: AFE output rate: 16048 samples/sec[0m
+[0;32mI (63100) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (63110) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (63750) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (63750) APP: State change: 0 -> 1[0m
+[0;32mI (63750) APP: Speaker active[0m
+[0;32mI (63750) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (63750) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (63760) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (63760) VOICE_RECOGNITION: Recognition cancelled[0m
+[0;32mI (63780) VOICE_RECOGNITION: Recognition processing time: 0.68 sec[0m
+[0;32mI (63780) VOICE_RECOGNITION: No valid command recognized[0m
+[0;32mI (64530) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (64730) VOICE_RECOGNITION: Mic input rate: 16001 samples/sec[0m
+[0;32mI (64740) VOICE_RECOGNITION: Mic channel: RIGHT, level: 29, peak: 339, clipped: 0[0m
+[0;32mI (64740) VOICE_RECOGNITION: Channel energy: L=0, R=307586[0m
+[0;32mI (64910) VOICE_RECOGNITION: AFE output rate: 15936 samples/sec[0m
+[0;32mI (64940) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (65340) APP: Speaker finished; microphone enabled[0m
+[0;32mI (65800) APP: TOUCHSCREEN EVENT: 3[0m
+[0;32mI (65800) APP: State change: 1 -> 4[0m
+[0;32mI (65800) APP: Speaker active[0m
+[0;32mI (65800) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (65800) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (65810) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (66740) VOICE_RECOGNITION: Mic input rate: 16001 samples/sec[0m
+[0;32mI (66750) VOICE_RECOGNITION: Mic channel: RIGHT, level: 59, peak: 249, clipped: 0[0m
+[0;32mI (66750) VOICE_RECOGNITION: Channel energy: L=0, R=1523928[0m
+[0;32mI (66940) VOICE_RECOGNITION: AFE output rate: 15925 samples/sec[0m
+[0;32mI (67020) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (67420) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (67820) APP: Speaker finished; microphone enabled[0m
+[0;32mI (68650) VOICE_RECOGNITION: Speech capture started: -28.5 dBFS[0m
+[0;32mI (68750) VOICE_RECOGNITION: Mic input rate: 15996 samples/sec[0m
+[0;32mI (68760) VOICE_RECOGNITION: Mic channel: RIGHT, level: 20, peak: 558, clipped: 2[0m
+[0;32mI (68760) VOICE_RECOGNITION: Channel energy: L=0, R=322269[0m
+[0;32mI (68950) VOICE_RECOGNITION: AFE output rate: 16049 samples/sec[0m
+[0;32mI (70760) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (70760) APP: State change: 4 -> 1[0m
+[0;32mI (70770) VOICE_RECOGNITION: Mic input rate: 15979 samples/sec[0m
+[0;32mI (70770) VOICE_RECOGNITION: Mic channel: RIGHT, level: 39, peak: 108, clipped: 0[0m
+[0;32mI (70770) VOICE_RECOGNITION: Channel energy: L=0, R=512609[0m
+[0;32mI (70960) VOICE_RECOGNITION: AFE output rate: 16042 samples/sec[0m
+[0;32mI (71390) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (71390) APP: State change: 1 -> 0[0m
+[0;32mI (72620) VOICE_RECOGNITION: Speech captured: 64000 samples, 4.00 sec[0m
+[0;32mI (72630) VOICE_RECOGNITION: MultiNet processing started[0m
+[0;32mI (72770) VOICE_RECOGNITION: Mic input rate: 16023 samples/sec[0m
+[0;32mI (72780) VOICE_RECOGNITION: Mic channel: RIGHT, level: 122, peak: 572, clipped: 0[0m
+[0;32mI (72780) VOICE_RECOGNITION: Channel energy: L=0, R=2445453[0m
+[0;32mI (72970) VOICE_RECOGNITION: AFE output rate: 16044 samples/sec[0m

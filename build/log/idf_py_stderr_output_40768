@@ -1,0 +1,39 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x4004883b: uart_tx_one_char_uart in ROM
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40378aae: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377d65: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420f6c65: tie728_sr_s16_conv2d_33cn_bias_loop at /builds/speech-internal/esp_sr_lib/components/dl_lib/base/tie728/dl_tie728_sr_s16_conv2d_block.S:538
+--- 0x4208ca06: dl_nn_conv2d_i16 at /builds/speech-internal/esp_sr_lib/components/dl_lib/nn/dl_nn_conv2d.c:329
+--- 0x4206ecee: encoder_subsampling_run at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1217(inlined by) model_detect at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1717
+--- 0x42055093: process_audio at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:517
+--- 0x42055a03: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:1218
+--- 0x40380215: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40378aae: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377d65: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420addf1: dl_tie728_depthwise_conv1d_qacc_i16o16k16b16_in_ind_overflow_p1 at /builds/speech-internal/esp_sr_lib/components/dl_lib/base/tie728/dl_tie728_depthwise_conv1d_qacc_i16o16k16b16.S:113
+--- 0x4208b646: dl_nn_depthwise_conv1d at /builds/speech-internal/esp_sr_lib/components/dl_lib/nn/dl_nn_depthwise_conv1d.c:105
+--- 0x4208a02b: dl_layer_liglu_i16 at /builds/speech-internal/esp_sr_lib/components/dl_lib/layer/dl_layer_liglu.c:234
+--- 0x4206cc72: encoder_layer_run at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1239
+--- 0x4206ec4a: model_detect at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1685
+--- 0x42055093: process_audio at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:517
+--- 0x42055a03: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:1218
+--- 0x40380215: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40378aae: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377d65: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x40377680: dl_tie728_pointwise_conv1d_qacc_i16o16k8b16_preload_core_loop_t at dl_tie728_pointwise_conv1d_qacc_i16o16k8b16_preload_core.S.obj:?
+--- 0x420b00ae: dl_tie728_pointwise_conv1d_qacc_i16o16k8b16_preload at /builds/speech-internal/esp_sr_lib/components/dl_lib/base/tie728/dl_tie728_pointwise_conv1d_qacc_i16o16k8b16_preload.c:32
+--- 0x4208b8bc: dl_nn_pointwise_conv1d at /builds/speech-internal/esp_sr_lib/components/dl_lib/nn/dl_nn_pointwise_conv1d.c:261
+--- 0x4206d5d9: decoder_joiner_run at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1561
+--- 0x4206eac9: decoder_joiner_run at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1501(inlined by) model_detect at /builds/speech-internal/esp_sr_lib/components/multinet/multinet6_quantized.c:1615
+--- 0x42055093: process_audio at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:517
+--- 0x42055a03: voice_recognition_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:1218
+--- 0x40380215: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- ERROR: ClearCommError failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+--- Waiting for the device to reconnect...................................................................................................................................................................
+

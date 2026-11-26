@@ -1,0 +1,221 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a5b2
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 23 2026 19:02:26[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=3c098h (245912) map[0m
+[0;32mI (123) esp_image: segment 1: paddr=0004c0c0 vaddr=3fc98100 size=03f58h ( 16216) load[0m
+[0;32mI (126) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=9a494h (631956) map[0m
+[0;32mI (240) esp_image: segment 3: paddr=000ea4bc vaddr=3fc9c058 size=02214h (  8724) load[0m
+[0;32mI (242) esp_image: segment 4: paddr=000ec6d8 vaddr=40374000 size=1406ch ( 82028) load[0m
+[0;32mI (262) esp_image: segment 5: paddr=0010074c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (271) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (277) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (277) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (277) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (279) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (284) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (288) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (292) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (297) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (302) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (306) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (311) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (316) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (321) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (324) esp_psram: Speed: 80MHz[0m
+[0;32mI (327) cpu_start: Multicore app[0m
+[0;32mI (762) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (770) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (771) cpu_start: Pro cpu start user code[0m
+[0;32mI (771) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (773) app_init: Application information:[0m
+[0;32mI (776) app_init: Project name:     my_first_esp32[0m
+[0;32mI (781) app_init: App version:      1[0m
+[0;32mI (784) app_init: Compile time:     Nov 25 2026 10:38:57[0m
+[0;32mI (789) app_init: ELF file SHA256:  28d4596d9...[0m
+[0;32mI (794) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (798) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (801) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (805) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (809) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (816) heap_init: At 3FCAF0A0 len 0003A670 (233 KiB): RAM[0m
+[0;32mI (821) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (826) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (831) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (836) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (844) spi_flash: detected chip: generic[0m
+[0;32mI (847) spi_flash: flash io: dio[0m
+[0;32mI (850) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (856) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (863) main_task: Started on CPU0[0m
+[0;32mI (863) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (873) main_task: Calling app_main()[0m
+[0;32mI (873) APP: Starting multi-sensor application[0m
+[0;32mI (883) BOARD: Board initialized[0m
+[0;32mI (883) APP: Scanning I2C bus[0m
+[0;32mI (883) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (893) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (903) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (903) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (913) I2C_SCANNER: I2C scan completed. Devices found: 3[0m
+[0;32mI (913) DISPLAY: Initializing LCD[0m
+[0;32mI (1083) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1243) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1243) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1243) DISPLAY: Touch initialized[0m
+[0;32mI (1243) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1253) UI: Creating five LVGL screens[0m
+[0;32mI (1293) UI: UI initialization complete[0m
+[0;32mI (1293) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1303) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1303) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1303) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1303) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1313) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1313) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1313) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1323) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1323) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1333) APP: Audio task started[0m
+[0;32mI (1333) APP: GUI task started[0m
+[0;32mI (1333) VOICE_RECOGNITION: Starting offline recognition[0m
+[0;32mI (1343) MODEL_LOADER: The storage free size is 23680 KB[0m
+[0;32mI (1343) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1333) APP: Voice recognition started[0m
+[0;32mI (1353) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1363) VOICE_RECOGNITION: English model: mn6_en[0m
+[0;32mI (1353) APP: Application initialized successfully[0m
+[0;32mI (1383) main_task: Returned from app_main()[0m
+[1;31mE (1413) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1413) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1413) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1423) SPD2010: read_data(161): read data failed[0m
+[1;31mE (1463) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1463) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1463) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1463) SPD2010: read_data(161): read data failed[0m
+Build fst from commands.
+Quantized MultiNet6:rnnt_ctc_1.0, name:mn6_en
+Quantized MultiNet6 search method: 2, time out:6.0 s
+Build fst from commands.
+[0;32mI (2343) VOICE_RECOGNITION: Five commands registered[0m
+[0;32mI (2343) MN_COMMAND: ---------------------ACTIVE SPEECH COMMANDS---------------------[0m
+5 active speech commands:
+Command 1: START
+Command 2: OPEN QMI
+Command 3: OPEN MAX
+Command 4: OPEN BMP
+Command 5: GO BACK
+[0;32mI (2353) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2363) VOICE_RECOGNITION: Sample rate: 16000, chunk: 512[0m
+[0;32mI (2373) VOICE_RECOGNITION: Microphone ready[0m
+[0;32mI (2373) VOICE_RECOGNITION: Listening for voice commands[0m
+[0;32mI (2893) VOICE_RECOGNITION: Mic level: 16, maximum: 16[0m
+[0;32mI (3893) VOICE_RECOGNITION: Mic level: 40, maximum: 46[0m
+[0;32mI (3913) VOICE_RECOGNITION: Speech started, level: 72[0m
+[0;32mI (4913) VOICE_RECOGNITION: Mic level: 14, maximum: 72[0m
+[0;32mI (5913) VOICE_RECOGNITION: Mic level: 33, maximum: 65[0m
+[0;32mI (6923) VOICE_RECOGNITION: Mic level: 15, maximum: 39[0m
+[0;32mI (7333) VOICE_RECOGNITION: Speech started, level: 225[0m
+[0;32mI (7943) VOICE_RECOGNITION: Mic level: 26, maximum: 263[0m
+[0;32mI (8963) VOICE_RECOGNITION: Mic level: 21, maximum: 29[0m
+[0;32mI (9963) VOICE_RECOGNITION: Mic level: 16, maximum: 29[0m
+[0;32mI (10503) VOICE_RECOGNITION: Speech started, level: 65[0m
+[0;32mI (10983) VOICE_RECOGNITION: Mic level: 31, maximum: 65[0m
+[0;32mI (11993) VOICE_RECOGNITION: Mic level: 35, maximum: 58[0m
+[0;32mI (12993) VOICE_RECOGNITION: Mic level: 73, maximum: 83[0m
+[0;32mI (13993) VOICE_RECOGNITION: Mic level: 71, maximum: 156[0m
+[0;32mI (15003) VOICE_RECOGNITION: Mic level: 17, maximum: 444[0m
+[0;32mI (15813) VOICE_RECOGNITION: Speech started, level: 69[0m
+[0;32mI (16023) VOICE_RECOGNITION: Mic level: 47, maximum: 74[0m
+[0;32mI (17023) VOICE_RECOGNITION: Mic level: 42, maximum: 115[0m
+[0;32mI (17223) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (17223) APP: State change: 0 -> 1[0m
+[0;32mI (17223) APP: Speaker active[0m
+[0;32mI (17223) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (17233) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (17233) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (17253) VOICE_RECOGNITION: Recognition paused[0m
+[0;32mI (18003) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (18413) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (18813) APP: Speaker finished; microphone enabled[0m
+[0;32mI (18813) VOICE_RECOGNITION: Recognition resumed[0m
+[0;32mI (19323) VOICE_RECOGNITION: Mic level: 26, maximum: 26[0m
+[0;32mI (19453) VOICE_RECOGNITION: Speech started, level: 70[0m
+[0;32mI (20333) VOICE_RECOGNITION: Mic level: 34, maximum: 70[0m
+[0;32mI (20363) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (20363) APP: State change: 1 -> 2[0m
+[0;32mI (20363) APP: Speaker active[0m
+[0;32mI (20363) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (20363) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (20373) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (20393) VOICE_RECOGNITION: Recognition paused[0m
+[0;32mI (21743) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (22153) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (22363) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (22363) APP: State change: 2 -> 1[0m
+[0;32mI (22553) APP: Speaker finished; microphone enabled[0m
+[0;32mI (22563) VOICE_RECOGNITION: Recognition resumed[0m
+[0;32mI (23053) VOICE_RECOGNITION: Mic level: 22, maximum: 22[0m
+[0;32mI (23373) VOICE_RECOGNITION: Speech started, level: 68[0m
+[0;32mI (23433) APP: TOUCHSCREEN EVENT: 3[0m
+[0;32mI (23433) APP: State change: 1 -> 4[0m
+[0;32mI (23433) APP: Speaker active[0m
+[0;32mI (23433) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (23443) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (23443) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (23463) VOICE_RECOGNITION: Recognition paused[0m
+[0;32mI (24653) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (25053) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (25463) APP: Speaker finished; microphone enabled[0m
+[0;32mI (25473) VOICE_RECOGNITION: Recognition resumed[0m
+[0;32mI (25963) VOICE_RECOGNITION: Mic level: 28, maximum: 28[0m
+[0;32mI (26853) VOICE_RECOGNITION: Speech started, level: 82[0m
+[0;32mI (26973) VOICE_RECOGNITION: Mic level: 34, maximum: 142[0m
+[0;32mI (27653) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (27653) APP: State change: 4 -> 1[0m
+[0;32mI (27993) VOICE_RECOGNITION: Mic level: 96, maximum: 96[0m
+[0;32mI (28433) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (28433) APP: State change: 1 -> 0[0m
+[0;32mI (29003) VOICE_RECOGNITION: Mic level: 40, maximum: 92[0m
+[0;32mI (30013) VOICE_RECOGNITION: Mic level: 374, maximum: 374[0m
+[0;32mI (31033) VOICE_RECOGNITION: Mic level: 31, maximum: 355[0m
+[0;32mI (31503) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (31503) APP: State change: 0 -> 1[0m
+[0;32mI (31503) APP: Speaker active[0m
+[0;32mI (31503) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (31503) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (31513) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (31563) VOICE_RECOGNITION: Recognition paused[0m
+[0;32mI (32283) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (32693) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (33093) APP: Speaker finished; microphone enabled[0m
+[0;32mI (33113) VOICE_RECOGNITION: Recognition resumed[0m
+[0;32mI (33603) VOICE_RECOGNITION: Mic level: 29, maximum: 29[0m
+[0;32mI (34603) VOICE_RECOGNITION: Mic level: 20, maximum: 51[0m
+[0;32mI (34823) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (34823) APP: State change: 1 -> 0[0m
+[0;32mI (35613) VOICE_RECOGNITION: Mic level: 27, maximum: 45[0m
+[0;32mI (36093) VOICE_RECOGNITION: Speech started, level: 69[0m
+[0;32mI (36633) VOICE_RECOGNITION: Mic level: 122, maximum: 122[0m
+[0;32mI (37653) VOICE_RECOGNITION: Mic level: 33, maximum: 176[0m

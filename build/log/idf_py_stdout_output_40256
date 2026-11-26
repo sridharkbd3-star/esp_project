@@ -1,0 +1,528 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4200742f
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=cc1d4h (836052) map[0m
+[0;32mI (228) esp_image: segment 1: paddr=000dc1fc vaddr=3fc98100 size=03e1ch ( 15900) load[0m
+[0;32mI (232) esp_image: segment 2: paddr=000e0020 vaddr=42000020 size=a2a20h (666144) map[0m
+[0;32mI (352) esp_image: segment 3: paddr=00182a48 vaddr=3fc9bf1c size=02350h (  9040) load[0m
+[0;32mI (354) esp_image: segment 4: paddr=00184da0 vaddr=40374000 size=14018h ( 81944) load[0m
+[0;32mI (374) esp_image: segment 5: paddr=00198dc0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (383) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (389) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (389) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (389) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (391) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (396) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (400) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (404) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (409) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (414) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (418) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (423) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (428) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (433) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (436) esp_psram: Speed: 80MHz[0m
+[0;32mI (439) cpu_start: Multicore app[0m
+[0;32mI (874) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (882) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (883) cpu_start: Pro cpu start user code[0m
+[0;32mI (883) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (885) app_init: Application information:[0m
+[0;32mI (888) app_init: Project name:     my_first_esp32[0m
+[0;32mI (893) app_init: App version:      1[0m
+[0;32mI (896) app_init: Compile time:     Nov 25 2026 22:10:13[0m
+[0;32mI (901) app_init: ELF file SHA256:  f23cb4c18...[0m
+[0;32mI (906) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (910) efuse_init: Min chip rev:     v0.0[0m
+I (913) efuse_init: Max chip rev:     v0.99 
+[0;32mI (917) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (921) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (928) heap_init: At 3FCAF918 len 00039DF8 (231 KiB): RAM[0m
+[0;32mI (933) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (938) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (943) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (948) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (956) spi_flash: detected chip: generic[0m
+[0;32mI (959) spi_flash: flash io: dio[0m
+[0;32mI (962) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (968) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (975) main_task: Started on CPU0[0m
+[0;32mI (975) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (985) main_task: Calling app_main()[0m
+[0;32mI (985) APP: Starting multi-sensor application[0m
+[0;32mI (995) BOARD: Board initialized[0m
+[0;32mI (995) APP: Scanning I2C bus[0m
+[0;32mI (995) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1005) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1015) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1025) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1025) DISPLAY: Initializing LCD[0m
+[0;32mI (1205) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1355) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1355) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1355) DISPLAY: Touch initialized[0m
+[0;32mI (1355) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1365) UI: Creating five LVGL screens[0m
+[0;32mI (1405) UI: UI initialization complete[0m
+[0;32mI (1405) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1405) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1405) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1405) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1415) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1415) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1415) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1425) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1425) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1435) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1435) APP: Audio task started[0m
+[0;32mI (1435) APP: GUI task started[0m
+[0;32mI (1435) MODEL_LOADER: The storage free size is 23040 KB[0m
+[0;32mI (1445) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1455) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1455) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (1435) APP: Voice recognition started[0m
+[0;32mI (1495) APP: Application initialized successfully[0m
+[0;32mI (1495) main_task: Returned from app_main()[0m
+[1;31mE (1515) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1515) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1515) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1515) SPD2010: read_data(161): read data failed[0m
+[1;31mE (1565) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1565) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1565) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1565) SPD2010: read_data(161): read data failed[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2125) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2175) VOICE_RECOGNITION: Five commands registered[0m
+[0;32mI (2175) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2185) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2185) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2195) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2195) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2205) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2205) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2215) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2215) VOICE_RECOGNITION: VOICE RECOGNITION READY[0m
+[0;32mI (2225) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (2225) VOICE_RECOGNITION: Recording duration: 3 seconds[0m
+[0;32mI (2235) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (2235) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (2245) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (2245) VOICE_RECOGNITION: 2. Open QMI[0m
+[0;32mI (2245) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (2255) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (2255) VOICE_RECOGNITION: 5. Go back[0m
+[0;32mI (2255) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3265) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (3265) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3265) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (3275) VOICE_RECOGNITION: ================================[0m
+[0;32mI (6285) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (6285) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (6285) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (6285) VOICE_RECOGNITION: Average amplitude: 301[0m
+[0;32mI (6285) VOICE_RECOGNITION: Peak amplitude: 4760[0m
+[0;32mI (6295) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (6295) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (9215) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (9215) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (10315) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (10315) VOICE_RECOGNITION: ================================[0m
+[0;32mI (10315) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (10325) VOICE_RECOGNITION: ================================[0m
+[0;32mI (13335) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (13335) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (13335) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (13335) VOICE_RECOGNITION: Average amplitude: 1164[0m
+[0;32mI (13335) VOICE_RECOGNITION: Peak amplitude: 32767[0m
+[0;32mI (13345) VOICE_RECOGNITION: Clipped samples: 21[0m
+[0;32mI (13345) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (15855) VOICE_RECOGNITION: ================================[0m
+[0;32mI (15855) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (15855) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (15865) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (15865) VOICE_RECOGNITION: Confidence: 0.179[0m
+[0;32mI (15865) VOICE_RECOGNITION: ================================[0m
+[0;32mI (15875) VOICE_RECOGNITION: Processing time: 2.53 seconds[0m
+[0;32mI (15885) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (15895) APP: VOICE EVENT: 1[0m
+[0;32mI (15895) APP: State change: 0 -> 1[0m
+[0;32mI (15895) APP: Speaker active[0m
+[0;32mI (15895) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (15895) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (15905) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (16675) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (17085) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (17485) APP: Speaker finished; microphone enabled[0m
+[0;32mI (18485) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (18485) VOICE_RECOGNITION: ================================[0m
+[0;32mI (18485) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (18495) VOICE_RECOGNITION: ================================[0m
+[0;32mI (21505) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (21505) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (21505) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (21505) VOICE_RECOGNITION: Average amplitude: 1168[0m
+[0;32mI (21505) VOICE_RECOGNITION: Peak amplitude: 32768[0m
+[0;32mI (21515) VOICE_RECOGNITION: Clipped samples: 20[0m
+[0;32mI (21515) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (23095) VOICE_RECOGNITION: ================================[0m
+[0;32mI (23095) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (23095) VOICE_RECOGNITION: Command ID: 3[0m
+[0;32mI (23105) VOICE_RECOGNITION: Command name: OPEN MAX[0m
+[0;32mI (23105) VOICE_RECOGNITION: Confidence: 0.163[0m
+[0;32mI (23105) VOICE_RECOGNITION: ================================[0m
+[0;32mI (23115) VOICE_RECOGNITION: Processing time: 1.60 seconds[0m
+[0;32mI (23125) VOICE_RECOGNITION: Executing voice command: OPEN MAX[0m
+[0;32mI (23135) APP: VOICE EVENT: 3[0m
+[0;32mI (23135) APP: State change: 1 -> 4[0m
+[0;32mI (23135) APP: Speaker active[0m
+[0;32mI (23135) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (23135) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (23145) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (24355) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (24755) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (25155) APP: Speaker finished; microphone enabled[0m
+[0;32mI (26165) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (26165) APP: State change: 4 -> 1[0m
+[0;32mI (26175) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (26175) VOICE_RECOGNITION: ================================[0m
+[0;32mI (26175) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (26185) VOICE_RECOGNITION: ================================[0m
+[0;32mI (29195) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (29195) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (29195) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (29195) VOICE_RECOGNITION: Average amplitude: 1474[0m
+[0;32mI (29195) VOICE_RECOGNITION: Peak amplitude: 32768[0m
+[0;32mI (29205) VOICE_RECOGNITION: Clipped samples: 61[0m
+[0;32mI (29205) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (32025) VOICE_RECOGNITION: ================================[0m
+[0;32mI (32025) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (32025) VOICE_RECOGNITION: Command ID: 2[0m
+[0;32mI (32035) VOICE_RECOGNITION: Command name: OPEN QMI[0m
+[0;32mI (32035) VOICE_RECOGNITION: Confidence: 0.173[0m
+[0;32mI (32035) VOICE_RECOGNITION: ================================[0m
+[0;32mI (32045) VOICE_RECOGNITION: Processing time: 2.83 seconds[0m
+[0;32mI (32055) VOICE_RECOGNITION: Executing voice command: OPEN QMI[0m
+[0;32mI (32075) APP: VOICE EVENT: 2[0m
+[0;32mI (32075) APP: State change: 1 -> 2[0m
+[0;32mI (32075) APP: Speaker active[0m
+[0;32mI (32075) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (32075) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (32075) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (33455) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (33855) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (34255) APP: Speaker finished; microphone enabled[0m
+[0;32mI (35255) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (35255) VOICE_RECOGNITION: ================================[0m
+[0;32mI (35255) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (35265) VOICE_RECOGNITION: ================================[0m
+[0;32mI (38275) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (38275) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (38275) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (38275) VOICE_RECOGNITION: Average amplitude: 373[0m
+[0;32mI (38275) VOICE_RECOGNITION: Peak amplitude: 3912[0m
+[0;32mI (38285) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (38285) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (41305) VOICE_RECOGNITION: Processing time: 3.02 seconds[0m
+[0;33mW (41305) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (42405) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (42405) VOICE_RECOGNITION: ================================[0m
+[0;32mI (42405) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (42415) VOICE_RECOGNITION: ================================[0m
+[0;32mI (45425) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (45425) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (45425) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (45425) VOICE_RECOGNITION: Average amplitude: 258[0m
+[0;32mI (45425) VOICE_RECOGNITION: Peak amplitude: 3892[0m
+[0;32mI (45435) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (45435) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (45805) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (45805) APP: State change: 2 -> 1[0m
+[0;32mI (48365) VOICE_RECOGNITION: Processing time: 2.93 seconds[0m
+[0;33mW (48365) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (49465) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (49465) VOICE_RECOGNITION: ================================[0m
+[0;32mI (49465) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (49475) VOICE_RECOGNITION: ================================[0m
+[0;32mI (52485) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (52485) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (52485) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (52485) VOICE_RECOGNITION: Average amplitude: 308[0m
+[0;32mI (52485) VOICE_RECOGNITION: Peak amplitude: 2952[0m
+[0;32mI (52495) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (52495) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (55415) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (55415) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (56515) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (56515) VOICE_RECOGNITION: ================================[0m
+[0;32mI (56515) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (56525) VOICE_RECOGNITION: ================================[0m
+[0;32mI (59535) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (59535) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (59535) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (59535) VOICE_RECOGNITION: Average amplitude: 1633[0m
+[0;32mI (59535) VOICE_RECOGNITION: Peak amplitude: 32768[0m
+[0;32mI (59545) VOICE_RECOGNITION: Clipped samples: 2[0m
+[0;32mI (59545) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (61915) VOICE_RECOGNITION: ================================[0m
+[0;32mI (61915) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (61915) VOICE_RECOGNITION: Command ID: 4[0m
+[0;32mI (61925) VOICE_RECOGNITION: Command name: OPEN BMP[0m
+[0;32mI (61925) VOICE_RECOGNITION: Confidence: 0.140[0m
+[0;32mI (61925) VOICE_RECOGNITION: ================================[0m
+[0;32mI (61935) VOICE_RECOGNITION: Processing time: 2.39 seconds[0m
+[0;32mI (61945) VOICE_RECOGNITION: Executing voice command: OPEN BMP[0m
+[0;32mI (61965) APP: VOICE EVENT: 4[0m
+[0;32mI (61965) APP: State change: 1 -> 3[0m
+[0;32mI (61965) APP: Speaker active[0m
+[0;32mI (61965) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (61965) SPEAKER_TEST: Playing voice: Opened BMP[0m
+[0;32mI (61965) SPEAKER_TEST: Samples: 18048, duration: 1.13 seconds[0m
+[0;32mI (63255) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (63645) SPEAKER_TEST: Voice playback completed: Opened BMP[0m
+[0;32mI (64045) APP: Speaker finished; microphone enabled[0m
+[0;32mI (65045) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (65045) VOICE_RECOGNITION: ================================[0m
+[0;32mI (65045) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (65055) VOICE_RECOGNITION: ================================[0m
+[0;32mI (65385) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (65385) APP: State change: 3 -> 1[0m
+[0;32mI (66125) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (66125) APP: State change: 1 -> 0[0m
+[0;32mI (68065) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (68065) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (68065) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (68065) VOICE_RECOGNITION: Average amplitude: 833[0m
+[0;32mI (68065) VOICE_RECOGNITION: Peak amplitude: 32767[0m
+[0;32mI (68075) VOICE_RECOGNITION: Clipped samples: 12[0m
+[0;32mI (68075) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (70585) VOICE_RECOGNITION: ================================[0m
+[0;32mI (70585) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (70585) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (70595) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (70595) VOICE_RECOGNITION: Confidence: 0.264[0m
+[0;32mI (70595) VOICE_RECOGNITION: ================================[0m
+[0;32mI (70605) VOICE_RECOGNITION: Processing time: 2.53 seconds[0m
+[0;32mI (70615) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (70625) APP: VOICE EVENT: 1[0m
+[0;32mI (70625) APP: State change: 0 -> 1[0m
+[0;32mI (70625) APP: Speaker active[0m
+[0;32mI (70625) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (70625) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (70635) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (71405) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (71815) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (72215) APP: Speaker finished; microphone enabled[0m
+[0;32mI (73215) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (73215) VOICE_RECOGNITION: ================================[0m
+[0;32mI (73215) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (73225) VOICE_RECOGNITION: ================================[0m
+[0;32mI (73365) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (73365) APP: State change: 1 -> 0[0m
+[0;32mI (76235) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (76235) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (76235) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (76235) VOICE_RECOGNITION: Average amplitude: 485[0m
+[0;32mI (76235) VOICE_RECOGNITION: Peak amplitude: 11912[0m
+[0;32mI (76245) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (76245) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (79165) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (79165) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (80265) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (80265) VOICE_RECOGNITION: ================================[0m
+[0;32mI (80265) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (80275) VOICE_RECOGNITION: ================================[0m
+[0;32mI (83285) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (83285) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (83285) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (83285) VOICE_RECOGNITION: Average amplitude: 332[0m
+[0;32mI (83285) VOICE_RECOGNITION: Peak amplitude: 3008[0m
+[0;32mI (83295) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (83295) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (86215) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (86215) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (87315) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (87315) VOICE_RECOGNITION: ================================[0m
+[0;32mI (87315) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (87325) VOICE_RECOGNITION: ================================[0m
+[0;32mI (90335) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (90335) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (90335) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (90335) VOICE_RECOGNITION: Average amplitude: 520[0m
+[0;32mI (90335) VOICE_RECOGNITION: Peak amplitude: 5172[0m
+[0;32mI (90345) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (90345) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (93265) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (93265) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (94365) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (94365) VOICE_RECOGNITION: ================================[0m
+[0;32mI (94365) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (94375) VOICE_RECOGNITION: ================================[0m
+[0;32mI (97385) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (97385) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (97385) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (97385) VOICE_RECOGNITION: Average amplitude: 1278[0m
+[0;32mI (97385) VOICE_RECOGNITION: Peak amplitude: 32768[0m
+[0;32mI (97395) VOICE_RECOGNITION: Clipped samples: 24[0m
+[0;32mI (97395) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (98705) VOICE_RECOGNITION: ================================[0m
+[0;32mI (98705) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (98705) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (98715) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (98715) VOICE_RECOGNITION: Confidence: 0.235[0m
+[0;32mI (98715) VOICE_RECOGNITION: ================================[0m
+[0;32mI (98725) VOICE_RECOGNITION: Processing time: 1.33 seconds[0m
+[0;32mI (98735) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (98745) APP: VOICE EVENT: 1[0m
+[0;32mI (98745) APP: State change: 0 -> 1[0m
+[0;32mI (98745) APP: Speaker active[0m
+[0;32mI (98745) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (98745) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (98755) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (99525) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (99935) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (100335) APP: Speaker finished; microphone enabled[0m
+[0;32mI (101335) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (101335) VOICE_RECOGNITION: ================================[0m
+[0;32mI (101335) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (101345) VOICE_RECOGNITION: ================================[0m
+[0;32mI (104355) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (104355) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (104355) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (104355) VOICE_RECOGNITION: Average amplitude: 1920[0m
+[0;32mI (104355) VOICE_RECOGNITION: Peak amplitude: 27500[0m
+[0;32mI (104365) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (104365) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (106935) VOICE_RECOGNITION: ================================[0m
+[0;32mI (106935) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (106935) VOICE_RECOGNITION: Command ID: 2[0m
+[0;32mI (106945) VOICE_RECOGNITION: Command name: OPEN QMI[0m
+[0;32mI (106945) VOICE_RECOGNITION: Confidence: 0.238[0m
+[0;32mI (106955) VOICE_RECOGNITION: ================================[0m
+[0;32mI (106955) VOICE_RECOGNITION: Processing time: 2.59 seconds[0m
+[0;32mI (106965) VOICE_RECOGNITION: Executing voice command: OPEN QMI[0m
+[0;32mI (106975) APP: VOICE EVENT: 2[0m
+[0;32mI (106975) APP: State change: 1 -> 2[0m
+[0;32mI (106975) APP: Speaker active[0m
+[0;32mI (106975) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (106975) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (106985) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (108355) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (108765) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (109165) APP: Speaker finished; microphone enabled[0m
+[0;32mI (110165) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (110165) VOICE_RECOGNITION: ================================[0m
+[0;32mI (110165) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (110175) VOICE_RECOGNITION: ================================[0m
+[0;32mI (113185) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (113185) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (113185) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (113185) VOICE_RECOGNITION: Average amplitude: 431[0m
+[0;32mI (113185) VOICE_RECOGNITION: Peak amplitude: 7392[0m
+[0;32mI (113195) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (113195) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (116235) VOICE_RECOGNITION: Processing time: 3.04 seconds[0m
+[0;33mW (116235) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (117335) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (117335) VOICE_RECOGNITION: ================================[0m
+[0;32mI (117335) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (117345) VOICE_RECOGNITION: ================================[0m
+[0;32mI (118355) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (118355) APP: State change: 2 -> 1[0m
+[0;32mI (119215) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (119215) APP: State change: 1 -> 0[0m
+[0;32mI (120105) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (120105) APP: State change: 0 -> 1[0m
+[0;32mI (120105) APP: Speaker active[0m
+[0;32mI (120105) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (120105) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (120115) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;33mW (120115) VOICE_RECOGNITION: Recording cancelled or failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (120885) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (121295) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (121695) APP: Speaker finished; microphone enabled[0m
+[0;32mI (122725) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (122725) VOICE_RECOGNITION: ================================[0m
+[0;32mI (122725) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (122735) VOICE_RECOGNITION: ================================[0m
+[0;32mI (125745) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (125745) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (125745) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (125745) VOICE_RECOGNITION: Average amplitude: 372[0m
+[0;32mI (125745) VOICE_RECOGNITION: Peak amplitude: 10840[0m
+[0;32mI (125755) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (125755) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (128665) VOICE_RECOGNITION: Processing time: 2.91 seconds[0m
+[0;33mW (128665) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (129765) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (129765) VOICE_RECOGNITION: ================================[0m
+[0;32mI (129765) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (129775) VOICE_RECOGNITION: ================================[0m
+[0;32mI (132785) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (132785) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (132785) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (132785) VOICE_RECOGNITION: Average amplitude: 604[0m
+[0;32mI (132785) VOICE_RECOGNITION: Peak amplitude: 11824[0m
+[0;32mI (132795) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (132795) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (134605) VOICE_RECOGNITION: ================================[0m
+[0;32mI (134605) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (134605) VOICE_RECOGNITION: Command ID: 3[0m
+[0;32mI (134615) VOICE_RECOGNITION: Command name: OPEN MAX[0m
+[0;32mI (134615) VOICE_RECOGNITION: Confidence: 0.538[0m
+[0;32mI (134625) VOICE_RECOGNITION: ================================[0m
+[0;32mI (134625) VOICE_RECOGNITION: Processing time: 1.83 seconds[0m
+[0;32mI (134635) VOICE_RECOGNITION: Executing voice command: OPEN MAX[0m
+[0;32mI (134655) APP: VOICE EVENT: 3[0m
+[0;32mI (134655) APP: State change: 1 -> 4[0m
+[0;32mI (134655) APP: Speaker active[0m
+[0;32mI (134655) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (134655) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (134655) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (135865) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (136275) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (136675) APP: Speaker finished; microphone enabled[0m
+[0;32mI (137475) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (137475) APP: State change: 4 -> 1[0m
+[0;32mI (137685) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (137685) VOICE_RECOGNITION: ================================[0m
+[0;32mI (137685) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m
+[0;32mI (137695) VOICE_RECOGNITION: ================================[0m
+[0;32mI (140705) VOICE_RECOGNITION: Recording completed[0m
+[0;32mI (140705) VOICE_RECOGNITION: Samples: 48000[0m
+[0;32mI (140705) VOICE_RECOGNITION: Recording time: 3.01 seconds[0m
+[0;32mI (140705) VOICE_RECOGNITION: Average amplitude: 276[0m
+[0;32mI (140705) VOICE_RECOGNITION: Peak amplitude: 3196[0m
+[0;32mI (140715) VOICE_RECOGNITION: Clipped samples: 0[0m
+[0;32mI (140715) VOICE_RECOGNITION: Processing voice command[0m
+[0;32mI (143635) VOICE_RECOGNITION: Processing time: 2.92 seconds[0m
+[0;33mW (143635) VOICE_RECOGNITION: NO COMMAND RECOGNIZED[0m
+[0;32mI (144735) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (144735) VOICE_RECOGNITION: ================================[0m
+[0;32mI (144735) VOICE_RECOGNITION: LISTENING - SAY ONE COMMAND[0m

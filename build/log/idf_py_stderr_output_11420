@@ -1,0 +1,130 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x4037998e: esp_cpu_wait_for_intr at C:/esp/v5.5.6/esp-idf/components/esp_hw_support/cpu.c:64
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420098dd: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:732
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4205b304: lv_ll_get_next at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_ll.c:246
+--- 0x42018188: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:100
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x42018177: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:96
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4037dff1: pcTaskGetName at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:2782
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4037dff1: pcTaskGetName at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:2782
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4037dff1: pcTaskGetName at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:2782
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4037dff1: pcTaskGetName at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:2782
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4205b304: lv_ll_get_next at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_ll.c:246
+--- 0x42018188: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:100
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4205b304: lv_ll_get_next at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_ll.c:246
+--- 0x42018188: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:100
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x400559dd: _xtos_set_intlevel in ROM
+--- 0x4037e026: vPortClearInterruptMaskFromISR at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560(inlined by) xTaskGetSchedulerState at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5031
+--- 0x4037c23c: xQueueReceive at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/queue.c:1540
+--- 0x42009887: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:698
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420180b9: lv_timer_delete at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:215
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420181a7: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:104
+--- 0x420098d5: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:725
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420098dd: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:732
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40377d26: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377179: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x420098dd: GUILabelTask at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:732
+--- 0x4037c51d: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+

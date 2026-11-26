@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

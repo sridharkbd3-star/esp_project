@@ -1,0 +1,14 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32
+CMake Error at C:/esp/v5.5.6/esp-idf/tools/cmake/build.cmake:633 (message):
+  ERROR: Cannot establish a connection to the component registry.  Are you
+  connected to the internet?
+
+  URL:
+  https://components-file.espressif.com/components/espressif/esp_lcd_touch_spd2010.json
+
+
+Call Stack (most recent call first):
+  C:/esp/v5.5.6/esp-idf/tools/cmake/project.cmake:752 (idf_build_process)
+  CMakeLists.txt:7 (project)
+
+

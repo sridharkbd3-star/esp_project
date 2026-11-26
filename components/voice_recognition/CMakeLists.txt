@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "voice_recognition.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        espressif__esp-sr
+        esp_driver_i2s
+        esp_partition
+        freertos
+        log
+        esp_timer
+        heap
+)

@@ -1,0 +1,27 @@
+Command: ninja all
+[1/2053] Move and Pack models...
+FAILED: srmodels/srmodels.bin C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/srmodels/srmodels.bin 
+C:\Windows\system32\cmd.exe /C "cd /D "C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\esp-idf\espressif__esp-sr" && python "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/espressif__esp-sr/model/movemodel.py" -d1 "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/sdkconfig" -d2 "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/espressif__esp-sr" -d3 "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build""
+
+ESP-SR Models Report
+Traceback (most recent call last):
+  File "C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\managed_components\espressif__esp-sr\model\movemodel.py", line 245, in <module>
+    print('\u2500' * 40)
+    ~~~~~^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-39: character maps to <undefined>
+[2/2053] Generating ../../partition_table/partition-table.bin
+Partition table binary generated. Contents:
+*******************************************************************************
+# ESP-IDF Partition Table
+# Name, Type, SubType, Offset, Size, Flags
+nvs,data,nvs,0x9000,24K,
+phy_init,data,phy,0xf000,4K,
+factory,app,factory,0x10000,4M,
+model,data,64,0x410000,6M,
+*******************************************************************************
+[3/2053] Generating C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/memory.ld linker script...
+[4/2053] Generating C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld.in linker script...
+ninja: build stopped: subcommand failed.

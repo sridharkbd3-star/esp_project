@@ -1,0 +1,63 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x400490d7: usb_uart_device_rx_one_char in ROM
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x4037b61d: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037b5e5: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x403830a1: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x42009f11: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:556
+--- 0x42062293: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x4037c2b1: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037b76c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x4037b61d: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037b5e5: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x403830a1: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x42009f11: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:556
+--- 0x42062293: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x4037c2b1: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037b76c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x4037b61d: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037b5e5: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x403830a1: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x42009f11: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:556
+--- 0x42062293: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x4037c2b1: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037b76c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x4037b61d: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x4037b5e5: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x403830a1: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4037b5db: _esp_error_check_failed at C:/esp/v5.5.6/esp-idf/components/esp_system/esp_err.c:49
+--- 0x42009e06: qmi_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:398
+--- 0x42009f11: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:556
+--- 0x42062293: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x4037c2b1: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- NOTE: IDF Monitor will decode all received data and close. If you want to stop the monitor immediately, press exit key again.
+--- 0x4037b76c: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- Multiple stop commands received, forcing quit monitor
+--- Multiple stop commands received, forcing quit monitor
+

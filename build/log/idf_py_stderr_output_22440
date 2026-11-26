@@ -1,0 +1,40 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x420078b5: s_test_psram at C:/esp/v5.5.6/esp-idf/components/esp_psram/system_layer/esp_psram.c:711
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40378aae: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377d65: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x4205c8d9: NoiseEstimation at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/noise_suppression/webrtc_ns.c:942(inlined by) WebRtcNs_AnalyzeCore at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/noise_suppression/webrtc_ns.c:1796
+--- 0x4205e639: WebRtcNs_Analyze at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/noise_suppression/webrtc_ns.c:2186
+--- 0x42065e56: ns_process at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/esp_ns.c:18
+--- 0x42059949: webrtc_process at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/esp_sr_webrtc.c:57
+--- 0x4205704b: afe_feed at /builds/speech-internal/esp_sr_lib/components/esp_audio_front_end/esp_afe_sr_1mic.c:664
+--- 0x42054fb2: microphone_feed_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:423
+--- 0x40380215: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40378aae: esp_crosscore_isr at C:/esp/v5.5.6/esp-idf/components/esp_system/crosscore_int.c:74
+--- 0x40377d65: _xt_lowint1 at C:/esp/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:1264
+--- 0x42007d85: uart_tx_char at C:/esp/v5.5.6/esp-idf/components/esp_driver_uart/src/uart_vfs.c:188
+--- 0x42008cd1: uart_write at C:/esp/v5.5.6/esp-idf/components/esp_driver_uart/src/uart_vfs.c:245
+--- 0x4200a5b6: esp_vfs_write at C:/esp/v5.5.6/esp-idf/components/vfs/vfs.c:982
+--- 0x420e84a2: write at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/syscalls/syswrite.c:11
+--- 0x42009fb1: console_write at C:/esp/v5.5.6/esp-idf/components/esp_vfs_console/vfs_console.c:83
+--- 0x4200a5b6: esp_vfs_write at C:/esp/v5.5.6/esp-idf/components/vfs/vfs.c:982
+--- 0x420e7d6a: __swrite at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/stdio.c:94
+--- 0x420e7291: __sflush_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:224
+--- 0x420e72e3: _fflush_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:278
+--- 0x420e79ad: __sfvwrite_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/fvwrite.c:251
+--- 0x420ef69f: __sprint_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:429(inlined by) __sprint_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:399
+--- 0x420ef596: _vfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1774
+--- 0x420e7de1: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vprintf.c:34
+--- 0x40386f23: esp_log_va at C:/esp/v5.5.6/esp-idf/components/log/src/log.c:43
+--- 0x40387069: esp_log_write at C:/esp/v5.5.6/esp-idf/components/log/src/os/log_write.c:42
+--- 0x4205707b: afe_feed at /builds/speech-internal/esp_sr_lib/components/esp_audio_front_end/esp_afe_sr_1mic.c:672
+--- 0x42054fb2: microphone_feed_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/voice_recognition/voice_recognition.c:423
+--- 0x40380215: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- ERROR: ClearCommError failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+--- Waiting for the device to reconnect.......................
+
