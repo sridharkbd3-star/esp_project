@@ -2239,3 +2239,44 @@
 1108	1515	8173651835279849	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
 1515	35862	8173651835441063	CMakeFiles/flash	98295e6a5cc0523
 1515	35862	8173651835441063	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/flash	98295e6a5cc0523
+667	1106	8173667353089472	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+667	1106	8173667353089472	bootloader/bootloader.elf	8736ceebe18462c5
+667	1106	8173667353089472	bootloader/bootloader.bin	8736ceebe18462c5
+667	1106	8173667353089472	bootloader/bootloader.map	8736ceebe18462c5
+667	1106	8173667353089472	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+667	1106	8173667353089472	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
+667	1106	8173667353089472	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
+667	1106	8173667353089472	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
+1109	1270	8173667357531375	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+1109	1270	8173667357531375	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+1270	1584	8173667362206206	CMakeFiles/bootloader-complete	3639b00656938cba
+1270	1584	8173667362206206	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+1270	1584	8173667362206206	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
+1270	1584	8173667362206206	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+483	2179	8173667351208924	esp-idf/voice_recognition/CMakeFiles/__idf_voice_recognition.dir/voice_recognition.c.obj	d09fc5ba2931ec1e
+2183	2998	8173667368275279	esp-idf/voice_recognition/libvoice_recognition.a	ffb926f4159147cb
+2998	76249	8173668108221612	esp-idf/esp_system/ld/sections.ld	c7c9027b61bbe856
+2998	76249	8173668108221612	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld	c7c9027b61bbe856
+76249	80601	8173668108849667	my_first_esp32.elf	d335eda557c5e2ee
+80603	81089	8173668157183567	.bin_timestamp	8882ccb8b613646
+80603	81089	8173668157183567	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/.bin_timestamp	8882ccb8b613646
+81090	81203	8173668157336607	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+81090	81203	8173668157336607	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+244	395	8173668453629458	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+244	395	8173668453629458	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+221	678	8173668453376992	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+221	678	8173668453376992	bootloader/bootloader.elf	8736ceebe18462c5
+221	678	8173668453376992	bootloader/bootloader.bin	8736ceebe18462c5
+221	678	8173668453376992	bootloader/bootloader.map	8736ceebe18462c5
+221	678	8173668453376992	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+221	678	8173668453376992	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
+221	678	8173668453376992	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
+221	678	8173668453376992	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
+679	783	8173668457959421	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+679	783	8173668457959421	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+783	1060	8173668461714632	CMakeFiles/bootloader-complete	3639b00656938cba
+783	1060	8173668461714632	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+783	1060	8173668461714632	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
+783	1060	8173668461714632	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+1061	34966	8173668461775920	CMakeFiles/flash	98295e6a5cc0523
+1061	34966	8173668461775920	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/flash	98295e6a5cc0523

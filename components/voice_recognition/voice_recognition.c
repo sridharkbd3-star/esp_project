@@ -29,6 +29,7 @@
 #define TAG "VOICE_RECOGNITION"
 
 #define MIC_PORT          I2S_NUM_1
+
 #define MIC_WS            GPIO_NUM_2
 #define MIC_BCLK          GPIO_NUM_15
 #define MIC_DIN           GPIO_NUM_39
@@ -37,18 +38,16 @@
 #define MIC_GAIN          4
 
 #define SAMPLE_RATE       16000
-#define RECORD_SECONDS    3
-#define RECORD_SAMPLES    (SAMPLE_RATE * RECORD_SECONDS)
 
-#define READ_SAMPLES      256
 #define MODEL_TIMEOUT     6000
-#define PADDING_MS        1000
-
-#define TEST_DELAY_MS     1000
 
 #define VOICE_TASK_STACK  8192
 #define VOICE_TASK_PRIO   3
 #define VOICE_TASK_CORE   1
+
+#define COMMAND_COOLDOWN_MS  800
+
+#define STAT_INTERVAL_US     5000000LL
 
 /* =========================================================
  * Global variables
@@ -59,6 +58,7 @@ static TaskHandle_t s_task = NULL;
 static i2s_chan_handle_t s_rx = NULL;
 
 static atomic_bool s_paused = false;
+
 static atomic_uint s_generation = 0;
 
 static srmodel_list_t *s_models = NULL;
@@ -67,12 +67,15 @@ static const esp_mn_iface_t *s_multinet = NULL;
 
 static model_iface_data_t *s_model_data = NULL;
 
-static int16_t *s_recording = NULL;
+static int32_t *s_raw_buffer = NULL;
+
 static int16_t *s_mn_buffer = NULL;
 
 static int s_mn_chunk = 0;
 
-static int32_t s_raw[READ_SAMPLES * 2];
+static int32_t s_dc = 0;
+
+static bool s_commands_allocated = false;
 
 static voice_command_callback_t s_callback = NULL;
 
@@ -85,12 +88,14 @@ static void *s_user_data = NULL;
 void voice_recognition_pause(void)
 {
     atomic_store(&s_paused, true);
+
     atomic_fetch_add(&s_generation, 1);
 }
 
 void voice_recognition_resume(void)
 {
     atomic_fetch_add(&s_generation, 1);
+
     atomic_store(&s_paused, false);
 }
 
@@ -99,7 +104,9 @@ bool voice_recognition_is_paused(void)
     return atomic_load(&s_paused);
 }
 
-static bool test_cancelled(unsigned int generation)
+static bool recognition_cancelled(
+    unsigned int generation
+)
 {
     return atomic_load(&s_paused) ||
            atomic_load(&s_generation) != generation;
@@ -134,7 +141,7 @@ static const char *command_name(int id)
 }
 
 /* =========================================================
- * Microphone close
+ * Microphone cleanup
  * ========================================================= */
 
 static void microphone_close(void)
@@ -150,7 +157,7 @@ static void microphone_close(void)
 }
 
 /* =========================================================
- * Microphone initialization
+ * Initialize microphone
  * ========================================================= */
 
 static esp_err_t microphone_init(void)
@@ -162,6 +169,15 @@ static esp_err_t microphone_init(void)
             MIC_PORT,
             I2S_ROLE_MASTER
         );
+
+    /*
+     * Increased DMA buffering helps tolerate
+     * temporary MultiNet processing delays.
+     */
+
+    channel_config.dma_desc_num = 12;
+
+    channel_config.dma_frame_num = 256;
 
     err = i2s_new_channel(
         &channel_config,
@@ -240,6 +256,8 @@ static esp_err_t microphone_init(void)
         return err;
     }
 
+    s_dc = 0;
+
     ESP_LOGI(
         TAG,
         "Microphone initialized: %d Hz",
@@ -265,6 +283,8 @@ static esp_err_t register_commands(void)
     if (err != ESP_OK) {
         return err;
     }
+
+    s_commands_allocated = true;
 
     esp_mn_commands_clear();
 
@@ -328,7 +348,7 @@ static esp_err_t register_commands(void)
 
     ESP_LOGI(
         TAG,
-        "Five commands registered"
+        "Five commands registered successfully"
     );
 
     esp_mn_commands_print();
@@ -356,7 +376,7 @@ static esp_err_t multinet_init(void)
 
     char *model_name = esp_srmodel_filter(
         s_models,
-        ESP_MN_PREFIX,
+        "mn7",
         ESP_MN_ENGLISH
     );
 
@@ -364,7 +384,7 @@ static esp_err_t multinet_init(void)
 
         ESP_LOGE(
             TAG,
-            "English MultiNet model not found"
+            "MultiNet7 English model not found"
         );
 
         return ESP_FAIL;
@@ -431,8 +451,32 @@ static esp_err_t multinet_init(void)
         return err;
     }
 
+    /* Stereo 32-bit microphone input buffer */
+
+    s_raw_buffer = heap_caps_malloc(
+        s_mn_chunk *
+        2 *
+        sizeof(int32_t),
+
+        MALLOC_CAP_INTERNAL |
+        MALLOC_CAP_8BIT
+    );
+
+    if (s_raw_buffer == NULL) {
+
+        ESP_LOGE(
+            TAG,
+            "Microphone buffer allocation failed"
+        );
+
+        return ESP_ERR_NO_MEM;
+    }
+
+    /* Mono 16-bit MultiNet input buffer */
+
     s_mn_buffer = heap_caps_malloc(
         s_mn_chunk * sizeof(int16_t),
+
         MALLOC_CAP_INTERNAL |
         MALLOC_CAP_8BIT
     );
@@ -451,44 +495,30 @@ static esp_err_t multinet_init(void)
 }
 
 /* =========================================================
- * Record microphone audio
+ * Read one continuous microphone frame
  * ========================================================= */
 
-static esp_err_t record_audio(
-    unsigned int generation
+static esp_err_t microphone_read_frame(
+    unsigned int generation,
+    uint32_t *average,
+    uint32_t *peak,
+    uint32_t *clipped
 )
 {
-    size_t total_samples = 0;
+    size_t required_bytes =
+        s_mn_chunk *
+        2 *
+        sizeof(int32_t);
 
-    int32_t dc = 0;
+    size_t total_bytes = 0;
 
-    uint64_t amplitude_sum = 0;
+    uint8_t *destination =
+        (uint8_t *)s_raw_buffer;
 
-    int32_t peak = 0;
+    while (total_bytes < required_bytes) {
 
-    uint32_t clipped = 0;
+        if (recognition_cancelled(generation)) {
 
-    int64_t start_time =
-        esp_timer_get_time();
-
-    ESP_LOGI(
-        TAG,
-        "================================"
-    );
-
-    ESP_LOGI(
-        TAG,
-        "LISTENING - SAY ONE COMMAND"
-    );
-
-    ESP_LOGI(
-        TAG,
-        "================================"
-    );
-
-    while (total_samples < RECORD_SAMPLES) {
-
-        if (test_cancelled(generation)) {
             return ESP_ERR_INVALID_STATE;
         }
 
@@ -496,9 +526,13 @@ static esp_err_t record_audio(
 
         esp_err_t err = i2s_channel_read(
             s_rx,
-            s_raw,
-            sizeof(s_raw),
+
+            destination + total_bytes,
+
+            required_bytes - total_bytes,
+
             &bytes_read,
+
             1000
         );
 
@@ -506,306 +540,173 @@ static esp_err_t record_audio(
             return err;
         }
 
-        size_t frames =
-            bytes_read /
-            (2 * sizeof(int32_t));
+        if (bytes_read == 0) {
+            return ESP_ERR_TIMEOUT;
+        }
 
-        for (size_t i = 0;
-             i < frames;
-             i++) {
+        total_bytes += bytes_read;
+    }
 
-            if (total_samples >=
-                RECORD_SAMPLES) {
-                break;
-            }
+    uint64_t amplitude_sum = 0;
 
-            int32_t sample =
-                s_raw[
-                    i * 2 + MIC_CHANNEL
-                ] >> 16;
+    uint32_t local_peak = 0;
 
-            /* Remove DC offset */
+    uint32_t local_clipped = 0;
 
-            dc += (sample - dc) / 256;
+    for (int i = 0;
+         i < s_mn_chunk;
+         i++) {
 
-            sample -= dc;
+        /*
+         * Extract the verified right
+         * microphone channel.
+         */
 
-            /* Apply microphone gain */
+        int32_t sample =
+            s_raw_buffer[
+                i * 2 + MIC_CHANNEL
+            ] >> 16;
 
-            sample *= MIC_GAIN;
+        /* Remove DC offset */
 
-            /* Prevent integer overflow */
+        s_dc += (sample - s_dc) / 256;
 
-            if (sample > 32767) {
+        sample -= s_dc;
 
-                sample = 32767;
+        /* Preserve the working gain */
 
-                clipped++;
+        sample *= MIC_GAIN;
 
-            } else if (sample < -32768) {
+        /* Prevent clipping overflow */
 
-                sample = -32768;
+        if (sample > 32767) {
 
-                clipped++;
-            }
+            sample = 32767;
 
-            s_recording[total_samples++] =
-                (int16_t)sample;
+            local_clipped++;
 
-            int32_t amplitude =
-                sample < 0 ? -sample : sample;
+        } else if (sample < -32768) {
 
-            amplitude_sum += amplitude;
+            sample = -32768;
 
-            if (amplitude > peak) {
-                peak = amplitude;
-            }
+            local_clipped++;
+        }
+
+        s_mn_buffer[i] = (int16_t)sample;
+
+        uint32_t amplitude =
+            sample < 0 ?
+            (uint32_t)(-sample) :
+            (uint32_t)sample;
+
+        amplitude_sum += amplitude;
+
+        if (amplitude > local_peak) {
+
+            local_peak = amplitude;
         }
     }
 
-    int64_t elapsed =
-        esp_timer_get_time() - start_time;
+    *average =
+        (uint32_t)(
+            amplitude_sum / s_mn_chunk
+        );
 
-    ESP_LOGI(
-        TAG,
-        "Recording completed"
-    );
+    *peak = local_peak;
 
-    ESP_LOGI(
-        TAG,
-        "Samples: %u",
-        (unsigned int)total_samples
-    );
-
-    ESP_LOGI(
-        TAG,
-        "Recording time: %.2f seconds",
-        (double)elapsed / 1000000.0
-    );
-
-    ESP_LOGI(
-        TAG,
-        "Average amplitude: %u",
-        (unsigned int)(
-            amplitude_sum / total_samples
-        )
-    );
-
-    ESP_LOGI(
-        TAG,
-        "Peak amplitude: %ld",
-        (long)peak
-    );
-
-    ESP_LOGI(
-        TAG,
-        "Clipped samples: %lu",
-        (unsigned long)clipped
-    );
+    *clipped = local_clipped;
 
     return ESP_OK;
 }
 
 /* =========================================================
- * Recognize and execute voice command
+ * Execute recognized command
  * ========================================================= */
 
-static void recognize_audio(
+static void execute_command(
+    int id,
+    float confidence,
     unsigned int generation
 )
 {
-    if (test_cancelled(generation)) {
+    if (recognition_cancelled(generation)) {
         return;
     }
 
-    s_multinet->clean(s_model_data);
-
-    const size_t padding_samples =
-        (SAMPLE_RATE * PADDING_MS) / 1000;
-
-    const size_t total_samples =
-        RECORD_SAMPLES + padding_samples;
-
-    bool detected = false;
-
-    int detected_id = 0;
-
-    int64_t start_time =
-        esp_timer_get_time();
-
-    ESP_LOGI(
-        TAG,
-        "Processing voice command"
-    );
-
-    for (size_t offset = 0;
-         offset < total_samples;
-         offset += s_mn_chunk) {
-
-        if (test_cancelled(generation)) {
-            break;
-        }
-
-        memset(
-            s_mn_buffer,
-            0,
-            s_mn_chunk * sizeof(int16_t)
-        );
-
-        for (int i = 0;
-             i < s_mn_chunk;
-             i++) {
-
-            size_t index = offset + i;
-
-            if (index < RECORD_SAMPLES) {
-
-                s_mn_buffer[i] =
-                    s_recording[index];
-            }
-        }
-
-        esp_mn_state_t state =
-            s_multinet->detect(
-                s_model_data,
-                s_mn_buffer
-            );
-
-        if (state ==
-            ESP_MN_STATE_DETECTED) {
-
-            esp_mn_results_t *results =
-                s_multinet->get_results(
-                    s_model_data
-                );
-
-            if (results != NULL &&
-                results->num > 0) {
-
-                int id =
-                    results->command_id[0];
-
-                float confidence =
-                    results->prob[0];
-
-                ESP_LOGI(
-                    TAG,
-                    "================================"
-                );
-
-                ESP_LOGI(
-                    TAG,
-                    "COMMAND DETECTED"
-                );
-
-                ESP_LOGI(
-                    TAG,
-                    "Command ID: %d",
-                    id
-                );
-
-                ESP_LOGI(
-                    TAG,
-                    "Command name: %s",
-                    command_name(id)
-                );
-
-                ESP_LOGI(
-                    TAG,
-                    "Confidence: %.3f",
-                    confidence
-                );
-
-                ESP_LOGI(
-                    TAG,
-                    "================================"
-                );
-
-                if (id >= VOICE_COMMAND_START &&
-                    id <= VOICE_COMMAND_BACK) {
-
-                    detected = true;
-
-                    detected_id = id;
-
-                    break;
-                }
-            }
-        }
-
-        if (state == ESP_MN_STATE_TIMEOUT) {
-            break;
-        }
-
-        /* Allow FreeRTOS idle task to run */
-
-        vTaskDelay(1);
-    }
-
-    int64_t elapsed =
-        esp_timer_get_time() - start_time;
-
-    ESP_LOGI(
-        TAG,
-        "Processing time: %.2f seconds",
-        (double)elapsed / 1000000.0
-    );
-
-    s_multinet->clean(s_model_data);
-
-    if (test_cancelled(generation)) {
-
-        ESP_LOGI(
-            TAG,
-            "Recognition cancelled"
-        );
-
-        return;
-    }
-
-    if (!detected) {
+    if (id < VOICE_COMMAND_START ||
+        id > VOICE_COMMAND_BACK) {
 
         ESP_LOGW(
             TAG,
-            "NO COMMAND RECOGNIZED"
+            "Invalid command ID: %d",
+            id
         );
 
         return;
     }
 
-    /* =====================================================
-     * Execute the recognized command.
-     * This enables screen navigation and speaker responses.
-     * ===================================================== */
+    ESP_LOGI(
+        TAG,
+        "================================"
+    );
 
-    if (s_callback != NULL) {
+    ESP_LOGI(
+        TAG,
+        "COMMAND DETECTED"
+    );
+
+    ESP_LOGI(
+        TAG,
+        "Command ID: %d",
+        id
+    );
+
+    ESP_LOGI(
+        TAG,
+        "Command name: %s",
+        command_name(id)
+    );
+
+    ESP_LOGI(
+        TAG,
+        "Confidence: %.3f",
+        confidence
+    );
+
+    ESP_LOGI(
+        TAG,
+        "================================"
+    );
+
+    if (s_callback != NULL &&
+        !recognition_cancelled(generation)) {
 
         ESP_LOGI(
             TAG,
             "Executing voice command: %s",
-            command_name(detected_id)
+            command_name(id)
         );
 
         s_callback(
-            (voice_command_t)detected_id,
+            (voice_command_t)id,
             s_user_data
         );
     }
 }
 
 /* =========================================================
- * Release resources
+ * Cleanup
  * ========================================================= */
 
 static void voice_cleanup(void)
 {
     microphone_close();
 
-    if (s_recording != NULL) {
+    if (s_raw_buffer != NULL) {
 
-        heap_caps_free(s_recording);
+        heap_caps_free(s_raw_buffer);
 
-        s_recording = NULL;
+        s_raw_buffer = NULL;
     }
 
     if (s_mn_buffer != NULL) {
@@ -815,10 +716,15 @@ static void voice_cleanup(void)
         s_mn_buffer = NULL;
     }
 
-    if (s_multinet != NULL &&
-        s_model_data != NULL) {
+    if (s_commands_allocated) {
 
         esp_mn_commands_free();
+
+        s_commands_allocated = false;
+    }
+
+    if (s_multinet != NULL &&
+        s_model_data != NULL) {
 
         s_multinet->destroy(
             s_model_data
@@ -838,7 +744,7 @@ static void voice_cleanup(void)
 }
 
 /* =========================================================
- * Voice recognition task
+ * Continuous voice recognition task
  * ========================================================= */
 
 static void voice_recognition_task(
@@ -860,21 +766,42 @@ static void voice_recognition_task(
         goto task_exit;
     }
 
-    s_recording = heap_caps_malloc(
-        RECORD_SAMPLES * sizeof(int16_t),
-        MALLOC_CAP_SPIRAM |
-        MALLOC_CAP_8BIT
-    );
+    err = microphone_init();
 
-    if (s_recording == NULL) {
+    if (err != ESP_OK) {
 
         ESP_LOGE(
             TAG,
-            "Recording buffer allocation failed"
+            "Microphone initialization failed: %s",
+            esp_err_to_name(err)
         );
 
         goto task_exit;
     }
+
+    s_multinet->clean(s_model_data);
+
+    unsigned int generation =
+        atomic_load(&s_generation);
+
+    int64_t last_command_time = 0;
+
+    int64_t last_stat_time =
+        esp_timer_get_time();
+
+    uint32_t frame_count = 0;
+
+    uint64_t processing_total = 0;
+
+    uint64_t processing_max = 0;
+
+    uint32_t clipping_total = 0;
+
+    uint32_t interval_peak = 0;
+
+    uint64_t amplitude_total = 0;
+
+    bool pause_logged = false;
 
     ESP_LOGI(
         TAG,
@@ -883,7 +810,7 @@ static void voice_recognition_task(
 
     ESP_LOGI(
         TAG,
-        "VOICE RECOGNITION READY"
+        "CONTINUOUS VOICE RECOGNITION READY"
     );
 
     ESP_LOGI(
@@ -894,13 +821,17 @@ static void voice_recognition_task(
 
     ESP_LOGI(
         TAG,
-        "Recording duration: %d seconds",
-        RECORD_SECONDS
+        "Always listening mode enabled"
     );
 
     ESP_LOGI(
         TAG,
         "Voice navigation enabled"
+    );
+
+    ESP_LOGI(
+        TAG,
+        "No wake word required"
     );
 
     ESP_LOGI(
@@ -921,68 +852,334 @@ static void voice_recognition_task(
 
     while (true) {
 
-        while (voice_recognition_is_paused()) {
-
-            vTaskDelay(
-                pdMS_TO_TICKS(50)
-            );
-        }
-
-        vTaskDelay(
-            pdMS_TO_TICKS(TEST_DELAY_MS)
-        );
+        /*
+         * Pause during speaker playback.
+         * Close microphone to discard
+         * buffered speaker audio.
+         */
 
         if (voice_recognition_is_paused()) {
-            continue;
-        }
 
-        unsigned int generation =
-            atomic_load(&s_generation);
+            if (!pause_logged) {
 
-        if (test_cancelled(generation)) {
-            continue;
-        }
+                ESP_LOGI(
+                    TAG,
+                    "Listening paused"
+                );
 
-        err = microphone_init();
+                microphone_close();
 
-        if (err != ESP_OK) {
+                s_multinet->clean(
+                    s_model_data
+                );
 
-            ESP_LOGE(
-                TAG,
-                "Microphone initialization failed: %s",
-                esp_err_to_name(err)
-            );
+                pause_logged = true;
+            }
 
             vTaskDelay(
-                pdMS_TO_TICKS(1000)
+                pdMS_TO_TICKS(20)
             );
 
             continue;
         }
 
-        err = record_audio(generation);
+        /*
+         * Restart microphone automatically
+         * after speaker playback.
+         */
 
-        microphone_close();
+        if (pause_logged ||
+            s_rx == NULL ||
+            atomic_load(&s_generation) !=
+            generation) {
+
+            microphone_close();
+
+            s_multinet->clean(
+                s_model_data
+            );
+
+            err = microphone_init();
+
+            if (err != ESP_OK) {
+
+                ESP_LOGE(
+                    TAG,
+                    "Microphone restart failed: %s",
+                    esp_err_to_name(err)
+                );
+
+                vTaskDelay(
+                    pdMS_TO_TICKS(500)
+                );
+
+                continue;
+            }
+
+            generation =
+                atomic_load(&s_generation);
+
+            pause_logged = false;
+
+            last_stat_time =
+                esp_timer_get_time();
+
+            frame_count = 0;
+
+            processing_total = 0;
+
+            processing_max = 0;
+
+            clipping_total = 0;
+
+            interval_peak = 0;
+
+            amplitude_total = 0;
+
+            ESP_LOGI(
+                TAG,
+                "Continuous listening resumed"
+            );
+        }
+
+        uint32_t average = 0;
+
+        uint32_t peak = 0;
+
+        uint32_t clipped = 0;
+
+        /*
+         * Read one frame.
+         * For 512 samples at 16 kHz,
+         * each frame contains 32 ms of audio.
+         */
+
+        err = microphone_read_frame(
+            generation,
+            &average,
+            &peak,
+            &clipped
+        );
 
         if (err != ESP_OK) {
 
-            ESP_LOGW(
-                TAG,
-                "Recording cancelled or failed: %s",
-                esp_err_to_name(err)
-            );
+            if (err != ESP_ERR_INVALID_STATE) {
+
+                ESP_LOGW(
+                    TAG,
+                    "Microphone read failed: %s",
+                    esp_err_to_name(err)
+                );
+
+                microphone_close();
+
+                s_multinet->clean(
+                    s_model_data
+                );
+
+                vTaskDelay(
+                    pdMS_TO_TICKS(50)
+                );
+            }
 
             continue;
         }
 
-        if (!test_cancelled(generation)) {
+        if (recognition_cancelled(generation)) {
 
-            recognize_audio(generation);
+            continue;
         }
 
-        vTaskDelay(
-            pdMS_TO_TICKS(100)
-        );
+        /*
+         * Feed audio directly to MultiNet7.
+         * No fixed recording duration.
+         */
+
+        int64_t processing_start =
+            esp_timer_get_time();
+
+        esp_mn_state_t state =
+            s_multinet->detect(
+                s_model_data,
+                s_mn_buffer
+            );
+
+        uint64_t processing_time =
+            esp_timer_get_time() -
+            processing_start;
+
+        frame_count++;
+
+        processing_total += processing_time;
+
+        amplitude_total += average;
+
+        clipping_total += clipped;
+
+        if (processing_time > processing_max) {
+
+            processing_max =
+                processing_time;
+        }
+
+        if (peak > interval_peak) {
+
+            interval_peak = peak;
+        }
+
+        if (recognition_cancelled(generation)) {
+
+            continue;
+        }
+
+        /* Command detected */
+
+        if (state == ESP_MN_STATE_DETECTED) {
+
+            esp_mn_results_t *results =
+                s_multinet->get_results(
+                    s_model_data
+                );
+
+            if (results != NULL &&
+                results->num > 0) {
+
+                int id =
+                    results->command_id[0];
+
+                float confidence =
+                    results->prob[0];
+
+                int64_t now =
+                    esp_timer_get_time();
+
+                bool cooldown_finished =
+                    last_command_time == 0 ||
+                    now - last_command_time >=
+                    COMMAND_COOLDOWN_MS * 1000LL;
+
+                if (cooldown_finished &&
+                    id >= VOICE_COMMAND_START &&
+                    id <= VOICE_COMMAND_BACK) {
+
+                    last_command_time = now;
+
+                    execute_command(
+                        id,
+                        confidence,
+                        generation
+                    );
+                }
+            }
+
+            s_multinet->clean(
+                s_model_data
+            );
+        }
+
+        /*
+         * Automatically reset recognition
+         * when the model reaches its timeout.
+         */
+
+        else if (state == ESP_MN_STATE_TIMEOUT) {
+
+            s_multinet->clean(
+                s_model_data
+            );
+        }
+
+        /* Periodic performance diagnostics */
+
+        int64_t now =
+            esp_timer_get_time();
+
+        int64_t elapsed =
+            now - last_stat_time;
+
+        if (elapsed >= STAT_INTERVAL_US &&
+            frame_count > 0) {
+
+            double sample_rate =
+                ((double)frame_count *
+                 s_mn_chunk *
+                 1000000.0) /
+                elapsed;
+
+            double average_processing_ms =
+                ((double)processing_total /
+                 frame_count) /
+                1000.0;
+
+            double frame_duration_ms =
+                ((double)s_mn_chunk /
+                 SAMPLE_RATE) *
+                1000.0;
+
+            ESP_LOGI(
+                TAG,
+                "Listening | Rate: %.0f Hz | "
+                "Average: %lu | Peak: %lu | "
+                "Clipped: %lu",
+                sample_rate,
+
+                (unsigned long)(
+                    amplitude_total /
+                    frame_count
+                ),
+
+                (unsigned long)interval_peak,
+
+                (unsigned long)clipping_total
+            );
+
+            ESP_LOGI(
+                TAG,
+                "MultiNet processing: "
+                "avg %.2f ms, max %.2f ms, "
+                "frame %.2f ms",
+
+                average_processing_ms,
+
+                (double)processing_max /
+                1000.0,
+
+                frame_duration_ms
+            );
+
+            if (sample_rate < 15000.0 ||
+                average_processing_ms >=
+                frame_duration_ms) {
+
+                ESP_LOGW(
+                    TAG,
+                    "Recognition processing "
+                    "may be falling behind "
+                    "real-time audio"
+                );
+            }
+
+            last_stat_time = now;
+
+            frame_count = 0;
+
+            processing_total = 0;
+
+            processing_max = 0;
+
+            clipping_total = 0;
+
+            interval_peak = 0;
+
+            amplitude_total = 0;
+        }
+
+        /*
+         * Give FreeRTOS idle task CPU time.
+         * Helps prevent watchdog starvation.
+         */
+
+        vTaskDelay(1);
     }
 
 task_exit:
@@ -1004,10 +1201,12 @@ esp_err_t voice_recognition_start(
 )
 {
     if (s_task != NULL) {
+
         return ESP_ERR_INVALID_STATE;
     }
 
     if (callback == NULL) {
+
         return ESP_ERR_INVALID_ARG;
     }
 
@@ -1022,11 +1221,17 @@ esp_err_t voice_recognition_start(
     BaseType_t result =
         xTaskCreatePinnedToCore(
             voice_recognition_task,
+
             "voice_recognition",
+
             VOICE_TASK_STACK,
+
             NULL,
+
             VOICE_TASK_PRIO,
+
             &s_task,
+
             VOICE_TASK_CORE
         );
 
