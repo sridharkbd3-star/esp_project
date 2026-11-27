@@ -250,6 +250,15 @@ static void lcd_flush_callback(
         (esp_lcd_panel_handle_t)
         lv_display_get_user_data(lv_display);
 
+    uint32_t width = area->x2 - area->x1 + 1;
+    uint32_t height = area->y2 - area->y1 + 1;
+
+    /* Correct RGB565 byte ordering */
+    lv_draw_sw_rgb565_swap(
+        color_map,
+        width * height
+    );
+
     esp_err_t err = esp_lcd_panel_draw_bitmap(
         panel,
         area->x1,

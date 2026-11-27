@@ -303,6 +303,15 @@ static esp_err_t register_commands(void)
     }
 
     err = esp_mn_commands_add(
+        VOICE_COMMAND_QMI,
+        "open motion"
+    );
+
+    if (err != ESP_OK) {
+        return err;
+    }
+
+    err = esp_mn_commands_add(
         VOICE_COMMAND_MAX,
         "open max"
     );
@@ -344,7 +353,7 @@ static esp_err_t register_commands(void)
 
     ESP_LOGI(
         TAG,
-        "Five commands registered successfully"
+        "Six phrases registered successfully"
     );
 
     esp_mn_commands_print();
@@ -836,7 +845,7 @@ static void voice_recognition_task(
     );
 
     ESP_LOGI(TAG, "1. Start");
-    ESP_LOGI(TAG, "2. Open QMI");
+    ESP_LOGI(TAG, "2. Open QMI / Open Motion");
     ESP_LOGI(TAG, "3. Open MAX");
     ESP_LOGI(TAG, "4. Open BMP");
     ESP_LOGI(TAG, "5. Go back");

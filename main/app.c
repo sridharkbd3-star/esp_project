@@ -1,3 +1,4 @@
+
 #include "app.h"
 #include "app_state.h"
 
@@ -22,9 +23,9 @@
 #include "voice_recognition.h"
 #include "ble_service.h"
 
-/* ---------------------------------------------------------
- * Configuration
- * --------------------------------------------------------- */
+/* =========================================================
+ * APPLICATION CONFIGURATION
+ * ========================================================= */
 
 #define APP_GUI_TASK_STACK_SIZE   16384
 #define APP_GUI_TASK_PRIORITY     4
@@ -44,32 +45,28 @@
 
 static const char *TAG = "APP";
 
-/* ---------------------------------------------------------
- * Application state
- * --------------------------------------------------------- */
+/* =========================================================
+ * APPLICATION STATE
+ * ========================================================= */
 
-static app_state_t s_current_state =
-    APP_STATE_HOME;
+static app_state_t s_current_state = APP_STATE_HOME;
 
 typedef enum {
-
     APP_VOICE_STARTED = 0,
     APP_VOICE_QMI,
     APP_VOICE_BMP,
     APP_VOICE_MAX
-
 } app_voice_t;
 
 static QueueHandle_t s_audio_queue = NULL;
-
 static QueueHandle_t s_voice_queue = NULL;
 
 static atomic_bool s_audio_busy =
     ATOMIC_VAR_INIT(false);
 
-/* ---------------------------------------------------------
- * Audio task
- * --------------------------------------------------------- */
+/* =========================================================
+ * AUDIO TASK
+ * ========================================================= */
 
 static void app_audio_task(void *arg)
 {
@@ -138,11 +135,6 @@ static void app_audio_task(void *arg)
             );
         }
 
-        /*
-         * Wait for remaining acoustic feedback
-         * to disappear before recognition resumes.
-         */
-
         vTaskDelay(
             pdMS_TO_TICKS(AUDIO_COOLDOWN_MS)
         );
@@ -163,9 +155,9 @@ static void app_audio_task(void *arg)
     }
 }
 
-/* ---------------------------------------------------------
- * Request recorded voice
- * --------------------------------------------------------- */
+/* =========================================================
+ * REQUEST RECORDED VOICE RESPONSE
+ * ========================================================= */
 
 static void app_request_voice(app_voice_t voice)
 {
@@ -213,9 +205,9 @@ static void app_request_voice(app_voice_t voice)
     }
 }
 
-/* ---------------------------------------------------------
- * Show current screen
- * --------------------------------------------------------- */
+/* =========================================================
+ * SHOW CURRENT SCREEN
+ * ========================================================= */
 
 static void app_show_current_screen(void)
 {
@@ -251,6 +243,12 @@ static void app_show_current_screen(void)
 
             break;
 
+        case APP_STATE_BLUETOOTH:
+
+            ui_show_bluetooth();
+
+            break;
+
         default:
 
             ESP_LOGW(TAG, "Unknown screen");
@@ -259,9 +257,9 @@ static void app_show_current_screen(void)
     }
 }
 
-/* ---------------------------------------------------------
- * Change application state
- * --------------------------------------------------------- */
+/* =========================================================
+ * CHANGE APPLICATION STATE
+ * ========================================================= */
 
 static void app_set_state(app_state_t new_state)
 {
@@ -282,9 +280,9 @@ static void app_set_state(app_state_t new_state)
     app_show_current_screen();
 }
 
-/* ---------------------------------------------------------
- * Common navigation
- * --------------------------------------------------------- */
+/* =========================================================
+ * COMMON NAVIGATION
+ * ========================================================= */
 
 static void app_handle_navigation(ui_event_t event)
 {
@@ -294,13 +292,9 @@ static void app_handle_navigation(ui_event_t event)
 
             if (s_current_state == APP_STATE_HOME) {
 
-                app_set_state(
-                    APP_STATE_SENSOR_MENU
-                );
+                app_set_state(APP_STATE_SENSOR_MENU);
 
-                app_request_voice(
-                    APP_VOICE_STARTED
-                );
+                app_request_voice(APP_VOICE_STARTED);
             }
 
             break;
@@ -341,6 +335,18 @@ static void app_handle_navigation(ui_event_t event)
 
             break;
 
+        case UI_EVENT_BLUETOOTH:
+
+            if (s_current_state ==
+                APP_STATE_SENSOR_MENU) {
+
+                app_set_state(APP_STATE_BLUETOOTH);
+
+                ESP_LOGI(TAG, "Bluetooth screen opened");
+            }
+
+            break;
+
         case UI_EVENT_BACK:
 
             if (s_current_state ==
@@ -349,14 +355,18 @@ static void app_handle_navigation(ui_event_t event)
                 app_set_state(APP_STATE_HOME);
 
             } else if (
+
                 s_current_state == APP_STATE_QMI ||
+
                 s_current_state == APP_STATE_BMP ||
-                s_current_state == APP_STATE_MAX
+
+                s_current_state == APP_STATE_MAX ||
+
+                s_current_state == APP_STATE_BLUETOOTH
+
             ) {
 
-                app_set_state(
-                    APP_STATE_SENSOR_MENU
-                );
+                app_set_state(APP_STATE_SENSOR_MENU);
             }
 
             break;
@@ -373,9 +383,9 @@ static void app_handle_navigation(ui_event_t event)
     }
 }
 
-/* ---------------------------------------------------------
- * Touchscreen event handler
- * --------------------------------------------------------- */
+/* =========================================================
+ * TOUCHSCREEN EVENT HANDLER
+ * ========================================================= */
 
 static void app_ui_event_handler(
     ui_event_t event,
@@ -392,11 +402,9 @@ static void app_ui_event_handler(
     app_handle_navigation(event);
 }
 
-/* ---------------------------------------------------------
- * Voice recognition callback
- *
- * Never modify LVGL directly from this task.
- * --------------------------------------------------------- */
+/* =========================================================
+ * VOICE RECOGNITION CALLBACK
+ * ========================================================= */
 
 static void app_voice_command_callback(
     voice_command_t command,
@@ -425,9 +433,9 @@ static void app_voice_command_callback(
     }
 }
 
-/* ---------------------------------------------------------
- * Handle voice navigation in GUI task
- * --------------------------------------------------------- */
+/* =========================================================
+ * HANDLE VOICE COMMANDS IN GUI TASK
+ * ========================================================= */
 
 static void app_handle_voice_command(
     voice_command_t command)
@@ -450,9 +458,7 @@ static void app_handle_voice_command(
 
             if (s_current_state == APP_STATE_HOME) {
 
-                app_handle_navigation(
-                    UI_EVENT_START
-                );
+                app_handle_navigation(UI_EVENT_START);
 
             } else {
 
@@ -469,9 +475,7 @@ static void app_handle_voice_command(
             if (s_current_state ==
                 APP_STATE_SENSOR_MENU) {
 
-                app_handle_navigation(
-                    UI_EVENT_QMI
-                );
+                app_handle_navigation(UI_EVENT_QMI);
             }
 
             break;
@@ -481,9 +485,7 @@ static void app_handle_voice_command(
             if (s_current_state ==
                 APP_STATE_SENSOR_MENU) {
 
-                app_handle_navigation(
-                    UI_EVENT_MAX
-                );
+                app_handle_navigation(UI_EVENT_MAX);
             }
 
             break;
@@ -493,18 +495,14 @@ static void app_handle_voice_command(
             if (s_current_state ==
                 APP_STATE_SENSOR_MENU) {
 
-                app_handle_navigation(
-                    UI_EVENT_BMP
-                );
+                app_handle_navigation(UI_EVENT_BMP);
             }
 
             break;
 
         case VOICE_COMMAND_BACK:
 
-            app_handle_navigation(
-                UI_EVENT_BACK
-            );
+            app_handle_navigation(UI_EVENT_BACK);
 
             break;
 
@@ -520,54 +518,48 @@ static void app_handle_voice_command(
     }
 }
 
-/* ---------------------------------------------------------
- * Update QMI screen
- * --------------------------------------------------------- */
+/* =========================================================
+ * NEW QMI8658 STRUCTURED UPDATE
+ *
+ * Pass all six sensor values directly to the UI.
+ * No multiline text formatting is required.
+ * ========================================================= */
 
 static void app_update_qmi(
     const sensor_snapshot_t *snapshot)
 {
-    char text[256];
+    if (snapshot == NULL ||
+        snapshot->qmi_status != SENSOR_STATUS_OK) {
 
-    if (snapshot->qmi_status != SENSOR_STATUS_OK) {
-
-        ui_set_qmi_text(
-            "QMI8658 unavailable\n"
-            "Check sensor connection"
+        ui_set_qmi_values(
+            false,
+            0.0f,
+            0.0f,
+            0.0f,
+            0.0f,
+            0.0f,
+            0.0f
         );
 
         return;
     }
 
-    snprintf(
-        text,
-        sizeof(text),
+    ui_set_qmi_values(
+        true,
 
-        "ACCELEROMETER\n"
-        "X: %.2f\n"
-        "Y: %.2f\n"
-        "Z: %.2f\n"
-        "\n"
-        "GYROSCOPE\n"
-        "X: %.2f\n"
-        "Y: %.2f\n"
-        "Z: %.2f",
+        snapshot->qmi.accel.x,
+        snapshot->qmi.accel.y,
+        snapshot->qmi.accel.z,
 
-        (double)snapshot->qmi.accel.x,
-        (double)snapshot->qmi.accel.y,
-        (double)snapshot->qmi.accel.z,
-
-        (double)snapshot->qmi.gyro.x,
-        (double)snapshot->qmi.gyro.y,
-        (double)snapshot->qmi.gyro.z
+        snapshot->qmi.gyro.x,
+        snapshot->qmi.gyro.y,
+        snapshot->qmi.gyro.z
     );
-
-    ui_set_qmi_text(text);
 }
 
-/* ---------------------------------------------------------
- * Update BMP screen
- * --------------------------------------------------------- */
+/* =========================================================
+ * UPDATE BMP280 SCREEN
+ * ========================================================= */
 
 static void app_update_bmp(
     const sensor_snapshot_t *snapshot)
@@ -601,9 +593,9 @@ static void app_update_bmp(
     ui_set_bmp_text(text);
 }
 
-/* ---------------------------------------------------------
- * Update MAX screen
- * --------------------------------------------------------- */
+/* =========================================================
+ * UPDATE MAX30100 SCREEN
+ * ========================================================= */
 
 static void app_update_max(
     const sensor_snapshot_t *snapshot)
@@ -639,15 +631,32 @@ static void app_update_max(
     ui_set_max_text(text);
 }
 
-/* ---------------------------------------------------------
- * Refresh active sensor screen
- * --------------------------------------------------------- */
+/* =========================================================
+ * REFRESH ACTIVE SENSOR SCREEN
+ * ========================================================= */
 
 static void app_refresh_sensor_screen(void)
 {
+    /*
+     * Do not request a sensor snapshot when the
+     * active page does not display sensor values.
+     */
+
+    if (s_current_state != APP_STATE_QMI &&
+        s_current_state != APP_STATE_BMP &&
+        s_current_state != APP_STATE_MAX) {
+
+        return;
+    }
+
     sensor_snapshot_t snapshot;
 
     if (!sensor_service_get_snapshot(&snapshot)) {
+
+        if (s_current_state == APP_STATE_QMI) {
+
+            app_update_qmi(NULL);
+        }
 
         return;
     }
@@ -678,9 +687,11 @@ static void app_refresh_sensor_screen(void)
     }
 }
 
-/* ---------------------------------------------------------
- * GUI task
- * --------------------------------------------------------- */
+/* =========================================================
+ * GUI TASK
+ *
+ * Runs on Core 0.
+ * ========================================================= */
 
 static void app_gui_task(void *arg)
 {
@@ -697,6 +708,8 @@ static void app_gui_task(void *arg)
 
         voice_command_t command;
 
+        /* Process queued voice commands */
+
         if (s_voice_queue != NULL) {
 
             if (xQueueReceive(
@@ -709,6 +722,8 @@ static void app_gui_task(void *arg)
             }
         }
 
+        /* Refresh sensor values every 200 ms */
+
         TickType_t now = xTaskGetTickCount();
 
         if ((now - last_refresh) >= refresh_ticks) {
@@ -718,6 +733,8 @@ static void app_gui_task(void *arg)
             app_refresh_sensor_screen();
         }
 
+        /* LVGL and touchscreen processing */
+
         display_handler();
 
         vTaskDelay(
@@ -726,18 +743,15 @@ static void app_gui_task(void *arg)
     }
 }
 
-/* ---------------------------------------------------------
- * Initialize application
- * --------------------------------------------------------- */
+/* =========================================================
+ * APPLICATION INITIALIZATION
+ * ========================================================= */
 
 void app_init(void)
 {
-    ESP_LOGI(
-        TAG,
-        "Starting multi-sensor application"
-    );
+    ESP_LOGI(TAG, "Starting NEXUS Sensor Hub");
 
-    /* Initialize board */
+    /* STEP 1: Initialize board */
 
     ESP_ERROR_CHECK(board_init());
 
@@ -751,7 +765,7 @@ void app_init(void)
         return;
     }
 
-    /* Scan I2C bus */
+    /* STEP 2: Scan I2C bus */
 
     ESP_LOGI(TAG, "Scanning I2C bus");
 
@@ -767,11 +781,11 @@ void app_init(void)
         );
     }
 
-    /* Initialize display */
+    /* STEP 3: Initialize display */
 
     ESP_ERROR_CHECK(display_init(bus));
 
-    /* Initialize user interface */
+    /* STEP 4: Initialize UI */
 
     ESP_ERROR_CHECK(ui_init());
 
@@ -784,7 +798,7 @@ void app_init(void)
 
     app_show_current_screen();
 
-    /* Initialize sensor service */
+    /* STEP 5: Initialize sensor service */
 
     esp_err_t sensor_result =
         sensor_service_init(bus);
@@ -798,14 +812,14 @@ void app_init(void)
         );
     }
 
-    /* Create audio queue */
+    /* STEP 6: Create audio queue */
 
     s_audio_queue = xQueueCreate(
         APP_AUDIO_QUEUE_LENGTH,
         sizeof(app_voice_t)
     );
 
-    /* Create voice command queue */
+    /* STEP 7: Create voice queue */
 
     s_voice_queue = xQueueCreate(
         APP_VOICE_QUEUE_LENGTH,
@@ -814,13 +828,10 @@ void app_init(void)
 
     if (s_voice_queue == NULL) {
 
-        ESP_LOGE(
-            TAG,
-            "Voice queue creation failed"
-        );
+        ESP_LOGE(TAG, "Voice queue creation failed");
     }
 
-    /* Start audio task */
+    /* STEP 8: Start audio task */
 
     if (s_audio_queue != NULL) {
 
@@ -849,13 +860,10 @@ void app_init(void)
 
     } else {
 
-        ESP_LOGE(
-            TAG,
-            "Audio queue creation failed"
-        );
+        ESP_LOGE(TAG, "Audio queue creation failed");
     }
 
-    /* Start GUI task */
+    /* STEP 9: Start GUI task */
 
     BaseType_t gui_result =
         xTaskCreatePinnedToCore(
@@ -870,15 +878,12 @@ void app_init(void)
 
     if (gui_result != pdPASS) {
 
-        ESP_LOGE(
-            TAG,
-            "GUI task creation failed"
-        );
+        ESP_LOGE(TAG, "GUI task creation failed");
 
         return;
     }
 
-    /* Start offline voice recognition */
+    /* STEP 10: Start offline voice recognition */
 
     if (s_voice_queue != NULL) {
 
@@ -905,17 +910,14 @@ void app_init(void)
         }
     }
 
-    /* -----------------------------------------------------
-     * Start Bluetooth Low Energy service
-     * ----------------------------------------------------- */
+    /* STEP 11: Start BLE service */
 
     ESP_LOGI(
         TAG,
         "Starting Bluetooth Low Energy service"
     );
 
-    esp_err_t ble_result =
-        ble_service_start();
+    esp_err_t ble_result = ble_service_start();
 
     if (ble_result == ESP_OK) {
 
@@ -933,10 +935,8 @@ void app_init(void)
         );
     }
 
-    /* Application initialization completed */
-
     ESP_LOGI(
         TAG,
-        "Application initialized successfully"
+        "NEXUS Sensor Hub initialized successfully"
     );
 }
