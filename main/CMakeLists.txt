@@ -16,6 +16,7 @@ idf_component_register(
         microphone
         esp_driver_i2c
         voice_recognition
+        ble_service
         freertos
         log
 )

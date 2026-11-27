@@ -20,6 +20,7 @@
 #include "i2c_scanner.h"
 #include "speaker_test.h"
 #include "voice_recognition.h"
+#include "ble_service.h"
 
 /* ---------------------------------------------------------
  * Configuration
@@ -265,6 +266,7 @@ static void app_show_current_screen(void)
 static void app_set_state(app_state_t new_state)
 {
     if (s_current_state == new_state) {
+
         return;
     }
 
@@ -403,6 +405,7 @@ static void app_voice_command_callback(
     (void)user_data;
 
     if (s_voice_queue == NULL) {
+
         return;
     }
 
@@ -734,6 +737,8 @@ void app_init(void)
         "Starting multi-sensor application"
     );
 
+    /* Initialize board */
+
     ESP_ERROR_CHECK(board_init());
 
     i2c_master_bus_handle_t bus =
@@ -745,6 +750,8 @@ void app_init(void)
 
         return;
     }
+
+    /* Scan I2C bus */
 
     ESP_LOGI(TAG, "Scanning I2C bus");
 
@@ -760,7 +767,11 @@ void app_init(void)
         );
     }
 
+    /* Initialize display */
+
     ESP_ERROR_CHECK(display_init(bus));
+
+    /* Initialize user interface */
 
     ESP_ERROR_CHECK(ui_init());
 
@@ -772,6 +783,8 @@ void app_init(void)
     s_current_state = APP_STATE_HOME;
 
     app_show_current_screen();
+
+    /* Initialize sensor service */
 
     esp_err_t sensor_result =
         sensor_service_init(bus);
@@ -891,6 +904,36 @@ void app_init(void)
             );
         }
     }
+
+    /* -----------------------------------------------------
+     * Start Bluetooth Low Energy service
+     * ----------------------------------------------------- */
+
+    ESP_LOGI(
+        TAG,
+        "Starting Bluetooth Low Energy service"
+    );
+
+    esp_err_t ble_result =
+        ble_service_start();
+
+    if (ble_result == ESP_OK) {
+
+        ESP_LOGI(
+            TAG,
+            "BLE service started successfully"
+        );
+
+    } else {
+
+        ESP_LOGW(
+            TAG,
+            "BLE service failed: %s",
+            esp_err_to_name(ble_result)
+        );
+    }
+
+    /* Application initialization completed */
 
     ESP_LOGI(
         TAG,

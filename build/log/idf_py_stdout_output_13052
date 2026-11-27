@@ -1,0 +1,522 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x420078b5
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=d5fbch (876476) map[0m
+[0;32mI (236) esp_image: segment 1: paddr=000e5fe4 vaddr=3fc9fc00 size=0741ch ( 29724) load[0m
+[0;32mI (242) esp_image: segment 2: paddr=000ed408 vaddr=40374000 size=02c10h ( 11280) load[0m
+[0;32mI (245) esp_image: segment 3: paddr=000f0020 vaddr=42000020 size=d8f28h (888616) map[0m
+[0;32mI (406) esp_image: segment 4: paddr=001c8f50 vaddr=40376c10 size=18f78h (102264) load[0m
+[0;32mI (429) esp_image: segment 5: paddr=001e1ed0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (441) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (447) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (447) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (447) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (449) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (454) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (458) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (462) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (467) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (472) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (476) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (482) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (486) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (491) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (494) esp_psram: Speed: 80MHz[0m
+[0;32mI (497) cpu_start: Multicore app[0m
+[0;32mI (932) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (940) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (941) cpu_start: Pro cpu start user code[0m
+[0;32mI (941) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (943) app_init: Application information:[0m
+[0;32mI (947) app_init: Project name:     my_first_esp32[0m
+[0;32mI (951) app_init: App version:      9e2bce5-dirty[0m
+[0;32mI (956) app_init: Compile time:     Nov 26 2026 11:05:32[0m
+[0;32mI (961) app_init: ELF file SHA256:  516199d0f...[0m
+[0;32mI (965) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (969) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (973) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (977) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (980) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (987) heap_init: At 3FCB8390 len 00031380 (196 KiB): RAM[0m
+[0;32mI (992) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (997) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1002) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1008) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1015) spi_flash: detected chip: generic[0m
+[0;32mI (1018) spi_flash: flash io: dio[0m
+[0;32mI (1021) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1028) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1043) main_task: Started on CPU0[0m
+[0;32mI (1043) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1053) main_task: Calling app_main()[0m
+[0;32mI (1053) APP: Starting multi-sensor application[0m
+[0;32mI (1063) BOARD: Board initialized[0m
+[0;32mI (1063) APP: Scanning I2C bus[0m
+[0;32mI (1063) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1073) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1083) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1083) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1093) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1093) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1093) DISPLAY: Initializing LCD[0m
+[0;32mI (1273) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1423) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1423) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1423) DISPLAY: Touch initialized[0m
+[0;32mI (1423) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1433) UI: Creating five LVGL screens[0m
+[0;32mI (1473) UI: UI initialization complete[0m
+[0;32mI (1473) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1473) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1473) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1473) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1483) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1483) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1483) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1493) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1493) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1503) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1503) APP: Audio task started[0m
+[0;32mI (1503) APP: GUI task started[0m
+[0;32mI (1503) MODEL_LOADER: The storage free size is 22784 KB[0m
+[0;32mI (1513) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1523) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1523) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (1503) APP: Voice recognition started[0m
+[0;32mI (1563) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (1563) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (1573) BLE_SERVICE: Internal heap before BLE: 115511 bytes[0m
+[1;31mE (1583) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1583) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1583) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1593) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1603) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (1603) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (1603) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1613) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (1623) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (1633) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1633) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1633) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1643) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1733) BLE_SERVICE: Preferred ATT MTU: 128 bytes[0m
+[0;32mI (1733) BLE_SERVICE: Combined QMI BLE data task started[0m
+[0;32mI (1733) BLE_SERVICE: NimBLE host task started[0m
+[0;32mI (1733) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1743) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1743) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (1753) BLE_SERVICE: Combined sensor characteristic handle: 16[0m
+[0;32mI (1753) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1763) NimBLE: disc_mode=2[0m
+[0;32mI (1763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (1773) NimBLE: [0m
+
+[0;32mI (1773) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (1773) BLE_SERVICE: Internal heap after BLE: 39871 bytes[0m
+[0;32mI (1783) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (1783) BLE_SERVICE: Data source: QMI8658[0m
+[0;32mI (1793) BLE_SERVICE: Transmission mode: Combined sensor data[0m
+[0;32mI (1793) BLE_SERVICE: Sensor characteristics: 1[0m
+[0;32mI (1803) BLE_SERVICE: Notification interval: 1000 ms[0m
+[0;32mI (1803) APP: BLE service started successfully[0m
+[0;32mI (1813) APP: Application initialized successfully[0m
+[0;32mI (1813) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2373) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2433) VOICE_RECOGNITION: Five commands registered successfully[0m
+[0;32mI (2433) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2433) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2433) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2443) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2443) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2453) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2453) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2463) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2473) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2473) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (2483) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (2483) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (2493) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (2493) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (2493) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (2503) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (2503) VOICE_RECOGNITION: 2. Open QMI[0m
+[0;32mI (2513) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (2513) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (2513) VOICE_RECOGNITION: 5. Go back[0m
+[0;32mI (2523) VOICE_RECOGNITION: ================================[0m
+[0;32mI (4113) BLE_SERVICE: Mobile connected[0m
+[0;32mI (4113) BLE_SERVICE: Connection handle: 1[0m
+[0;32mI (4113) BLE_SERVICE: Initial ATT MTU: 23[0m
+[0;32mI (7473) VOICE_RECOGNITION: Listening | Rate: 15965 Hz | Average: 320 | Peak: 3360 | Clipped: 0[0m
+[0;32mI (7473) VOICE_RECOGNITION: MultiNet processing: avg 14.98 ms, max 23.76 ms, frame 32.00 ms[0m
+[0;32mI (12493) VOICE_RECOGNITION: Listening | Rate: 16020 Hz | Average: 281 | Peak: 2972 | Clipped: 0[0m
+[0;32mI (12493) VOICE_RECOGNITION: MultiNet processing: avg 13.72 ms, max 22.89 ms, frame 32.00 ms[0m
+[0;32mI (12933) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;33mW (13733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=59[0m
+[0;33mW (13733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (14133) VOICE_RECOGNITION: ================================[0m
+[0;32mI (14133) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (14133) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (14133) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (14143) VOICE_RECOGNITION: Confidence: 0.162[0m
+[0;32mI (14143) VOICE_RECOGNITION: ================================[0m
+[0;32mI (14153) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (14163) APP: VOICE EVENT: 1[0m
+[0;32mI (14163) APP: State change: 0 -> 1[0m
+[0;32mI (14163) APP: Speaker active[0m
+[0;32mI (14173) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (14173) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (14173) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (14183) VOICE_RECOGNITION: Listening paused[0m
+[0;33mW (14733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=58[0m
+[0;33mW (14733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (14943) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (15353) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;33mW (15733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (15733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (15753) APP: Speaker finished; microphone enabled[0m
+[0;32mI (15753) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (15753) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;33mW (16733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=58[0m
+[0;33mW (16733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (17733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=56[0m
+[0;33mW (17733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (18733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (18733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (19733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (19733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (20733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=56[0m
+[0;33mW (20733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (20773) VOICE_RECOGNITION: Listening | Rate: 15931 Hz | Average: 435 | Peak: 4452 | Clipped: 0[0m
+[0;32mI (20773) VOICE_RECOGNITION: MultiNet processing: avg 15.07 ms, max 22.46 ms, frame 32.00 ms[0m
+[0;33mW (21733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (21733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (22733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (22733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (23733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=57[0m
+[0;33mW (23733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (24733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=57[0m
+[0;33mW (24733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (25733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=57[0m
+[0;33mW (25733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (25783) VOICE_RECOGNITION: Listening | Rate: 16037 Hz | Average: 362 | Peak: 3672 | Clipped: 0[0m
+[0;32mI (25783) VOICE_RECOGNITION: MultiNet processing: avg 13.11 ms, max 24.10 ms, frame 32.00 ms[0m
+[0;33mW (26733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=60[0m
+[0;33mW (26733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (27653) BLE_SERVICE: Sensor notifications: DISABLED[0m
+[0;32mI (30783) VOICE_RECOGNITION: Listening | Rate: 15974 Hz | Average: 596 | Peak: 5420 | Clipped: 0[0m
+[0;32mI (30783) VOICE_RECOGNITION: MultiNet processing: avg 14.79 ms, max 23.13 ms, frame 32.00 ms[0m
+[0;32mI (35813) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 446 | Peak: 5136 | Clipped: 0[0m
+[0;32mI (35813) VOICE_RECOGNITION: MultiNet processing: avg 14.61 ms, max 22.45 ms, frame 32.00 ms[0m
+[0;32mI (40823) VOICE_RECOGNITION: Listening | Rate: 16052 Hz | Average: 507 | Peak: 9584 | Clipped: 0[0m
+[0;32mI (40823) VOICE_RECOGNITION: MultiNet processing: avg 14.89 ms, max 23.17 ms, frame 32.00 ms[0m
+[0;32mI (45843) VOICE_RECOGNITION: Listening | Rate: 15989 Hz | Average: 522 | Peak: 6748 | Clipped: 0[0m
+[0;32mI (45843) VOICE_RECOGNITION: MultiNet processing: avg 13.04 ms, max 22.76 ms, frame 32.00 ms[0m
+[0;32mI (46503) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;33mW (46733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=59[0m
+[0;33mW (46733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (47733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=58[0m
+[0;33mW (47733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (48033) BLE_SERVICE: Sensor notifications: DISABLED[0m
+[0;32mI (50513) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;33mW (50733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (50733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (50853) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 477 | Peak: 4432 | Clipped: 0[0m
+[0;32mI (50853) VOICE_RECOGNITION: MultiNet processing: avg 14.22 ms, max 24.48 ms, frame 32.00 ms[0m
+[0;33mW (51733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (51733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (52733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (52733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (53733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (53733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (54733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (54733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (55733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (55733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (55863) VOICE_RECOGNITION: Listening | Rate: 16035 Hz | Average: 472 | Peak: 4536 | Clipped: 0[0m
+[0;32mI (55863) VOICE_RECOGNITION: MultiNet processing: avg 14.92 ms, max 23.55 ms, frame 32.00 ms[0m
+[0;33mW (56733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (56733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (57733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (57733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (58733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (58733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (59733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (59733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (60733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (60733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (60863) VOICE_RECOGNITION: Listening | Rate: 15973 Hz | Average: 343 | Peak: 6144 | Clipped: 0[0m
+[0;32mI (60863) VOICE_RECOGNITION: MultiNet processing: avg 13.73 ms, max 24.11 ms, frame 32.00 ms[0m
+[0;33mW (61733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=56[0m
+[0;33mW (61733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (62733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (62733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (63733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (63733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (64733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (64733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (65733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (65733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (65883) VOICE_RECOGNITION: Listening | Rate: 16008 Hz | Average: 425 | Peak: 2736 | Clipped: 0[0m
+[0;32mI (65883) VOICE_RECOGNITION: MultiNet processing: avg 14.00 ms, max 22.43 ms, frame 32.00 ms[0m
+[0;33mW (66733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (66733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (67733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (67733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (68733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (68733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (69733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=53[0m
+[0;33mW (69733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (70733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (70733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (70893) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 467 | Peak: 2932 | Clipped: 0[0m
+[0;32mI (70903) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 23.54 ms, frame 32.00 ms[0m
+[0;33mW (71733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (71733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (72733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (72733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (73733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=53[0m
+[0;33mW (73733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (74733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (74733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (75733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=53[0m
+[0;33mW (75733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (75943) VOICE_RECOGNITION: Listening | Rate: 15947 Hz | Average: 461 | Peak: 3156 | Clipped: 0[0m
+[0;32mI (75943) VOICE_RECOGNITION: MultiNet processing: avg 13.83 ms, max 23.80 ms, frame 32.00 ms[0m
+[0;33mW (76733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (76733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (77733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (77733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (78413) BLE_SERVICE: Sensor notifications: DISABLED[0m
+[0;32mI (78413) BLE_SERVICE: Mobile disconnected[0m
+[0;32mI (78413) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (78413) NimBLE: disc_mode=2[0m
+[0;32mI (78423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (78423) NimBLE: [0m
+
+[0;32mI (78433) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (79083) BLE_SERVICE: Mobile connected[0m
+[0;32mI (79093) BLE_SERVICE: Connection handle: 1[0m
+[0;32mI (79093) BLE_SERVICE: Initial ATT MTU: 23[0m
+[0;32mI (80953) VOICE_RECOGNITION: Listening | Rate: 16041 Hz | Average: 399 | Peak: 3452 | Clipped: 0[0m
+[0;32mI (80953) VOICE_RECOGNITION: MultiNet processing: avg 14.17 ms, max 23.83 ms, frame 32.00 ms[0m
+[0;32mI (81693) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;33mW (81733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (81733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (82733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (82733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (82953) BLE_SERVICE: Sensor notifications: DISABLED[0m
+[0;32mI (85973) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 440 | Peak: 2844 | Clipped: 0[0m
+[0;32mI (85973) VOICE_RECOGNITION: MultiNet processing: avg 14.39 ms, max 22.75 ms, frame 32.00 ms[0m
+[0;32mI (90113) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;33mW (90733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (90733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (90983) VOICE_RECOGNITION: Listening | Rate: 15960 Hz | Average: 473 | Peak: 2976 | Clipped: 0[0m
+[0;32mI (90983) VOICE_RECOGNITION: MultiNet processing: avg 15.44 ms, max 23.21 ms, frame 32.00 ms[0m
+[0;33mW (91733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (91733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (92733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (92733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (93733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (93733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (94733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (94733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (95733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (95733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (95993) VOICE_RECOGNITION: Listening | Rate: 16020 Hz | Average: 327 | Peak: 2264 | Clipped: 0[0m
+[0;32mI (95993) VOICE_RECOGNITION: MultiNet processing: avg 12.90 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;33mW (96733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=56[0m
+[0;33mW (96733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (96793) VOICE_RECOGNITION: ================================[0m
+[0;32mI (96793) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (96793) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (96793) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (96803) VOICE_RECOGNITION: Confidence: 0.136[0m
+[0;32mI (96803) VOICE_RECOGNITION: ================================[0m
+[0;32mI (96813) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (96833) APP: VOICE EVENT: 1[0m
+[0;32mI (96833) APP: START ignored on current screen[0m
+[0;33mW (97733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (97733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (98733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (98733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (99733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (99733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (100733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (100733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (101023) VOICE_RECOGNITION: Listening | Rate: 15979 Hz | Average: 335 | Peak: 1928 | Clipped: 0[0m
+[0;32mI (101023) VOICE_RECOGNITION: MultiNet processing: avg 13.53 ms, max 23.82 ms, frame 32.00 ms[0m
+[0;33mW (101733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (101733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (102733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (102733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (103733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (103733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (104733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (104733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (105733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=53[0m
+[0;33mW (105733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (106043) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 385 | Peak: 3752 | Clipped: 0[0m
+[0;32mI (106043) VOICE_RECOGNITION: MultiNet processing: avg 13.44 ms, max 22.75 ms, frame 32.00 ms[0m
+[0;33mW (106733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (106733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (107733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (107733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (108733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (108733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (109733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (109733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (110733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (110733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (111073) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 446 | Peak: 3372 | Clipped: 0[0m
+[0;32mI (111073) VOICE_RECOGNITION: MultiNet processing: avg 12.88 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;33mW (111733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=55[0m
+[0;33mW (111733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;33mW (112733) BLE_SERVICE: MTU insufficient: MTU=23, payload=20, required=54[0m
+[0;33mW (112733) BLE_SERVICE: Request a larger MTU from mobile[0m
+[0;32mI (899) BME280: Searching for BME280 on shared I2C bus[0m
+[0;33mW (909) BME280: BME280 not detected at 0x76 or 0x77[0m
+[0;33mW (909) CONTROL_LAYER: BME280 not available: ESP_ERR_INVALID_STATE. Continuing without environmental sensor.[0m
+[0;32mI (919) CONTROL_LAYER: Control Layer initialization completed[0m
+[0;32mI (969) SCREEN_MANAGER: WELCOME smile wallpaper created[0m
+[0;32mI (1079) SCREEN_MANAGER: Six-page horizontal application menu created[0m
+[0;32mI (1089) SCREEN_MANAGER: Clock App LVGL screen created[0m
+[0;32mI (1109) pp: pp rom version: e7ae62f[0m
+[0;32mI (1109) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1119) wifi:wifi driver task: 3fcd2d8c, prio:23, stack:6656, core=0[0m
+[0;32mI (1119) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (1119) wifi:wifi certification version: v7.0[0m
+[0;32mI (1119) wifi:config NVS flash: enabled[0m
+[0;32mI (1119) wifi:config nano formatting: disabled[0m
+[0;32mI (1129) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1129) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1139) wifi:Init management short buffer num: 32[0m
+[0;32mI (1139) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1139) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1149) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1149) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1159) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1159) wifi_init: rx ba win: 6[0m
+[0;32mI (1159) wifi_init: accept mbox: 6[0m
+[0;32mI (1169) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1169) wifi_init: udp mbox: 6[0m
+[0;32mI (1169) wifi_init: tcp mbox: 6[0m
+[0;32mI (1179) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1179) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1179) wifi_init: tcp mss: 1440[0m
+[0;32mI (1179) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1189) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1189) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[0;32mI (1239) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (1239) wifi:enable tsf[0m
+[0;32mI (1239) WIFI_SCANNER: Wi-Fi initialization: ESP_OK[0m
+[0;32mI (1259) SCREEN_MANAGER: System App LVGL screen created[0m
+[0;32mI (1279) SCREEN_MANAGER: Health Monitor LVGL screen created[0m
+[0;32mI (1299) SCREEN_MANAGER: Environment LVGL screen created[0m
+[0;32mI (1299) SCREEN_MANAGER: Active screen changed to: 0[0m
+[0;32mI (1299) SCREEN_MANAGER: Screen manager initialized[0m
+[0;32mI (1299) KERNEL_TASK_MANAGER: Task created: SensorTask[0m
+[0;32mI (1299) TASK_REGISTRY: Registered Task: SensorTask[0m
+[0;32mI (1309) KERNEL_TASK_MANAGER: Task created: MotionAnalysis[0m
+[0;32mI (1309) TASK_REGISTRY: Registered Task: MotionAnalysis[0m
+[0;32mI (1319) KERNEL_TASK_MANAGER: Task created: SystemMonitor[0m
+[0;32mI (1319) TASK_REGISTRY: Registered Task: SystemMonitor[0m
+[0;32mI (1329) SMART_WEARABLE_OS: Heartbeat | Sensor: 3 | Motion: 3[0m
+[0;32mI (1319) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 1 sec[0m
+[0;32mI (1339) KERNEL_TASK_MANAGER: Task created: TaskMonitor[0m
+[0;32mI (1349) TASK_REGISTRY: Registered Task: TaskMonitor[0m
+[0;32mI (1359) KERNEL_TASK_MANAGER: Task created: DisplayTask[0m
+[0;32mI (1369) TASK_REGISTRY: Registered Task: DisplayTask[0m
+[0;32mI (1369) KERNEL_CORE: Starting Smart Wearable OS Kernel[0m
+[0;32mI (1369) KERNEL_SUPERVISOR: Kernel Supervisor: System Health Check[0m
+[0;32mI (1369) TASK_REGISTRY: ========== TASK REGISTRY ==========[0m
+[0;32mI (1379) TASK_REGISTRY: SensorTask | Priority: 5 | Core: 1[0m
+[0;32mI (1379) TASK_REGISTRY: MotionAnalysis | Priority: 4 | Core: 1[0m
+[0;32mI (1389) TASK_REGISTRY: SystemMonitor | Priority: 1 | Core: 0[0m
+[0;32mI (1399) TASK_REGISTRY: TaskMonitor | Priority: 2 | Core: 0[0m
+[0;32mI (1399) TASK_REGISTRY: DisplayTask | Priority: 3 | Core: 0[0m
+[0;32mI (1409) TASK_REGISTRY: =================================[0m
+[0;32mI (1409) TASK_REGISTRY: ========== TASK STATES ==========[0m
+[0;32mI (1419) TASK_REGISTRY: SensorTask | State: 2 | Priority: 5 | Used: 1220/4096 bytes | Usage: 29.79% | Stack: NORMAL[0m
+[0;32mI (1429) TASK_REGISTRY: MotionAnalysis | State: 2 | Priority: 4 | Used: 860/4096 bytes | Usage: 21.00% | Stack: NORMAL[0m
+[0;32mI (1439) TASK_REGISTRY: SystemMonitor | State: 2 | Priority: 1 | Used: 2020/4096 bytes | Usage: 49.32% | Stack: NORMAL[0m
+[0;32mI (1449) TASK_REGISTRY: TaskMonitor | State: 2 | Priority: 2 | Used: 2028/4096 bytes | Usage: 49.51% | Stack: NORMAL[0m
+[0;32mI (1459) TASK_REGISTRY: DisplayTask | State: 1 | Priority: 3 | Used: 3520/6144 bytes | Usage: 57.29% | Stack: NORMAL[0m
+[0;32mI (1469) TASK_REGISTRY: ================================[0m
+[0;32mI (1479) TASK_REGISTRY: ========== HEARTBEAT HEALTH ==========[0m
+[1;31mE (1479) TASK_REGISTRY: SensorTask | STALLED | 18446744073709.55 sec[0m
+[1;31mE (1479) TASK_REGISTRY: MotionAnalysis | STALLED | 18446744073709.55 sec[0m
+[0;32mI (1489) TASK_REGISTRY: SystemMonitor | HEALTHY | 0.13 sec[0m
+[0;32mI (1499) TASK_REGISTRY: TaskMonitor | HEALTHY | 0.13 sec[0m
+[0;32mI (1499) TASK_REGISTRY: DisplayTask | HEALTHY | 0.10 sec[0m
+[0;32mI (1509) TASK_REGISTRY: ====================================[0m
+[0;32mI (1529) KERNEL_SUPERVISOR: Kernel Supervisor Started[0m
+[0;32mI (1529) KERNEL_CORE: Smart Wearable OS Kernel Started[0m
+[0;32mI (1529) SMART_WEARABLE_OS: Application Tasks Started Through Kernel[0m
+[0;32mI (1539) main_task: Returned from app_main()[0m
+[0;32mI (2339) SMART_WEARABLE_OS: Heartbeat | Sensor: 92 | Motion: 92[0m
+[0;32mI (2339) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 2 sec[0m
+[0;32mI (3299) SMART_WEARABLE_OS: Periodic System Timer Event[0m
+[0;32mI (3339) SMART_WEARABLE_OS: Heartbeat | Sensor: 192 | Motion: 192[0m
+[0;32mI (3339) SMART_WEARABLE_OS: Motion: 1.00 m/s2 | Status: NORMAL | Uptime: 3 sec[0m
+[0;32mI (4339) SMART_WEARABLE_OS: Heartbeat | Sensor: 292 | Motion: 292[0m
+[0;32mI (4339) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 4 sec[0m
+[0;32mI (5299) SMART_WEARABLE_OS: Periodic System Timer Event[0m
+[0;32mI (5339) SMART_WEARABLE_OS: Heartbeat | Sensor: 392 | Motion: 392[0m
+[0;32mI (5339) SMART_WEARABLE_OS: Motion: 1.00 m/s2 | Status: NORMAL | Uptime: 5 sec[0m
+[0;32mI (6339) SMART_WEARABLE_OS: Heartbeat | Sensor: 492 | Motion: 492[0m
+[0;32mI (6339) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 6 sec[0m
+[0;32mI (6509) KERNEL_SUPERVISOR: Kernel Supervisor: System Health Check[0m
+[0;32mI (6509) TASK_REGISTRY: ========== TASK REGISTRY ==========[0m
+[0;32mI (6509) TASK_REGISTRY: SensorTask | Priority: 5 | Core: 1[0m
+[0;32mI (6509) TASK_REGISTRY: MotionAnalysis | Priority: 4 | Core: 1[0m
+[0;32mI (6519) TASK_REGISTRY: SystemMonitor | Priority: 1 | Core: 0[0m
+[0;32mI (6519) TASK_REGISTRY: TaskMonitor | Priority: 2 | Core: 0[0m
+[0;32mI (6529) TASK_REGISTRY: DisplayTask | Priority: 3 | Core: 0[0m
+[0;32mI (6529) TASK_REGISTRY: =================================[0m
+[0;32mI (6539) TASK_REGISTRY: ========== TASK STATES ==========[0m
+[0;32mI (6539) TASK_REGISTRY: SensorTask | State: 2 | Priority: 5 | Used: 1220/4096 bytes | Usage: 29.79% | Stack: NORMAL[0m
+[0;32mI (6549) TASK_REGISTRY: MotionAnalysis | State: 2 | Priority: 4 | Used: 860/4096 bytes | Usage: 21.00% | Stack: NORMAL[0m
+[0;32mI (6559) TASK_REGISTRY: SystemMonitor | State: 2 | Priority: 1 | Used: 2020/4096 bytes | Usage: 49.32% | Stack: NORMAL[0m
+[0;32mI (6569) TASK_REGISTRY: TaskMonitor | State: 2 | Priority: 2 | Used: 2028/4096 bytes | Usage: 49.51% | Stack: NORMAL[0m
+[0;32mI (6579) TASK_REGISTRY: DisplayTask | State: 2 | Priority: 3 | Used: 3952/6144 bytes | Usage: 64.32% | Stack: NORMAL[0m
+[0;32mI (6589) TASK_REGISTRY: ================================[0m
+[0;32mI (6599) TASK_REGISTRY: ========== HEARTBEAT HEALTH ==========[0m
+[0;32mI (6599) TASK_REGISTRY: SensorTask | HEALTHY | 0.10 sec[0m
+[0;32mI (6609) TASK_REGISTRY: MotionAnalysis | HEALTHY | 0.10 sec[0m
+[0;32mI (6609) TASK_REGISTRY: SystemMonitor | HEALTHY | 0.26 sec[0m
+[0;32mI (6619) TASK_REGISTRY: TaskMonitor | HEALTHY | 0.26 sec[0m
+[0;32mI (6629) TASK_REGISTRY: DisplayTask | HEALTHY | 0.10 sec[0m
+[0;32mI (6629) TASK_REGISTRY: ====================================[0m
+[0;32mI (7299) SMART_WEARABLE_OS: Periodic System Timer Event[0m
+[0;32mI (7339) SMART_WEARABLE_OS: Heartbeat | Sensor: 579 | Motion: 579[0m
+[0;32mI (7339) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 7 sec[0m
+[0;32mI (8339) SMART_WEARABLE_OS: Heartbeat | Sensor: 679 | Motion: 679[0m
+[0;32mI (8339) SMART_WEARABLE_OS: Motion: 1.01 m/s2 | Status: NORMAL | Uptime: 8 sec[0m

@@ -22,10 +22,6 @@
 #include "esp_mn_speech_commands.h"
 #include "model_path.h"
 
-/* =========================================================
- * Configuration
- * ========================================================= */
-
 #define TAG "VOICE_RECOGNITION"
 
 #define MIC_PORT          I2S_NUM_1

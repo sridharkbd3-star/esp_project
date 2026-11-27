@@ -1,0 +1,1626 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42007899
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=d5c0ch (875532) map[0m
+[0;32mI (235) esp_image: segment 1: paddr=000e5c34 vaddr=3fc9fb00 size=0742ch ( 29740) load[0m
+[0;32mI (242) esp_image: segment 2: paddr=000ed068 vaddr=40374000 size=02fb0h ( 12208) load[0m
+[0;32mI (245) esp_image: segment 3: paddr=000f0020 vaddr=42000020 size=d8a30h (887344) map[0m
+[0;32mI (406) esp_image: segment 4: paddr=001c8a58 vaddr=40376fb0 size=18b2ch (101164) load[0m
+[0;32mI (429) esp_image: segment 5: paddr=001e158c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (440) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (446) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (446) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (447) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (449) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (453) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (457) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (461) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (466) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (471) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (476) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (481) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (485) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (490) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (493) esp_psram: Speed: 80MHz[0m
+[0;32mI (496) cpu_start: Multicore app[0m
+[0;32mI (931) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (940) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (941) cpu_start: Pro cpu start user code[0m
+[0;32mI (941) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (942) app_init: Application information:[0m
+[0;32mI (946) app_init: Project name:     my_first_esp32[0m
+[0;32mI (950) app_init: App version:      9e2bce5-dirty[0m
+[0;32mI (955) app_init: Compile time:     Nov 26 2026 11:05:32[0m
+[0;32mI (960) app_init: ELF file SHA256:  3d25ad4cc...[0m
+[0;32mI (964) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (968) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (972) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (976) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (980) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (986) heap_init: At 3FCB82A8 len 00031468 (197 KiB): RAM[0m
+[0;32mI (991) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (996) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1001) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1007) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1014) spi_flash: detected chip: generic[0m
+[0;32mI (1017) spi_flash: flash io: dio[0m
+[0;32mI (1021) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1027) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1042) main_task: Started on CPU0[0m
+[0;32mI (1042) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1052) main_task: Calling app_main()[0m
+[0;32mI (1052) APP: Starting multi-sensor application[0m
+[0;32mI (1062) BOARD: Board initialized[0m
+[0;32mI (1062) APP: Scanning I2C bus[0m
+[0;32mI (1062) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1072) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1082) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1082) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1092) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1092) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1092) DISPLAY: Initializing LCD[0m
+[0;32mI (1272) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1422) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1422) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1422) DISPLAY: Touch initialized[0m
+[0;32mI (1422) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1432) UI: Creating five LVGL screens[0m
+[0;32mI (1472) UI: UI initialization complete[0m
+[0;32mI (1472) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1472) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1472) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1472) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1482) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1482) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1482) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1492) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1492) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1502) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1502) APP: Audio task started[0m
+[0;32mI (1502) APP: GUI task started[0m
+[0;32mI (1502) MODEL_LOADER: The storage free size is 22784 KB[0m
+[0;32mI (1512) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1522) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1522) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (1502) APP: Voice recognition started[0m
+[0;32mI (1562) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (1562) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (1572) BLE_SERVICE: Internal heap before BLE: 115743 bytes[0m
+[1;31mE (1582) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1582) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1582) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1592) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1602) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (1602) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (1602) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1612) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (1622) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (1632) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1632) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1632) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1642) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1712) BLE_SERVICE: NimBLE host task started[0m
+[0;32mI (1722) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1722) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1722) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (1722) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1722) NimBLE: disc_mode=2[0m
+[0;32mI (1732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (1742) NimBLE: [0m
+
+[0;32mI (1742) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (1742) BLE_SERVICE: Internal heap after BLE: 40503 bytes[0m
+[0;32mI (1752) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (1752) APP: BLE service started successfully[0m
+[0;32mI (1762) APP: Application initialized successfully[0m
+[0;32mI (1762) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2372) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2422) VOICE_RECOGNITION: Five commands registered successfully[0m
+[0;32mI (2422) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2432) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2432) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2442) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2442) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2452) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2452) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2462) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2472) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2472) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (2482) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (2482) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (2482) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (2492) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (2492) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (2502) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (2502) VOICE_RECOGNITION: 2. Open QMI[0m
+[0;32mI (2502) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (2512) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (2512) VOICE_RECOGNITION: 5. Go back[0m
+[0;32mI (2522) VOICE_RECOGNITION: ================================[0m
+[0;32mI (7472) VOICE_RECOGNITION: Listening | Rate: 15949 Hz | Average: 202 | Peak: 2136 | Clipped: 0[0m
+[0;32mI (7482) VOICE_RECOGNITION: MultiNet processing: avg 13.13 ms, max 22.20 ms, frame 32.00 ms[0m
+[0;32mI (12492) VOICE_RECOGNITION: Listening | Rate: 16038 Hz | Average: 261 | Peak: 4656 | Clipped: 0[0m
+[0;32mI (12492) VOICE_RECOGNITION: MultiNet processing: avg 13.59 ms, max 22.66 ms, frame 32.00 ms[0m
+[0;32mI (17492) VOICE_RECOGNITION: Listening | Rate: 15968 Hz | Average: 280 | Peak: 2572 | Clipped: 0[0m
+[0;32mI (17492) VOICE_RECOGNITION: MultiNet processing: avg 13.79 ms, max 23.46 ms, frame 32.00 ms[0m
+[0;32mI (22522) VOICE_RECOGNITION: Listening | Rate: 15992 Hz | Average: 208 | Peak: 1696 | Clipped: 0[0m
+[0;32mI (22522) VOICE_RECOGNITION: MultiNet processing: avg 12.90 ms, max 22.89 ms, frame 32.00 ms[0m
+[0;32mI (27522) VOICE_RECOGNITION: Listening | Rate: 16055 Hz | Average: 229 | Peak: 2172 | Clipped: 0[0m
+[0;32mI (27522) VOICE_RECOGNITION: MultiNet processing: avg 13.28 ms, max 23.00 ms, frame 32.00 ms[0m
+[0;32mI (32532) VOICE_RECOGNITION: Listening | Rate: 15943 Hz | Average: 232 | Peak: 2780 | Clipped: 0[0m
+[0;32mI (32532) VOICE_RECOGNITION: MultiNet processing: avg 13.09 ms, max 22.78 ms, frame 32.00 ms[0m
+[0;32mI (32562) VOICE_RECOGNITION: ================================[0m
+[0;32mI (32562) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (32562) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (32572) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (32572) VOICE_RECOGNITION: Confidence: 0.223[0m
+[0;32mI (32572) VOICE_RECOGNITION: ================================[0m
+[0;32mI (32582) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (32612) APP: VOICE EVENT: 1[0m
+[0;32mI (32612) APP: State change: 0 -> 1[0m
+[0;32mI (32612) APP: Speaker active[0m
+[0;32mI (32612) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (32612) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (32612) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (32622) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (33392) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (33792) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (34202) APP: Speaker finished; microphone enabled[0m
+[0;32mI (34212) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (34212) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (37652) VOICE_RECOGNITION: ================================[0m
+[0;32mI (37652) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (37652) VOICE_RECOGNITION: Command ID: 3[0m
+[0;32mI (37662) VOICE_RECOGNITION: Command name: OPEN MAX[0m
+[0;32mI (37662) VOICE_RECOGNITION: Confidence: 0.517[0m
+[0;32mI (37672) VOICE_RECOGNITION: ================================[0m
+[0;32mI (37672) VOICE_RECOGNITION: Executing voice command: OPEN MAX[0m
+[0;32mI (37692) APP: VOICE EVENT: 3[0m
+[0;32mI (37692) APP: State change: 1 -> 4[0m
+[0;32mI (37692) APP: Speaker active[0m
+[0;32mI (37692) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (37692) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (37692) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (37702) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (38902) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (39312) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (39712) APP: Speaker finished; microphone enabled[0m
+[0;32mI (39712) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (39712) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (41892) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (41892) APP: State change: 4 -> 1[0m
+[0;32mI (42792) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (42792) APP: State change: 1 -> 0[0m
+[0;32mI (44722) VOICE_RECOGNITION: Listening | Rate: 15969 Hz | Average: 322 | Peak: 3148 | Clipped: 0[0m
+[0;32mI (44722) VOICE_RECOGNITION: MultiNet processing: avg 13.74 ms, max 26.25 ms, frame 32.00 ms[0m
+[0;32mI (49742) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 363 | Peak: 3548 | Clipped: 0[0m
+[0;32mI (49742) VOICE_RECOGNITION: MultiNet processing: avg 12.82 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;32mI (53592) VOICE_RECOGNITION: ================================[0m
+[0;32mI (53592) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (53592) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (53602) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (53602) VOICE_RECOGNITION: Confidence: 0.166[0m
+[0;32mI (53602) VOICE_RECOGNITION: ================================[0m
+[0;32mI (53612) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (53632) APP: VOICE EVENT: 1[0m
+[0;32mI (53632) APP: State change: 0 -> 1[0m
+[0;32mI (53632) APP: Speaker active[0m
+[0;32mI (53632) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (53632) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (53632) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (53642) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (54412) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (54812) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (55212) APP: Speaker finished; microphone enabled[0m
+[0;32mI (55212) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (55212) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (60212) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 356 | Peak: 2660 | Clipped: 0[0m
+[0;32mI (60222) VOICE_RECOGNITION: MultiNet processing: avg 14.71 ms, max 23.00 ms, frame 32.00 ms[0m
+[0;32mI (65242) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 297 | Peak: 3188 | Clipped: 0[0m
+[0;32mI (65242) VOICE_RECOGNITION: MultiNet processing: avg 13.14 ms, max 22.90 ms, frame 32.00 ms[0m
+[0;32mI (70272) VOICE_RECOGNITION: Listening | Rate: 15991 Hz | Average: 427 | Peak: 5572 | Clipped: 0[0m
+[0;32mI (70272) VOICE_RECOGNITION: MultiNet processing: avg 15.39 ms, max 22.63 ms, frame 32.00 ms[0m
+[0;32mI (71142) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (71142) APP: State change: 1 -> 0[0m
+[0;32mI (72252) VOICE_RECOGNITION: ================================[0m
+[0;32mI (72252) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (72252) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (72252) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (72262) VOICE_RECOGNITION: Confidence: 0.136[0m
+[0;32mI (72262) VOICE_RECOGNITION: ================================[0m
+[0;32mI (72272) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (72282) APP: VOICE EVENT: 1[0m
+[0;32mI (72282) APP: State change: 0 -> 1[0m
+[0;32mI (72282) APP: Speaker active[0m
+[0;32mI (72282) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (72282) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (72292) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (72292) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (73062) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (73472) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (73872) APP: Speaker finished; microphone enabled[0m
+[0;32mI (73882) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (73882) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (75712) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (75712) APP: State change: 1 -> 0[0m
+[0;32mI (77962) VOICE_RECOGNITION: ================================[0m
+[0;32mI (77962) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (77962) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (77972) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (77972) VOICE_RECOGNITION: Confidence: 0.135[0m
+[0;32mI (77972) VOICE_RECOGNITION: ================================[0m
+[0;32mI (77982) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (77992) APP: VOICE EVENT: 1[0m
+[0;32mI (77992) APP: State change: 0 -> 1[0m
+[0;32mI (77992) APP: Speaker active[0m
+[0;32mI (78002) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (78002) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (78002) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (78012) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (78782) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (79182) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (79582) APP: Speaker finished; microphone enabled[0m
+[0;32mI (79582) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (79582) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (81822) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (81822) APP: State change: 1 -> 0[0m
+[0;32mI (84582) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 359 | Peak: 18908 | Clipped: 0[0m
+[0;32mI (84592) VOICE_RECOGNITION: MultiNet processing: avg 14.10 ms, max 32.15 ms, frame 32.00 ms[0m
+[0;32mI (87382) VOICE_RECOGNITION: ================================[0m
+[0;32mI (87382) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (87382) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (87382) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (87382) VOICE_RECOGNITION: Confidence: 0.257[0m
+[0;32mI (87392) VOICE_RECOGNITION: ================================[0m
+[0;32mI (87392) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (87422) APP: VOICE EVENT: 1[0m
+[0;32mI (87422) APP: State change: 0 -> 1[0m
+[0;32mI (87422) APP: Speaker active[0m
+[0;32mI (87422) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (87422) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (87422) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (87432) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (88202) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (88602) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (88802) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (88802) APP: State change: 1 -> 0[0m
+[0;32mI (89002) APP: Speaker finished; microphone enabled[0m
+[0;32mI (89012) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (89012) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (94012) VOICE_RECOGNITION: Listening | Rate: 15970 Hz | Average: 371 | Peak: 5580 | Clipped: 0[0m
+[0;32mI (94022) VOICE_RECOGNITION: MultiNet processing: avg 13.09 ms, max 22.88 ms, frame 32.00 ms[0m
+[0;32mI (97792) VOICE_RECOGNITION: ================================[0m
+[0;32mI (97792) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (97792) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (97802) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (97802) VOICE_RECOGNITION: Confidence: 0.204[0m
+[0;32mI (97802) VOICE_RECOGNITION: ================================[0m
+[0;32mI (97812) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (97842) APP: VOICE EVENT: 1[0m
+[0;32mI (97842) APP: State change: 0 -> 1[0m
+[0;32mI (97842) APP: Speaker active[0m
+[0;32mI (97842) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (97842) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (97842) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (97852) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (98622) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (99022) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (99422) APP: Speaker finished; microphone enabled[0m
+[0;32mI (99432) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (99432) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (104452) VOICE_RECOGNITION: Listening | Rate: 15931 Hz | Average: 402 | Peak: 3832 | Clipped: 0[0m
+[0;32mI (104452) VOICE_RECOGNITION: MultiNet processing: avg 15.09 ms, max 22.90 ms, frame 32.00 ms[0m
+[0;32mI (109462) VOICE_RECOGNITION: Listening | Rate: 16037 Hz | Average: 423 | Peak: 4460 | Clipped: 0[0m
+[0;32mI (109462) VOICE_RECOGNITION: MultiNet processing: avg 13.26 ms, max 22.80 ms, frame 32.00 ms[0m
+[0;32mI (114492) VOICE_RECOGNITION: Listening | Rate: 15991 Hz | Average: 348 | Peak: 2892 | Clipped: 0[0m
+[0;32mI (114492) VOICE_RECOGNITION: MultiNet processing: avg 14.73 ms, max 22.70 ms, frame 32.00 ms[0m
+[0;32mI (119492) VOICE_RECOGNITION: Listening | Rate: 15970 Hz | Average: 317 | Peak: 3856 | Clipped: 0[0m
+[0;32mI (119492) VOICE_RECOGNITION: MultiNet processing: avg 13.11 ms, max 22.88 ms, frame 32.00 ms[0m
+[0;32mI (124492) VOICE_RECOGNITION: Listening | Rate: 16054 Hz | Average: 250 | Peak: 2300 | Clipped: 0[0m
+[0;32mI (124502) VOICE_RECOGNITION: MultiNet processing: avg 13.28 ms, max 22.69 ms, frame 32.00 ms[0m
+[0;32mI (129522) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 278 | Peak: 4476 | Clipped: 0[0m
+[0;32mI (129522) VOICE_RECOGNITION: MultiNet processing: avg 12.87 ms, max 22.58 ms, frame 32.00 ms[0m
+[0;32mI (134552) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 259 | Peak: 2480 | Clipped: 0[0m
+[0;32mI (134552) VOICE_RECOGNITION: MultiNet processing: avg 12.85 ms, max 22.82 ms, frame 32.00 ms[0m
+[0;32mI (139582) VOICE_RECOGNITION: Listening | Rate: 15985 Hz | Average: 294 | Peak: 2168 | Clipped: 0[0m
+[0;32mI (139582) VOICE_RECOGNITION: MultiNet processing: avg 12.85 ms, max 22.96 ms, frame 32.00 ms[0m
+[0;32mI (144602) VOICE_RECOGNITION: Listening | Rate: 16012 Hz | Average: 312 | Peak: 3092 | Clipped: 0[0m
+[0;32mI (144602) VOICE_RECOGNITION: MultiNet processing: avg 14.18 ms, max 22.67 ms, frame 32.00 ms[0m
+[0;32mI (149632) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 269 | Peak: 2020 | Clipped: 0[0m
+[0;32mI (149632) VOICE_RECOGNITION: MultiNet processing: avg 13.41 ms, max 22.83 ms, frame 32.00 ms[0m
+[0;32mI (154652) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 459 | Peak: 3500 | Clipped: 0[0m
+[0;32mI (154652) VOICE_RECOGNITION: MultiNet processing: avg 12.72 ms, max 22.70 ms, frame 32.00 ms[0m
+[0;32mI (159672) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 396 | Peak: 2964 | Clipped: 0[0m
+[0;32mI (159672) VOICE_RECOGNITION: MultiNet processing: avg 12.79 ms, max 22.63 ms, frame 32.00 ms[0m
+[0;32mI (164692) VOICE_RECOGNITION: Listening | Rate: 16036 Hz | Average: 392 | Peak: 3320 | Clipped: 0[0m
+[0;32mI (164692) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 22.79 ms, frame 32.00 ms[0m
+[0;32mI (169722) VOICE_RECOGNITION: Listening | Rate: 15985 Hz | Average: 304 | Peak: 2492 | Clipped: 0[0m
+[0;32mI (169722) VOICE_RECOGNITION: MultiNet processing: avg 13.90 ms, max 22.94 ms, frame 32.00 ms[0m
+[0;32mI (174742) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 311 | Peak: 2508 | Clipped: 0[0m
+[0;32mI (174742) VOICE_RECOGNITION: MultiNet processing: avg 13.42 ms, max 22.46 ms, frame 32.00 ms[0m
+[0;32mI (175462) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (175462) APP: State change: 1 -> 0[0m
+[0;32mI (406) esp_image: segment 4: paddr=001c8a58 vaddr=40376fb0 sizeI (936) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (945) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (946) cpu_start: Pro cpu start user code[0m
+[0;32mI (946) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (947) app_init: Application information:[0m
+[0;32mI (951) app_init: Project name:     my_first_esp32[0m
+[0;32mI (955) app_init: App version:      9e2bce5-dirty[0m
+[0;32mI (960) app_init: Compile time:     Nov 26 2026 11:05:32[0m
+[0;32mI (965) app_init: ELF file SHA256:  3d25ad4cc...[0m
+[0;32mI (969) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (973) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (977) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (981) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (985) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (991) heap_init: At 3FCB82A8 len 00031468 (197 KiB): RAM[0m
+[0;32mI (996) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1001) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1007) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1012) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1019) spi_flash: detected chip: generic[0m
+[0;32mI (1022) spi_flash: flash io: dio[0m
+[0;32mI (1026) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1032) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1047) main_task: Started on CPU0[0m
+[0;32mI (1047) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1057) main_task: Calling app_main()[0m
+[0;32mI (1057) APP: Starting multi-sensor application[0m
+[0;32mI (1067) BOARD: Board initialized[0m
+[0;32mI (1067) APP: Scanning I2C bus[0m
+[0;32mI (1067) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1077) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1087) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1087) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1097) I2C_SCANNER: I2C scan completed. Devices found: 3[0m
+[0;32mI (1097) DISPLAY: Initializing LCD[0m
+[0;32mI (1267) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1417) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1417) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1417) DISPLAY: Touch initialized[0m
+[0;32mI (1417) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1427) UI: Creating five LVGL screens[0m
+[0;32mI (1467) UI: UI initialization complete[0m
+[0;32mI (1467) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1467) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1467) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1467) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1477) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1477) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1477) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1487) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1487) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1497) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1497) APP: Audio task started[0m
+[0;32mI (1497) APP: GUI task started[0m
+[0;32mI (1497) MODEL_LOADER: The storage free size is 22784 KB[0m
+[0;32mI (1507) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1517) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1517) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (1497) APP: Voice recognition started[0m
+[0;32mI (1557) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (1557) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (1567) BLE_SERVICE: Internal heap before BLE: 115743 bytes[0m
+[1;31mE (1577) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1577) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1577) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1587) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1597) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (1597) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (1597) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1607) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (1617) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (1627) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1627) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1627) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1637) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1697) BLE_SERVICE: NimBLE host task started[0m
+[0;32mI (1707) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1707) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1707) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (1707) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1717) NimBLE: disc_mode=2[0m
+[0;32mI (1717) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (1727) NimBLE: [0m
+
+[0;32mI (1727) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (1737) BLE_SERVICE: Internal heap after BLE: 40571 bytes[0m
+[0;32mI (1737) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (1747) APP: BLE service started successfully[0m
+[0;32mI (1747) APP: Application initialized successfully[0m
+[0;32mI (1747) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2367) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2417) VOICE_RECOGNITION: Five commands registered successfully[0m
+[0;32mI (2427) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2427) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2427) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2437) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2437) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2447) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2447) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2457) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2467) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2467) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (2477) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (2477) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (2477) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (2487) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (2487) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (2497) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (2497) VOICE_RECOGNITION: 2. Open QMI[0m
+[0;32mI (2497) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (2507) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (2507) VOICE_RECOGNITION: 5. Go back[0m
+[0;32mI (2517) VOICE_RECOGNITION: ================================[0m
+[0;32mI (5617) VOICE_RECOGNITION: ================================[0m
+[0;32mI (5617) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (5617) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (5627) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (5627) VOICE_RECOGNITION: Confidence: 0.137[0m
+[0;32mI (5627) VOICE_RECOGNITION: ================================[0m
+[0;32mI (5637) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (5657) APP: VOICE EVENT: 1[0m
+[0;32mI (5657) APP: State change: 0 -> 1[0m
+[0;32mI (5657) APP: Speaker active[0m
+[0;32mI (5657) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (5657) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (5657) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (5667) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (6437) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (6837) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (7237) APP: Speaker finished; microphone enabled[0m
+[0;32mI (7247) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (7247) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (11537) BLE_SERVICE: Mobile connected[0m
+[0;32mI (11537) BLE_SERVICE: Connection handle: 1[0m
+[0;32mI (12257) VOICE_RECOGNITION: Listening | Rate: 15950 Hz | Average: 277 | Peak: 2252 | Clipped: 0[0m
+[0;32mI (12257) VOICE_RECOGNITION: MultiNet processing: avg 13.21 ms, max 24.09 ms, frame 32.00 ms[0m
+[0;32mI (17277) VOICE_RECOGNITION: Listening | Rate: 16019 Hz | Average: 279 | Peak: 2280 | Clipped: 0[0m
+[0;32mI (17277) VOICE_RECOGNITION: MultiNet processing: avg 13.17 ms, max 23.01 ms, frame 32.00 ms[0m
+[0;32mI (22307) VOICE_RECOGNITION: Listening | Rate: 15989 Hz | Average: 262 | Peak: 2600 | Clipped: 0[0m
+[0;32mI (22307) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 22.74 ms, frame 32.00 ms[0m
+[0;32mI (27307) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 221 | Peak: 1496 | Clipped: 0[0m
+[0;32mI (27307) VOICE_RECOGNITION: MultiNet processing: avg 12.77 ms, max 22.93 ms, frame 32.00 ms[0m
+[0;32mI (32307) VOICE_RECOGNITION: Listening | Rate: 16055 Hz | Average: 266 | Peak: 2872 | Clipped: 0[0m
+[0;32mI (32317) VOICE_RECOGNITION: MultiNet processing: avg 13.35 ms, max 22.95 ms, frame 32.00 ms[0m
+[0;32mI (37337) VOICE_RECOGNITION: Listening | Rate: 15986 Hz | Average: 258 | Peak: 4548 | Clipped: 0[0m
+[0;32mI (37337) VOICE_RECOGNITION: MultiNet processing: avg 12.86 ms, max 22.56 ms, frame 32.00 ms[0m
+[0;32mI (42367) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 255 | Peak: 2124 | Clipped: 0[0m
+[0;32mI (42367) VOICE_RECOGNITION: MultiNet processing: avg 12.81 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;32mI (47397) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 357 | Peak: 6940 | Clipped: 0[0m
+[0;32mI (47397) VOICE_RECOGNITION: MultiNet processing: avg 14.29 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;32mI (52417) VOICE_RECOGNITION: Listening | Rate: 16036 Hz | Average: 205 | Peak: 1576 | Clipped: 0[0m
+[0;32mI (52417) VOICE_RECOGNITION: MultiNet processing: avg 13.21 ms, max 22.79 ms, frame 32.00 ms[0m
+[0;32mI (57447) VOICE_RECOGNITION: Listening | Rate: 15961 Hz | Average: 242 | Peak: 1816 | Clipped: 0[0m
+[0;32mI (57447) VOICE_RECOGNITION: MultiNet processing: avg 13.40 ms, max 22.42 ms, frame 32.00 ms[0m
+[0;32mI (62467) VOICE_RECOGNITION: Listening | Rate: 16019 Hz | Average: 205 | Peak: 1596 | Clipped: 0[0m
+[0;32mI (62467) VOICE_RECOGNITION: MultiNet processing: avg 12.75 ms, max 22.96 ms, frame 32.00 ms[0m
+[0;32mI (67487) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 210 | Peak: 2276 | Clipped: 0[0m
+[0;32mI (67487) VOICE_RECOGNITION: MultiNet processing: avg 12.79 ms, max 22.86 ms, frame 32.00 ms[0m
+[0;32mI (72507) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 264 | Peak: 2232 | Clipped: 0[0m
+[0;32mI (72507) VOICE_RECOGNITION: MultiNet processing: avg 12.75 ms, max 22.83 ms, frame 32.00 ms[0m
+[0;32mI (77527) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 287 | Peak: 3304 | Clipped: 0[0m
+[0;32mI (77537) VOICE_RECOGNITION: MultiNet processing: avg 12.89 ms, max 22.91 ms, frame 32.00 ms[0m
+[0;32mI (82557) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 246 | Peak: 2104 | Clipped: 0[0m
+[0;32mI (82557) VOICE_RECOGNITION: MultiNet processing: avg 13.47 ms, max 22.76 ms, frame 32.00 ms[0m
+[0;32mI (87557) VOICE_RECOGNITION: Listening | Rate: 15972 Hz | Average: 166 | Peak: 968 | Clipped: 0[0m
+[0;32mI (87557) VOICE_RECOGNITION: MultiNet processing: avg 12.81 ms, max 22.67 ms, frame 32.00 ms[0m
+[0;32mI (92587) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 191 | Peak: 1224 | Clipped: 0[0m
+[0;32mI (92587) VOICE_RECOGNITION: MultiNet processing: avg 12.80 ms, max 22.98 ms, frame 32.00 ms[0m
+[0;32mI (97607) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 185 | Peak: 1640 | Clipped: 0[0m
+[0;32mI (97607) VOICE_RECOGNITION: MultiNet processing: avg 12.74 ms, max 22.97 ms, frame 32.00 ms[0m
+[0;32mI (102627) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 222 | Peak: 2120 | Clipped: 0[0m
+[0;32mI (102627) VOICE_RECOGNITION: MultiNet processing: avg 12.75 ms, max 22.41 ms, frame 32.00 ms[0m
+[0;32mI (107647) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 302 | Peak: 3692 | Clipped: 0[0m
+[0;32mI (107647) VOICE_RECOGNITION: MultiNet processing: avg 13.47 ms, max 22.87 ms, frame 32.00 ms[0m
+[0;32mI (112667) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 281 | Peak: 3812 | Clipped: 0[0m
+[0;32mI (112667) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 22.87 ms, frame 32.00 ms[0m
+[0;32mI (117697) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 361 | Peak: 2684 | Clipped: 0[0m
+[0;32mI (117697) VOICE_RECOGNITION: MultiNet processing: avg 12.81 ms, max 22.76 ms, frame 32.00 ms[0m
+[0;32mI (122697) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 390 | Peak: 8148 | Clipped: 0[0m
+[0;32mI (122697) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 22.92 ms, frame 32.00 ms[0m
+[0;32mI (127697) VOICE_RECOGNITION: Listening | Rate: 16067 Hz | Average: 232 | Peak: 3152 | Clipped: 0[0m
+[0;32mI (127697) VOICE_RECOGNITION: MultiNet processing: avg 13.22 ms, max 22.94 ms, frame 32.00 ms[0m
+[0;32mI (132697) VOICE_RECOGNITION: Listening | Rate: 15972 Hz | Average: 239 | Peak: 1972 | Clipped: 0[0m
+[0;32mI (132697) VOICE_RECOGNITION: MultiNet processing: avg 12.90 ms, max 22.47 ms, frame 32.00 ms[0m
+[0;32mI (137727) VOICE_RECOGNITION: Listening | Rate: 15986 Hz | Average: 254 | Peak: 4312 | Clipped: 0[0m
+[0;32mI (137727) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 22.90 ms, frame 32.00 ms[0m
+[0;32mI (142747) VOICE_RECOGNITION: Listening | Rate: 16015 Hz | Average: 367 | Peak: 3520 | Clipped: 0[0m
+[0;32mI (142747) VOICE_RECOGNITION: MultiNet processing: avg 12.81 ms, max 22.92 ms, frame 32.00 ms[0m
+[0;32mI (147777) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 316 | Peak: 3232 | Clipped: 0[0m
+[0;32mI (147777) VOICE_RECOGNITION: MultiNet processing: avg 13.77 ms, max 22.78 ms, frame 32.00 ms[0m
+[0;32mI (152807) VOICE_RECOGNITION: Listening | Rate: 15963 Hz | Average: 221 | Peak: 1604 | Clipped: 0[0m
+[0;32mI (152807) VOICE_RECOGNITION: MultiNet processing: avg 13.40 ms, max 22.42 ms, frame 32.00 ms[0m
+[0;32mI (157827) VOICE_RECOGNITION: Listening | Rate: 16018 Hz | Average: 259 | Peak: 2080 | Clipped: 0[0m
+[0;32mI (157827) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 22.93 ms, frame 32.00 ms[0m
+[0;32mI (162847) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 233 | Peak: 1872 | Clipped: 0[0m
+[0;32mI (162847) VOICE_RECOGNITION: MultiNet processing: avg 12.96 ms, max 23.48 ms, frame 32.00 ms[0m
+[0;32mI (167867) VOICE_RECOGNITION: Listening | Rate: 16035 Hz | Average: 241 | Peak: 3552 | Clipped: 0[0m
+[0;32mI (167867) VOICE_RECOGNITION: MultiNet processing: avg 12.79 ms, max 22.89 ms, frame 32.00 ms[0m
+[0;32mI (172887) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 243 | Peak: 2840 | Clipped: 0[0m
+[0;32mI (172897) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 22.88 ms, frame 32.00 ms[0m
+[0;32mI (177917) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 269 | Peak: 2368 | Clipped: 0[0m
+[0;32mI (177917) VOICE_RECOGNITION: MultiNet processing: avg 13.47 ms, max 22.75 ms, frame 32.00 ms[0m
+[0;32mI (182917) VOICE_RECOGNITION: Listening | Rate: 15974 Hz | Average: 320 | Peak: 2920 | Clipped: 0[0m
+[0;32mI (182917) VOICE_RECOGNITION: MultiNet processing: avg 13.26 ms, max 22.97 ms, frame 32.00 ms[0m
+[0;32mI (187947) VOICE_RECOGNITION: Listening | Rate: 15986 Hz | Average: 405 | Peak: 5232 | Clipped: 0[0m
+[0;32mI (187947) VOICE_RECOGNITION: MultiNet processing: avg 13.81 ms, max 22.99 ms, frame 32.00 ms[0m
+[0;32mI (192967) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 433 | Peak: 4440 | Clipped: 0[0m
+[0;32mI (192967) VOICE_RECOGNITION: MultiNet processing: avg 12.74 ms, max 22.88 ms, frame 32.00 ms[0m
+[0;32mI (197987) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 428 | Peak: 4212 | Clipped: 0[0m
+[0;32mI (197987) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 22.71 ms, frame 32.00 ms[0m
+[0;32mI (202527) BLE_SERVICE: Sensor notifications: ENABLED[0m
+[0;32mI (202717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (202717) NimBLE: att_handle=16[0m
+
+[0;32mI (202717) BLE_SERVICE: Data sent: COUNT:1[0m
+[0;32mI (203007) VOICE_RECOGNITION: Listening | Rate: 16023 Hz | Average: 426 | Peak: 3808 | Clipped: 0[0m
+[0;32mI (203007) VOICE_RECOGNITION: MultiNet processing: avg 13.51 ms, max 24.09 ms, frame 32.00 ms[0m
+[0;32mI (203717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (203717) NimBLE: att_handle=16[0m
+
+[0;32mI (203717) BLE_SERVICE: Data sent: COUNT:2[0m
+[0;32mI (204717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (204717) NimBLE: att_handle=16[0m
+
+[0;32mI (204717) BLE_SERVICE: Data sent: COUNT:3[0m
+[0;32mI (205717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (205717) NimBLE: att_handle=16[0m
+
+[0;32mI (205717) BLE_SERVICE: Data sent: COUNT:4[0m
+[0;32mI (206717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (206717) NimBLE: att_handle=16[0m
+
+[0;32mI (206717) BLE_SERVICE: Data sent: COUNT:5[0m
+[0;32mI (207717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (207717) NimBLE: att_handle=16[0m
+
+[0;32mI (207717) BLE_SERVICE: Data sent: COUNT:6[0m
+[0;32mI (208037) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 323 | Peak: 3172 | Clipped: 0[0m
+[0;32mI (208037) VOICE_RECOGNITION: MultiNet processing: avg 13.49 ms, max 23.04 ms, frame 32.00 ms[0m
+[0;32mI (208717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (208717) NimBLE: att_handle=16[0m
+
+[0;32mI (208717) BLE_SERVICE: Data sent: COUNT:7[0m
+[0;32mI (209717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (209717) NimBLE: att_handle=16[0m
+
+[0;32mI (209717) BLE_SERVICE: Data sent: COUNT:8[0m
+[0;32mI (210717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (210717) NimBLE: att_handle=16[0m
+
+[0;32mI (210717) BLE_SERVICE: Data sent: COUNT:9[0m
+[0;32mI (211717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (211717) NimBLE: att_handle=16[0m
+
+[0;32mI (211717) BLE_SERVICE: Data sent: COUNT:10[0m
+[0;32mI (212717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (212717) NimBLE: att_handle=16[0m
+
+[0;32mI (212717) BLE_SERVICE: Data sent: COUNT:11[0m
+[0;32mI (213057) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 335 | Peak: 3992 | Clipped: 0[0m
+[0;32mI (213057) VOICE_RECOGNITION: MultiNet processing: avg 13.09 ms, max 23.55 ms, frame 32.00 ms[0m
+[0;32mI (213717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (213717) NimBLE: att_handle=16[0m
+
+[0;32mI (213717) BLE_SERVICE: Data sent: COUNT:12[0m
+[0;32mI (214717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (214717) NimBLE: att_handle=16[0m
+
+[0;32mI (214717) BLE_SERVICE: Data sent: COUNT:13[0m
+[0;32mI (215717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (215717) NimBLE: att_handle=16[0m
+
+[0;32mI (215717) BLE_SERVICE: Data sent: COUNT:14[0m
+[0;32mI (216717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (216717) NimBLE: att_handle=16[0m
+
+[0;32mI (216717) BLE_SERVICE: Data sent: COUNT:15[0m
+[0;32mI (217717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (217717) NimBLE: att_handle=16[0m
+
+[0;32mI (217717) BLE_SERVICE: Data sent: COUNT:16[0m
+[0;32mI (218057) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 344 | Peak: 5776 | Clipped: 0[0m
+[0;32mI (218057) VOICE_RECOGNITION: MultiNet processing: avg 13.68 ms, max 23.14 ms, frame 32.00 ms[0m
+[0;32mI (218717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (218717) NimBLE: att_handle=16[0m
+
+[0;32mI (218717) BLE_SERVICE: Data sent: COUNT:17[0m
+[0;32mI (219717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (219717) NimBLE: att_handle=16[0m
+
+[0;32mI (219717) BLE_SERVICE: Data sent: COUNT:18[0m
+[0;32mI (220717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (220717) NimBLE: att_handle=16[0m
+
+[0;32mI (220717) BLE_SERVICE: Data sent: COUNT:19[0m
+[0;32mI (221717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (221717) NimBLE: att_handle=16[0m
+
+[0;32mI (221717) BLE_SERVICE: Data sent: COUNT:20[0m
+[0;32mI (222717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (222717) NimBLE: att_handle=16[0m
+
+[0;32mI (222717) BLE_SERVICE: Data sent: COUNT:21[0m
+[0;32mI (223077) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 373 | Peak: 6932 | Clipped: 0[0m
+[0;32mI (223077) VOICE_RECOGNITION: MultiNet processing: avg 13.99 ms, max 23.03 ms, frame 32.00 ms[0m
+[0;32mI (223717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (223717) NimBLE: att_handle=16[0m
+
+[0;32mI (223717) BLE_SERVICE: Data sent: COUNT:22[0m
+[0;32mI (224717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (224717) NimBLE: att_handle=16[0m
+
+[0;32mI (224717) BLE_SERVICE: Data sent: COUNT:23[0m
+[0;32mI (225717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (225717) NimBLE: att_handle=16[0m
+
+[0;32mI (225717) BLE_SERVICE: Data sent: COUNT:24[0m
+[0;32mI (226717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (226717) NimBLE: att_handle=16[0m
+
+[0;32mI (226717) BLE_SERVICE: Data sent: COUNT:25[0m
+[0;32mI (227717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (227717) NimBLE: att_handle=16[0m
+
+[0;32mI (227717) BLE_SERVICE: Data sent: COUNT:26[0m
+[0;32mI (228087) VOICE_RECOGNITION: Listening | Rate: 16053 Hz | Average: 266 | Peak: 3612 | Clipped: 0[0m
+[0;32mI (228087) VOICE_RECOGNITION: MultiNet processing: avg 13.35 ms, max 23.36 ms, frame 32.00 ms[0m
+[0;32mI (228717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (228717) NimBLE: att_handle=16[0m
+
+[0;32mI (228717) BLE_SERVICE: Data sent: COUNT:27[0m
+[0;32mI (229717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (229717) NimBLE: att_handle=16[0m
+
+[0;32mI (229717) BLE_SERVICE: Data sent: COUNT:28[0m
+[0;32mI (230717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (230717) NimBLE: att_handle=16[0m
+
+[0;32mI (230717) BLE_SERVICE: Data sent: COUNT:29[0m
+[0;32mI (231457) VOICE_RECOGNITION: ================================[0m
+[0;32mI (231457) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (231457) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (231457) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (231467) VOICE_RECOGNITION: Confidence: 0.135[0m
+[0;32mI (231467) VOICE_RECOGNITION: ================================[0m
+[0;32mI (231477) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (231497) APP: VOICE EVENT: 1[0m
+[0;32mI (231497) APP: START ignored on current screen[0m
+[0;32mI (231717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (231717) NimBLE: att_handle=16[0m
+
+[0;32mI (231717) BLE_SERVICE: Data sent: COUNT:30[0m
+[0;32mI (232717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (232717) NimBLE: att_handle=16[0m
+
+[0;32mI (232717) BLE_SERVICE: Data sent: COUNT:31[0m
+[0;32mI (233087) VOICE_RECOGNITION: Listening | Rate: 15966 Hz | Average: 331 | Peak: 2708 | Clipped: 0[0m
+[0;32mI (233087) VOICE_RECOGNITION: MultiNet processing: avg 12.66 ms, max 23.02 ms, frame 32.00 ms[0m
+[0;32mI (233717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (233717) NimBLE: att_handle=16[0m
+
+[0;32mI (233717) BLE_SERVICE: Data sent: COUNT:32[0m
+[0;32mI (234717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (234717) NimBLE: att_handle=16[0m
+
+[0;32mI (234717) BLE_SERVICE: Data sent: COUNT:33[0m
+[0;32mI (235717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (235717) NimBLE: att_handle=16[0m
+
+[0;32mI (235717) BLE_SERVICE: Data sent: COUNT:34[0m
+[0;32mI (236717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (236717) NimBLE: att_handle=16[0m
+
+[0;32mI (236717) BLE_SERVICE: Data sent: COUNT:35[0m
+[0;32mI (237717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (237717) NimBLE: att_handle=16[0m
+
+[0;32mI (237717) BLE_SERVICE: Data sent: COUNT:36[0m
+[0;32mI (238117) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 382 | Peak: 5104 | Clipped: 0[0m
+[0;32mI (238117) VOICE_RECOGNITION: MultiNet processing: avg 12.80 ms, max 23.30 ms, frame 32.00 ms[0m
+[0;32mI (238717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (238717) NimBLE: att_handle=16[0m
+
+[0;32mI (238717) BLE_SERVICE: Data sent: COUNT:37[0m
+[0;32mI (239717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (239717) NimBLE: att_handle=16[0m
+
+[0;32mI (239717) BLE_SERVICE: Data sent: COUNT:38[0m
+[0;32mI (240717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (240717) NimBLE: att_handle=16[0m
+
+[0;32mI (240717) BLE_SERVICE: Data sent: COUNT:39[0m
+[0;32mI (241717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (241717) NimBLE: att_handle=16[0m
+
+[0;32mI (241717) BLE_SERVICE: Data sent: COUNT:40[0m
+[0;32mI (242717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (242717) NimBLE: att_handle=16[0m
+
+[0;32mI (242717) BLE_SERVICE: Data sent: COUNT:41[0m
+[0;32mI (243127) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 396 | Peak: 4792 | Clipped: 0[0m
+[0;32mI (243137) VOICE_RECOGNITION: MultiNet processing: avg 13.53 ms, max 23.44 ms, frame 32.00 ms[0m
+[0;32mI (243717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (243717) NimBLE: att_handle=16[0m
+
+[0;32mI (243717) BLE_SERVICE: Data sent: COUNT:42[0m
+[0;32mI (244717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (244717) NimBLE: att_handle=16[0m
+
+[0;32mI (244717) BLE_SERVICE: Data sent: COUNT:43[0m
+[0;32mI (245717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (245717) NimBLE: att_handle=16[0m
+
+[0;32mI (245717) BLE_SERVICE: Data sent: COUNT:44[0m
+[0;32mI (246717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (246717) NimBLE: att_handle=16[0m
+
+[0;32mI (246717) BLE_SERVICE: Data sent: COUNT:45[0m
+[0;32mI (247717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (247717) NimBLE: att_handle=16[0m
+
+[0;32mI (247717) BLE_SERVICE: Data sent: COUNT:46[0m
+[0;32mI (248157) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 445 | Peak: 5644 | Clipped: 0[0m
+[0;32mI (248157) VOICE_RECOGNITION: MultiNet processing: avg 12.85 ms, max 23.44 ms, frame 32.00 ms[0m
+[0;32mI (248717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (248717) NimBLE: att_handle=16[0m
+
+[0;32mI (248717) BLE_SERVICE: Data sent: COUNT:47[0m
+[0;32mI (249717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (249717) NimBLE: att_handle=16[0m
+
+[0;32mI (249717) BLE_SERVICE: Data sent: COUNT:48[0m
+[0;32mI (250717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (250717) NimBLE: att_handle=16[0m
+
+[0;32mI (250717) BLE_SERVICE: Data sent: COUNT:49[0m
+[0;32mI (251717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (251717) NimBLE: att_handle=16[0m
+
+[0;32mI (251717) BLE_SERVICE: Data sent: COUNT:50[0m
+[0;32mI (252717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (252717) NimBLE: att_handle=16[0m
+
+[0;32mI (252717) BLE_SERVICE: Data sent: COUNT:51[0m
+[0;32mI (253177) VOICE_RECOGNITION: Listening | Rate: 15995 Hz | Average: 320 | Peak: 4424 | Clipped: 0[0m
+[0;32mI (253177) VOICE_RECOGNITION: MultiNet processing: avg 13.72 ms, max 22.91 ms, frame 32.00 ms[0m
+[0;32mI (253717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (253717) NimBLE: att_handle=16[0m
+
+[0;32mI (253717) BLE_SERVICE: Data sent: COUNT:52[0m
+[0;32mI (254717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (254717) NimBLE: att_handle=16[0m
+
+[0;32mI (254717) BLE_SERVICE: Data sent: COUNT:53[0m
+[0;32mI (255717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (255717) NimBLE: att_handle=16[0m
+
+[0;32mI (255717) BLE_SERVICE: Data sent: COUNT:54[0m
+[0;32mI (256717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (256717) NimBLE: att_handle=16[0m
+
+[0;32mI (256717) BLE_SERVICE: Data sent: COUNT:55[0m
+[0;32mI (257717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (257717) NimBLE: att_handle=16[0m
+
+[0;32mI (257717) BLE_SERVICE: Data sent: COUNT:56[0m
+[0;32mI (258187) VOICE_RECOGNITION: Listening | Rate: 15958 Hz | Average: 320 | Peak: 3332 | Clipped: 0[0m
+[0;32mI (258187) VOICE_RECOGNITION: MultiNet processing: avg 14.11 ms, max 23.22 ms, frame 32.00 ms[0m
+[0;32mI (258717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (258717) NimBLE: att_handle=16[0m
+
+[0;32mI (258717) BLE_SERVICE: Data sent: COUNT:57[0m
+[0;32mI (259717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (259717) NimBLE: att_handle=16[0m
+
+[0;32mI (259717) BLE_SERVICE: Data sent: COUNT:58[0m
+[0;32mI (260717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (260717) NimBLE: att_handle=16[0m
+
+[0;32mI (260717) BLE_SERVICE: Data sent: COUNT:59[0m
+[0;32mI (261717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (261717) NimBLE: att_handle=16[0m
+
+[0;32mI (261717) BLE_SERVICE: Data sent: COUNT:60[0m
+[0;32mI (262717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (262717) NimBLE: att_handle=16[0m
+
+[0;32mI (262717) BLE_SERVICE: Data sent: COUNT:61[0m
+[0;32mI (263187) VOICE_RECOGNITION: Listening | Rate: 16074 Hz | Average: 303 | Peak: 3956 | Clipped: 0[0m
+[0;32mI (263187) VOICE_RECOGNITION: MultiNet processing: avg 13.21 ms, max 22.94 ms, frame 32.00 ms[0m
+[0;32mI (263717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (263717) NimBLE: att_handle=16[0m
+
+[0;32mI (263717) BLE_SERVICE: Data sent: COUNT:62[0m
+[0;32mI (264717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (264717) NimBLE: att_handle=16[0m
+
+[0;32mI (264717) BLE_SERVICE: Data sent: COUNT:63[0m
+[0;32mI (265717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (265717) NimBLE: att_handle=16[0m
+
+[0;32mI (265717) BLE_SERVICE: Data sent: COUNT:64[0m
+[0;32mI (266717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (266717) NimBLE: att_handle=16[0m
+
+[0;32mI (266717) BLE_SERVICE: Data sent: COUNT:65[0m
+[0;32mI (267717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (267717) NimBLE: att_handle=16[0m
+
+[0;32mI (267717) BLE_SERVICE: Data sent: COUNT:66[0m
+[0;32mI (268187) VOICE_RECOGNITION: Listening | Rate: 15974 Hz | Average: 306 | Peak: 4384 | Clipped: 0[0m
+[0;32mI (268187) VOICE_RECOGNITION: MultiNet processing: avg 12.96 ms, max 23.30 ms, frame 32.00 ms[0m
+[0;32mI (268717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (268717) NimBLE: att_handle=16[0m
+
+[0;32mI (268717) BLE_SERVICE: Data sent: COUNT:67[0m
+[0;32mI (269717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (269717) NimBLE: att_handle=16[0m
+
+[0;32mI (269717) BLE_SERVICE: Data sent: COUNT:68[0m
+[0;32mI (270717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (270717) NimBLE: att_handle=16[0m
+
+[0;32mI (270717) BLE_SERVICE: Data sent: COUNT:69[0m
+[0;32mI (271717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (271717) NimBLE: att_handle=16[0m
+
+[0;32mI (271717) BLE_SERVICE: Data sent: COUNT:70[0m
+[0;32mI (272717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (272717) NimBLE: att_handle=16[0m
+
+[0;32mI (272717) BLE_SERVICE: Data sent: COUNT:71[0m
+[0;32mI (273217) VOICE_RECOGNITION: Listening | Rate: 15983 Hz | Average: 376 | Peak: 3720 | Clipped: 0[0m
+[0;32mI (273217) VOICE_RECOGNITION: MultiNet processing: avg 13.80 ms, max 23.39 ms, frame 32.00 ms[0m
+[0;32mI (273717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (273717) NimBLE: att_handle=16[0m
+
+[0;32mI (273717) BLE_SERVICE: Data sent: COUNT:72[0m
+[0;32mI (274717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (274717) NimBLE: att_handle=16[0m
+
+[0;32mI (274717) BLE_SERVICE: Data sent: COUNT:73[0m
+[0;32mI (275717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (275717) NimBLE: att_handle=16[0m
+
+[0;32mI (275717) BLE_SERVICE: Data sent: COUNT:74[0m
+[0;32mI (276717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (276717) NimBLE: att_handle=16[0m
+
+[0;32mI (276717) BLE_SERVICE: Data sent: COUNT:75[0m
+[0;32mI (277717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (277717) NimBLE: att_handle=16[0m
+
+[0;32mI (277717) BLE_SERVICE: Data sent: COUNT:76[0m
+[0;32mI (278237) VOICE_RECOGNITION: Listening | Rate: 16018 Hz | Average: 405 | Peak: 4616 | Clipped: 0[0m
+[0;32mI (278237) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 22.87 ms, frame 32.00 ms[0m
+[0;32mI (278717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (278717) NimBLE: att_handle=16[0m
+
+[0;32mI (278717) BLE_SERVICE: Data sent: COUNT:77[0m
+[0;32mI (279717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (279717) NimBLE: att_handle=16[0m
+
+[0;32mI (279717) BLE_SERVICE: Data sent: COUNT:78[0m
+[0;32mI (280717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (280717) NimBLE: att_handle=16[0m
+
+[0;32mI (280717) BLE_SERVICE: Data sent: COUNT:79[0m
+[0;32mI (281717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (281717) NimBLE: att_handle=16[0m
+
+[0;32mI (281717) BLE_SERVICE: Data sent: COUNT:80[0m
+[0;32mI (282717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (282717) NimBLE: att_handle=16[0m
+
+[0;32mI (282717) BLE_SERVICE: Data sent: COUNT:81[0m
+[0;32mI (283257) VOICE_RECOGNITION: Listening | Rate: 15996 Hz | Average: 341 | Peak: 6160 | Clipped: 0[0m
+[0;32mI (283257) VOICE_RECOGNITION: MultiNet processing: avg 12.82 ms, max 23.45 ms, frame 32.00 ms[0m
+[0;32mI (283717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (283717) NimBLE: att_handle=16[0m
+
+[0;32mI (283717) BLE_SERVICE: Data sent: COUNT:82[0m
+[0;32mI (284717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (284717) NimBLE: att_handle=16[0m
+
+[0;32mI (284717) BLE_SERVICE: Data sent: COUNT:83[0m
+[0;32mI (285717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (285717) NimBLE: att_handle=16[0m
+
+[0;32mI (285717) BLE_SERVICE: Data sent: COUNT:84[0m
+[0;32mI (286717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (286717) NimBLE: att_handle=16[0m
+
+[0;32mI (286717) BLE_SERVICE: Data sent: COUNT:85[0m
+[0;32mI (287717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (287717) NimBLE: att_handle=16[0m
+
+[0;32mI (287717) BLE_SERVICE: Data sent: COUNT:86[0m
+[0;32mI (288297) VOICE_RECOGNITION: Listening | Rate: 15963 Hz | Average: 375 | Peak: 4360 | Clipped: 0[0m
+[0;32mI (288297) VOICE_RECOGNITION: MultiNet processing: avg 13.63 ms, max 23.14 ms, frame 32.00 ms[0m
+[0;32mI (288717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (288717) NimBLE: att_handle=16[0m
+
+[0;32mI (288717) BLE_SERVICE: Data sent: COUNT:87[0m
+[0;32mI (289717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (289717) NimBLE: att_handle=16[0m
+
+[0;32mI (289717) BLE_SERVICE: Data sent: COUNT:88[0m
+[0;32mI (290717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (290717) NimBLE: att_handle=16[0m
+
+[0;32mI (290717) BLE_SERVICE: Data sent: COUNT:89[0m
+[0;32mI (291717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (291717) NimBLE: att_handle=16[0m
+
+[0;32mI (291717) BLE_SERVICE: Data sent: COUNT:90[0m
+[0;32mI (292717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (292717) NimBLE: att_handle=16[0m
+
+[0;32mI (292717) BLE_SERVICE: Data sent: COUNT:91[0m
+[0;32mI (293317) VOICE_RECOGNITION: Listening | Rate: 16020 Hz | Average: 300 | Peak: 3048 | Clipped: 0[0m
+[0;32mI (293317) VOICE_RECOGNITION: MultiNet processing: avg 13.02 ms, max 23.02 ms, frame 32.00 ms[0m
+[0;32mI (293717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (293717) NimBLE: att_handle=16[0m
+
+[0;32mI (293717) BLE_SERVICE: Data sent: COUNT:92[0m
+[0;32mI (294717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (294717) NimBLE: att_handle=16[0m
+
+[0;32mI (294717) BLE_SERVICE: Data sent: COUNT:93[0m
+[0;32mI (295717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (295717) NimBLE: att_handle=16[0m
+
+[0;32mI (295717) BLE_SERVICE: Data sent: COUNT:94[0m
+[0;32mI (296717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (296717) NimBLE: att_handle=16[0m
+
+[0;32mI (296717) BLE_SERVICE: Data sent: COUNT:95[0m
+[0;32mI (297717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (297717) NimBLE: att_handle=16[0m
+
+[0;32mI (297717) BLE_SERVICE: Data sent: COUNT:96[0m
+[0;32mI (298337) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 261 | Peak: 2428 | Clipped: 0[0m
+[0;32mI (298337) VOICE_RECOGNITION: MultiNet processing: avg 12.80 ms, max 22.98 ms, frame 32.00 ms[0m
+[0;32mI (298717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (298717) NimBLE: att_handle=16[0m
+
+[0;32mI (298717) BLE_SERVICE: Data sent: COUNT:97[0m
+[0;32mI (299717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (299717) NimBLE: att_handle=16[0m
+
+[0;32mI (299717) BLE_SERVICE: Data sent: COUNT:98[0m
+[0;32mI (300717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (300717) NimBLE: att_handle=16[0m
+
+[0;32mI (300717) BLE_SERVICE: Data sent: COUNT:99[0m
+[0;32mI (301717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (301717) NimBLE: att_handle=16[0m
+
+[0;32mI (301717) BLE_SERVICE: Data sent: COUNT:100[0m
+[0;32mI (302717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (302717) NimBLE: att_handle=16[0m
+
+[0;32mI (302717) BLE_SERVICE: Data sent: COUNT:101[0m
+[0;32mI (303347) VOICE_RECOGNITION: Listening | Rate: 16036 Hz | Average: 248 | Peak: 1724 | Clipped: 0[0m
+[0;32mI (303357) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 23.33 ms, frame 32.00 ms[0m
+[0;32mI (303717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (303717) NimBLE: att_handle=16[0m
+
+[0;32mI (303717) BLE_SERVICE: Data sent: COUNT:102[0m
+[0;32mI (304717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (304717) NimBLE: att_handle=16[0m
+
+[0;32mI (304717) BLE_SERVICE: Data sent: COUNT:103[0m
+[0;32mI (305717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (305717) NimBLE: att_handle=16[0m
+
+[0;32mI (305717) BLE_SERVICE: Data sent: COUNT:104[0m
+[0;32mI (306717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (306717) NimBLE: att_handle=16[0m
+
+[0;32mI (306717) BLE_SERVICE: Data sent: COUNT:105[0m
+[0;32mI (307717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (307717) NimBLE: att_handle=16[0m
+
+[0;32mI (307717) BLE_SERVICE: Data sent: COUNT:106[0m
+[0;32mI (308377) VOICE_RECOGNITION: Listening | Rate: 15986 Hz | Average: 234 | Peak: 2332 | Clipped: 0[0m
+[0;32mI (308377) VOICE_RECOGNITION: MultiNet processing: avg 12.89 ms, max 23.37 ms, frame 32.00 ms[0m
+[0;32mI (308717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (308717) NimBLE: att_handle=16[0m
+
+[0;32mI (308717) BLE_SERVICE: Data sent: COUNT:107[0m
+[0;32mI (309717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (309717) NimBLE: att_handle=16[0m
+
+[0;32mI (309717) BLE_SERVICE: Data sent: COUNT:108[0m
+[0;32mI (310717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (310717) NimBLE: att_handle=16[0m
+
+[0;32mI (310717) BLE_SERVICE: Data sent: COUNT:109[0m
+[0;32mI (311717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (311717) NimBLE: att_handle=16[0m
+
+[0;32mI (311717) BLE_SERVICE: Data sent: COUNT:110[0m
+[0;32mI (312717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (312717) NimBLE: att_handle=16[0m
+
+[0;32mI (312717) BLE_SERVICE: Data sent: COUNT:111[0m
+[0;32mI (313407) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 335 | Peak: 5684 | Clipped: 0[0m
+[0;32mI (313407) VOICE_RECOGNITION: MultiNet processing: avg 13.49 ms, max 23.39 ms, frame 32.00 ms[0m
+[0;32mI (313717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (313717) NimBLE: att_handle=16[0m
+
+[0;32mI (313717) BLE_SERVICE: Data sent: COUNT:112[0m
+[0;32mI (314717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (314717) NimBLE: att_handle=16[0m
+
+[0;32mI (314717) BLE_SERVICE: Data sent: COUNT:113[0m
+[0;32mI (315717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (315717) NimBLE: att_handle=16[0m
+
+[0;32mI (315717) BLE_SERVICE: Data sent: COUNT:114[0m
+[0;32mI (316717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (316717) NimBLE: att_handle=16[0m
+
+[0;32mI (316717) BLE_SERVICE: Data sent: COUNT:115[0m
+[0;32mI (317717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (317717) NimBLE: att_handle=16[0m
+
+[0;32mI (317717) BLE_SERVICE: Data sent: COUNT:116[0m
+[0;32mI (318407) VOICE_RECOGNITION: Listening | Rate: 15970 Hz | Average: 310 | Peak: 2608 | Clipped: 0[0m
+[0;32mI (318407) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 23.15 ms, frame 32.00 ms[0m
+[0;32mI (318717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (318717) NimBLE: att_handle=16[0m
+
+[0;32mI (318717) BLE_SERVICE: Data sent: COUNT:117[0m
+[0;32mI (319717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (319717) NimBLE: att_handle=16[0m
+
+[0;32mI (319717) BLE_SERVICE: Data sent: COUNT:118[0m
+[0;32mI (320717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (320717) NimBLE: att_handle=16[0m
+
+[0;32mI (320717) BLE_SERVICE: Data sent: COUNT:119[0m
+[0;32mI (321717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (321717) NimBLE: att_handle=16[0m
+
+[0;32mI (321717) BLE_SERVICE: Data sent: COUNT:120[0m
+[0;32mI (322717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (322717) NimBLE: att_handle=16[0m
+
+[0;32mI (322717) BLE_SERVICE: Data sent: COUNT:121[0m
+[0;32mI (323437) VOICE_RECOGNITION: Listening | Rate: 15990 Hz | Average: 285 | Peak: 3620 | Clipped: 0[0m
+[0;32mI (323437) VOICE_RECOGNITION: MultiNet processing: avg 12.80 ms, max 22.81 ms, frame 32.00 ms[0m
+[0;32mI (323717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (323717) NimBLE: att_handle=16[0m
+
+[0;32mI (323717) BLE_SERVICE: Data sent: COUNT:122[0m
+[0;32mI (324717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (324717) NimBLE: att_handle=16[0m
+
+[0;32mI (324717) BLE_SERVICE: Data sent: COUNT:123[0m
+[0;32mI (325717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (325717) NimBLE: att_handle=16[0m
+
+[0;32mI (325717) BLE_SERVICE: Data sent: COUNT:124[0m
+[0;32mI (326197) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (326197) APP: State change: 1 -> 0[0m
+[0;32mI (326717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (326717) NimBLE: att_handle=16[0m
+
+[0;32mI (326717) BLE_SERVICE: Data sent: COUNT:125[0m
+[0;32mI (327717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (327717) NimBLE: att_handle=16[0m
+
+[0;32mI (327717) BLE_SERVICE: Data sent: COUNT:126[0m
+[0;32mI (328447) VOICE_RECOGNITION: Listening | Rate: 16019 Hz | Average: 208 | Peak: 2676 | Clipped: 0[0m
+[0;32mI (328447) VOICE_RECOGNITION: MultiNet processing: avg 12.85 ms, max 22.95 ms, frame 32.00 ms[0m
+[0;32mI (328717) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (328717) NimBLE: att_handle=16[0m
+
+[0;32mI (328717) BLE_SERVICE: Data sent: COUNT:127[0m
+[0;32mI (329667) VOICE_RECOGNITION: ================================[0m
+[0;32mI (329667) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (329667) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (329667) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (329667) VOICE_RECOGNITION: Confidence: 0.150[0m
+[0;32mI (329677) VOICE_RECOGNITION: ================================[0m
+[0;32mI (329677) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (329697) APP: VOICE EVENT: 1[0m
+[0;32mI (329697) APP: State change: 0 -> 1[0m
+[0;32mI (329697) APP: Speaker active[0m
+[0;32mI (329697) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (329697) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (329707) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (329707) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (329757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (329757) NimBLE: att_handle=16[0m
+
+[0;32mI (329757) BLE_SERVICE: Data sent: COUNT:128[0m
+[0;32mI (330477) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (330757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (330757) NimBLE: att_handle=16[0m
+
+[0;32mI (330757) BLE_SERVICE: Data sent: COUNT:129[0m
+[0;32mI (330877) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (331287) APP: Speaker finished; microphone enabled[0m
+[0;32mI (331297) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (331297) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (331757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (331757) NimBLE: att_handle=16[0m
+
+[0;32mI (331757) BLE_SERVICE: Data sent: COUNT:130[0m
+[0;32mI (332757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (332757) NimBLE: att_handle=16[0m
+
+[0;32mI (332757) BLE_SERVICE: Data sent: COUNT:131[0m
+[0;32mI (333757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (333757) NimBLE: att_handle=16[0m
+
+[0;32mI (333757) BLE_SERVICE: Data sent: COUNT:132[0m
+[0;32mI (334757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (334757) NimBLE: att_handle=16[0m
+
+[0;32mI (334757) BLE_SERVICE: Data sent: COUNT:133[0m
+[0;32mI (335757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (335757) NimBLE: att_handle=16[0m
+
+[0;32mI (335757) BLE_SERVICE: Data sent: COUNT:134[0m
+[0;32mI (336317) VOICE_RECOGNITION: Listening | Rate: 15928 Hz | Average: 354 | Peak: 14312 | Clipped: 0[0m
+[0;32mI (336317) VOICE_RECOGNITION: MultiNet processing: avg 13.24 ms, max 23.46 ms, frame 32.00 ms[0m
+[0;32mI (336397) VOICE_RECOGNITION: ================================[0m
+[0;32mI (336397) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (336397) VOICE_RECOGNITION: Command ID: 3[0m
+[0;32mI (336407) VOICE_RECOGNITION: Command name: OPEN MAX[0m
+[0;32mI (336407) VOICE_RECOGNITION: Confidence: 0.229[0m
+[0;32mI (336417) VOICE_RECOGNITION: ================================[0m
+[0;32mI (336417) VOICE_RECOGNITION: Executing voice command: OPEN MAX[0m
+[0;32mI (336437) APP: VOICE EVENT: 3[0m
+[0;32mI (336437) APP: State change: 1 -> 4[0m
+[0;32mI (336437) APP: Speaker active[0m
+[0;32mI (336437) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (336437) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (336437) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (336447) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (336757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (336757) NimBLE: att_handle=16[0m
+
+[0;32mI (336757) BLE_SERVICE: Data sent: COUNT:135[0m
+[0;32mI (337647) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (337757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (337757) NimBLE: att_handle=16[0m
+
+[0;32mI (337757) BLE_SERVICE: Data sent: COUNT:136[0m
+[0;32mI (338057) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (338457) APP: Speaker finished; microphone enabled[0m
+[0;32mI (338457) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (338457) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (338757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (338757) NimBLE: att_handle=16[0m
+
+[0;32mI (338757) BLE_SERVICE: Data sent: COUNT:137[0m
+[0;32mI (339757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (339757) NimBLE: att_handle=16[0m
+
+[0;32mI (339757) BLE_SERVICE: Data sent: COUNT:138[0m
+[0;32mI (340757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (340757) NimBLE: att_handle=16[0m
+
+[0;32mI (340757) BLE_SERVICE: Data sent: COUNT:139[0m
+[0;32mI (341757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (341757) NimBLE: att_handle=16[0m
+
+[0;32mI (341757) BLE_SERVICE: Data sent: COUNT:140[0m
+[0;32mI (342087) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (342087) APP: State change: 4 -> 1[0m
+[0;32mI (342757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (342757) NimBLE: att_handle=16[0m
+
+[0;32mI (342757) BLE_SERVICE: Data sent: COUNT:141[0m
+[0;32mI (342907) APP: TOUCHSCREEN EVENT: 2[0m
+[0;32mI (342907) APP: State change: 1 -> 3[0m
+[0;32mI (342907) APP: Speaker active[0m
+[0;32mI (342907) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (342907) SPEAKER_TEST: Playing voice: Opened BMP[0m
+[0;32mI (342917) SPEAKER_TEST: Samples: 18048, duration: 1.13 seconds[0m
+[0;32mI (342917) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (343757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (343757) NimBLE: att_handle=16[0m
+
+[0;32mI (343757) BLE_SERVICE: Data sent: COUNT:142[0m
+[0;32mI (344197) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (344327) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (344327) APP: State change: 3 -> 1[0m
+[0;32mI (344587) SPEAKER_TEST: Voice playback completed: Opened BMP[0m
+[0;32mI (344757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (344757) NimBLE: att_handle=16[0m
+
+[0;32mI (344757) BLE_SERVICE: Data sent: COUNT:143[0m
+[0;32mI (344987) APP: Speaker finished; microphone enabled[0m
+[0;32mI (344987) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (344987) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (345107) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (345107) APP: State change: 1 -> 0[0m
+[0;32mI (345757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (345757) NimBLE: att_handle=16[0m
+
+[0;32mI (345757) BLE_SERVICE: Data sent: COUNT:144[0m
+[0;32mI (345787) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (345787) APP: State change: 0 -> 1[0m
+[0;32mI (345787) APP: Speaker active[0m
+[0;32mI (345787) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (345787) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (345797) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (345797) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (346567) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (346757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (346757) NimBLE: att_handle=16[0m
+
+[0;32mI (346757) BLE_SERVICE: Data sent: COUNT:145[0m
+[0;32mI (346857) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (346857) APP: State change: 1 -> 0[0m
+[0;32mI (346977) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (347377) APP: Speaker finished; microphone enabled[0m
+[0;32mI (347387) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (347387) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (347757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (347757) NimBLE: att_handle=16[0m
+
+[0;32mI (347757) BLE_SERVICE: Data sent: COUNT:146[0m
+[0;32mI (348757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (348757) NimBLE: att_handle=16[0m
+
+[0;32mI (348757) BLE_SERVICE: Data sent: COUNT:147[0m
+[0;32mI (349757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (349757) NimBLE: att_handle=16[0m
+
+[0;32mI (349757) BLE_SERVICE: Data sent: COUNT:148[0m
+[0;32mI (350757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (350757) NimBLE: att_handle=16[0m
+
+[0;32mI (350757) BLE_SERVICE: Data sent: COUNT:149[0m
+[0;32mI (351757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (351757) NimBLE: att_handle=16[0m
+
+[0;32mI (351757) BLE_SERVICE: Data sent: COUNT:150[0m
+[0;32mI (352387) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 179 | Peak: 2608 | Clipped: 0[0m
+[0;32mI (352397) VOICE_RECOGNITION: MultiNet processing: avg 12.88 ms, max 24.60 ms, frame 32.00 ms[0m
+[0;32mI (352757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (352757) NimBLE: att_handle=16[0m
+
+[0;32mI (352757) BLE_SERVICE: Data sent: COUNT:151[0m
+[0;32mI (353757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (353757) NimBLE: att_handle=16[0m
+
+[0;32mI (353757) BLE_SERVICE: Data sent: COUNT:152[0m
+[0;32mI (354757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (354757) NimBLE: att_handle=16[0m
+
+[0;32mI (354757) BLE_SERVICE: Data sent: COUNT:153[0m
+[0;32mI (355757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (355757) NimBLE: att_handle=16[0m
+
+[0;32mI (355757) BLE_SERVICE: Data sent: COUNT:154[0m
+[0;32mI (356757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (356757) NimBLE: att_handle=16[0m
+
+[0;32mI (356757) BLE_SERVICE: Data sent: COUNT:155[0m
+[0;32mI (357417) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 269 | Peak: 9132 | Clipped: 0[0m
+[0;32mI (357417) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 24.48 ms, frame 32.00 ms[0m
+[0;32mI (357757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (357757) NimBLE: att_handle=16[0m
+
+[0;32mI (357757) BLE_SERVICE: Data sent: COUNT:156[0m
+[0;32mI (358757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (358757) NimBLE: att_handle=16[0m
+
+[0;32mI (358757) BLE_SERVICE: Data sent: COUNT:157[0m
+[0;32mI (359757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (359757) NimBLE: att_handle=16[0m
+
+[0;32mI (359757) BLE_SERVICE: Data sent: COUNT:158[0m
+[0;32mI (360757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (360757) NimBLE: att_handle=16[0m
+
+[0;32mI (360757) BLE_SERVICE: Data sent: COUNT:159[0m
+[0;32mI (361757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (361757) NimBLE: att_handle=16[0m
+
+[0;32mI (361757) BLE_SERVICE: Data sent: COUNT:160[0m
+[0;32mI (362447) VOICE_RECOGNITION: Listening | Rate: 15989 Hz | Average: 270 | Peak: 2868 | Clipped: 0[0m
+[0;32mI (362447) VOICE_RECOGNITION: MultiNet processing: avg 12.86 ms, max 22.74 ms, frame 32.00 ms[0m
+[0;32mI (362757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (362757) NimBLE: att_handle=16[0m
+
+[0;32mI (362757) BLE_SERVICE: Data sent: COUNT:161[0m
+[0;32mI (363757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (363757) NimBLE: att_handle=16[0m
+
+[0;32mI (363757) BLE_SERVICE: Data sent: COUNT:162[0m
+[0;32mI (364757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (364757) NimBLE: att_handle=16[0m
+
+[0;32mI (364757) BLE_SERVICE: Data sent: COUNT:163[0m
+[0;32mI (365757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (365757) NimBLE: att_handle=16[0m
+
+[0;32mI (365757) BLE_SERVICE: Data sent: COUNT:164[0m
+[0;32mI (366757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (366757) NimBLE: att_handle=16[0m
+
+[0;32mI (366757) BLE_SERVICE: Data sent: COUNT:165[0m
+[0;32mI (367447) VOICE_RECOGNITION: Listening | Rate: 15970 Hz | Average: 372 | Peak: 4344 | Clipped: 0[0m
+[0;32mI (367447) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 22.92 ms, frame 32.00 ms[0m
+[0;32mI (367757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (367757) NimBLE: att_handle=16[0m
+
+[0;32mI (367757) BLE_SERVICE: Data sent: COUNT:166[0m
+[0;32mI (368757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (368757) NimBLE: att_handle=16[0m
+
+[0;32mI (368757) BLE_SERVICE: Data sent: COUNT:167[0m
+[0;32mI (369757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (369757) NimBLE: att_handle=16[0m
+
+[0;32mI (369757) BLE_SERVICE: Data sent: COUNT:168[0m
+[0;32mI (370757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (370757) NimBLE: att_handle=16[0m
+
+[0;32mI (370757) BLE_SERVICE: Data sent: COUNT:169[0m
+[0;32mI (371757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (371757) NimBLE: att_handle=16[0m
+
+[0;32mI (371757) BLE_SERVICE: Data sent: COUNT:170[0m
+[0;32mI (372457) VOICE_RECOGNITION: Listening | Rate: 16032 Hz | Average: 369 | Peak: 4272 | Clipped: 0[0m
+[0;32mI (372457) VOICE_RECOGNITION: MultiNet processing: avg 14.05 ms, max 24.20 ms, frame 32.00 ms[0m
+[0;32mI (372757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (372757) NimBLE: att_handle=16[0m
+
+[0;32mI (372757) BLE_SERVICE: Data sent: COUNT:171[0m
+[0;32mI (373757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (373757) NimBLE: att_handle=16[0m
+
+[0;32mI (373757) BLE_SERVICE: Data sent: COUNT:172[0m
+[0;32mI (374757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (374757) NimBLE: att_handle=16[0m
+
+[0;32mI (374757) BLE_SERVICE: Data sent: COUNT:173[0m
+[0;32mI (375757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (375757) NimBLE: att_handle=16[0m
+
+[0;32mI (375757) BLE_SERVICE: Data sent: COUNT:174[0m
+[0;32mI (376757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (376757) NimBLE: att_handle=16[0m
+
+[0;32mI (376757) BLE_SERVICE: Data sent: COUNT:175[0m
+[0;32mI (377477) VOICE_RECOGNITION: Listening | Rate: 16010 Hz | Average: 302 | Peak: 2504 | Clipped: 0[0m
+[0;32mI (377477) VOICE_RECOGNITION: MultiNet processing: avg 13.05 ms, max 22.77 ms, frame 32.00 ms[0m
+[0;32mI (377757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (377757) NimBLE: att_handle=16[0m
+
+[0;32mI (377757) BLE_SERVICE: Data sent: COUNT:176[0m
+[0;32mI (378757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (378757) NimBLE: att_handle=16[0m
+
+[0;32mI (378757) BLE_SERVICE: Data sent: COUNT:177[0m
+[0;32mI (379757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (379757) NimBLE: att_handle=16[0m
+
+[0;32mI (379757) BLE_SERVICE: Data sent: COUNT:178[0m
+[0;32mI (380757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (380757) NimBLE: att_handle=16[0m
+
+[0;32mI (380757) BLE_SERVICE: Data sent: COUNT:179[0m
+[0;32mI (381757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (381757) NimBLE: att_handle=16[0m
+
+[0;32mI (381757) BLE_SERVICE: Data sent: COUNT:180[0m
+[0;32mI (382507) VOICE_RECOGNITION: Listening | Rate: 16002 Hz | Average: 328 | Peak: 3264 | Clipped: 0[0m
+[0;32mI (382507) VOICE_RECOGNITION: MultiNet processing: avg 12.85 ms, max 24.51 ms, frame 32.00 ms[0m
+[0;32mI (382757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (382757) NimBLE: att_handle=16[0m
+
+[0;32mI (382757) BLE_SERVICE: Data sent: COUNT:181[0m
+[0;32mI (383757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (383757) NimBLE: att_handle=16[0m
+
+[0;32mI (383757) BLE_SERVICE: Data sent: COUNT:182[0m
+[0;32mI (384757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (384757) NimBLE: att_handle=16[0m
+
+[0;32mI (384757) BLE_SERVICE: Data sent: COUNT:183[0m
+[0;32mI (385757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (385757) NimBLE: att_handle=16[0m
+
+[0;32mI (385757) BLE_SERVICE: Data sent: COUNT:184[0m
+[0;32mI (386757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (386757) NimBLE: att_handle=16[0m
+
+[0;32mI (386757) BLE_SERVICE: Data sent: COUNT:185[0m
+[0;32mI (387537) VOICE_RECOGNITION: Listening | Rate: 15984 Hz | Average: 339 | Peak: 3120 | Clipped: 0[0m
+[0;32mI (387537) VOICE_RECOGNITION: MultiNet processing: avg 12.88 ms, max 24.42 ms, frame 32.00 ms[0m
+[0;32mI (387757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (387757) NimBLE: att_handle=16[0m
+
+[0;32mI (387757) BLE_SERVICE: Data sent: COUNT:186[0m
+[0;32mI (388757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (388757) NimBLE: att_handle=16[0m
+
+[0;32mI (388757) BLE_SERVICE: Data sent: COUNT:187[0m
+[0;32mI (389757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (389757) NimBLE: att_handle=16[0m
+
+[0;32mI (389757) BLE_SERVICE: Data sent: COUNT:188[0m
+[0;32mI (390757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (390757) NimBLE: att_handle=16[0m
+
+[0;32mI (390757) BLE_SERVICE: Data sent: COUNT:189[0m
+[0;32mI (391757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (391757) NimBLE: att_handle=16[0m
+
+[0;32mI (391757) BLE_SERVICE: Data sent: COUNT:190[0m
+[0;32mI (392557) VOICE_RECOGNITION: Listening | Rate: 16012 Hz | Average: 317 | Peak: 3544 | Clipped: 0[0m
+[0;32mI (392557) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 22.74 ms, frame 32.00 ms[0m
+[0;32mI (392757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (392757) NimBLE: att_handle=16[0m
+
+[0;32mI (392757) BLE_SERVICE: Data sent: COUNT:191[0m
+[0;32mI (393757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (393757) NimBLE: att_handle=16[0m
+
+[0;32mI (393757) BLE_SERVICE: Data sent: COUNT:192[0m
+[0;32mI (394757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (394757) NimBLE: att_handle=16[0m
+
+[0;32mI (394757) BLE_SERVICE: Data sent: COUNT:193[0m
+[0;32mI (395757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (395757) NimBLE: att_handle=16[0m
+
+[0;32mI (395757) BLE_SERVICE: Data sent: COUNT:194[0m
+[0;32mI (396757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (396757) NimBLE: att_handle=16[0m
+
+[0;32mI (396757) BLE_SERVICE: Data sent: COUNT:195[0m
+[0;32mI (397587) VOICE_RECOGNITION: Listening | Rate: 15964 Hz | Average: 395 | Peak: 4008 | Clipped: 0[0m
+[0;32mI (397587) VOICE_RECOGNITION: MultiNet processing: avg 13.42 ms, max 22.47 ms, frame 32.00 ms[0m
+[0;32mI (397757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (397757) NimBLE: att_handle=16[0m
+
+[0;32mI (397757) BLE_SERVICE: Data sent: COUNT:196[0m
+[0;32mI (398757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (398757) NimBLE: att_handle=16[0m
+
+[0;32mI (398757) BLE_SERVICE: Data sent: COUNT:197[0m
+[0;32mI (399757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (399757) NimBLE: att_handle=16[0m
+
+[0;32mI (399757) BLE_SERVICE: Data sent: COUNT:198[0m
+[0;32mI (400757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (400757) NimBLE: att_handle=16[0m
+
+[0;32mI (400757) BLE_SERVICE: Data sent: COUNT:199[0m
+[0;32mI (401757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (401757) NimBLE: att_handle=16[0m
+
+[0;32mI (401757) BLE_SERVICE: Data sent: COUNT:200[0m
+[0;32mI (402607) VOICE_RECOGNITION: Listening | Rate: 16017 Hz | Average: 314 | Peak: 2848 | Clipped: 0[0m
+[0;32mI (402607) VOICE_RECOGNITION: MultiNet processing: avg 12.78 ms, max 24.15 ms, frame 32.00 ms[0m
+[0;32mI (402757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (402757) NimBLE: att_handle=16[0m
+
+[0;32mI (402757) BLE_SERVICE: Data sent: COUNT:201[0m
+[0;32mI (403757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (403757) NimBLE: att_handle=16[0m
+
+[0;32mI (403757) BLE_SERVICE: Data sent: COUNT:202[0m
+[0;32mI (404757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (404757) NimBLE: att_handle=16[0m
+
+[0;32mI (404757) BLE_SERVICE: Data sent: COUNT:203[0m
+[0;32mI (405757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (405757) NimBLE: att_handle=16[0m
+
+[0;32mI (405757) BLE_SERVICE: Data sent: COUNT:204[0m
+[0;32mI (406757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (406757) NimBLE: att_handle=16[0m
+
+[0;32mI (406757) BLE_SERVICE: Data sent: COUNT:205[0m
+[0;32mI (407627) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 392 | Peak: 5508 | Clipped: 0[0m
+[0;32mI (407627) VOICE_RECOGNITION: MultiNet processing: avg 12.83 ms, max 23.10 ms, frame 32.00 ms[0m
+[0;32mI (407757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (407757) NimBLE: att_handle=16[0m
+
+[0;32mI (407757) BLE_SERVICE: Data sent: COUNT:206[0m
+[0;32mI (408757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (408757) NimBLE: att_handle=16[0m
+
+[0;32mI (408757) BLE_SERVICE: Data sent: COUNT:207[0m
+[0;32mI (409757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (409757) NimBLE: att_handle=16[0m
+
+[0;32mI (409757) BLE_SERVICE: Data sent: COUNT:208[0m
+[0;32mI (410757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (410757) NimBLE: att_handle=16[0m
+
+[0;32mI (410757) BLE_SERVICE: Data sent: COUNT:209[0m
+[0;32mI (411757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (411757) NimBLE: att_handle=16[0m
+
+[0;32mI (411757) BLE_SERVICE: Data sent: COUNT:210[0m
+[0;32mI (412647) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 302 | Peak: 2712 | Clipped: 0[0m
+[0;32mI (412647) VOICE_RECOGNITION: MultiNet processing: avg 12.80 ms, max 23.10 ms, frame 32.00 ms[0m
+[0;32mI (412757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (412757) NimBLE: att_handle=16[0m
+
+[0;32mI (412757) BLE_SERVICE: Data sent: COUNT:211[0m
+[0;32mI (413757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (413757) NimBLE: att_handle=16[0m
+
+[0;32mI (413757) BLE_SERVICE: Data sent: COUNT:212[0m
+[0;32mI (414757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (414757) NimBLE: att_handle=16[0m
+
+[0;32mI (414757) BLE_SERVICE: Data sent: COUNT:213[0m
+[0;32mI (415757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (415757) NimBLE: att_handle=16[0m
+
+[0;32mI (415757) BLE_SERVICE: Data sent: COUNT:214[0m
+[0;32mI (416757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (416757) NimBLE: att_handle=16[0m
+
+[0;32mI (416757) BLE_SERVICE: Data sent: COUNT:215[0m
+[0;32mI (417667) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 263 | Peak: 2376 | Clipped: 0[0m
+[0;32mI (417677) VOICE_RECOGNITION: MultiNet processing: avg 13.75 ms, max 24.52 ms, frame 32.00 ms[0m
+[0;32mI (417757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (417757) NimBLE: att_handle=16[0m
+
+[0;32mI (417757) BLE_SERVICE: Data sent: COUNT:216[0m
+[0;32mI (418757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (418757) NimBLE: att_handle=16[0m
+
+[0;32mI (418757) BLE_SERVICE: Data sent: COUNT:217[0m
+[0;32mI (419757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (419757) NimBLE: att_handle=16[0m
+
+[0;32mI (419757) BLE_SERVICE: Data sent: COUNT:218[0m
+[0;32mI (420757) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (420757) NimBLE: att_handle=16[0m
+
+[0;32mI (420757) BLE_SERVICE: Data sent: COUNT:219[0m

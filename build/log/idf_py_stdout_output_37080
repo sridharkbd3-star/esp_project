@@ -1,0 +1,2696 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038180e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=d5f9ch (876444) map[0m
+[0;32mI (236) esp_image: segment 1: paddr=000e5fc4 vaddr=3fc9fc00 size=074fch ( 29948) load[0m
+[0;32mI (242) esp_image: segment 2: paddr=000ed4c8 vaddr=40374000 size=02b50h ( 11088) load[0m
+[0;32mI (245) esp_image: segment 3: paddr=000f0020 vaddr=42000020 size=d8e84h (888452) map[0m
+[0;32mI (406) esp_image: segment 4: paddr=001c8eac vaddr=40376b50 size=19038h (102456) load[0m
+[0;32mI (429) esp_image: segment 5: paddr=001e1eec vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (441) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (447) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (447) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (447) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (449) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (454) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (458) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (462) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (467) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (491) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (494) esp_psram: Speed: 80MHz[0m
+[0;32mI (497) cpu_start: Multicore app[0m
+[0;32mI (932) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (940) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (941) cpu_start: Pro cpu start user code[0m
+[0;32mI (941) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (943) app_init: Application information:[0m
+[0;32mI (947) app_init: Project name:     my_first_esp32[0m
+[0;32mI (951) app_init: App version:      9e2bce5-dirty[0m
+[0;32mI (956) app_init: Compile time:     Nov 26 2026 11:05:32[0m
+[0;32mI (961) app_init: ELF file SHA256:  0d7ad0211...[0m
+[0;32mI (965) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (969) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (973) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (977) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (980) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (987) heap_init: At 3FCB8480 len 00031290 (196 KiB): RAM[0m
+[0;32mI (992) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (997) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1002) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1008) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1015) spi_flash: detected chip: generic[0m
+[0;32mI (1018) spi_flash: flash io: dio[0m
+[0;32mI (1021) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1028) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1043) main_task: Started on CPU0[0m
+[0;32mI (1043) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1053) main_task: Calling app_main()[0m
+[0;32mI (1053) APP: Starting multi-sensor application[0m
+[0;32mI (1063) BOARD: Board initialized[0m
+[0;32mI (1063) APP: Scanning I2C bus[0m
+[0;32mI (1063) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1073) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1083) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1083) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1093) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1093) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1093) DISPLAY: Initializing LCD[0m
+[0;32mI (1273) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1423) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1423) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1423) DISPLAY: Touch initialized[0m
+[0;32mI (1423) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1433) UI: Creating five LVGL screens[0m
+[0;32mI (1473) UI: UI initialization complete[0m
+[0;32mI (1473) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1473) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1473) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1473) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1483) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1483) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1483) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1493) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1493) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (1503) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (1503) APP: Audio task started[0m
+[0;32mI (1503) APP: GUI task started[0m
+[0;32mI (1503) MODEL_LOADER: The storage free size is 22784 KB[0m
+[0;32mI (1513) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (1523) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1523) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (1503) APP: Voice recognition started[0m
+[0;32mI (1563) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (1573) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (1573) BLE_SERVICE: Internal heap before BLE: 115271 bytes[0m
+[1;31mE (1583) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1583) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (1583) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (1593) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1603) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (1603) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (1603) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1613) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (1623) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (1633) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (1633) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (1633) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (1643) SPD2010: read_data(161): read data failed[0m
+[0;32mI (1713) BLE_SERVICE: QMI BLE data task started[0m
+[0;32mI (1713) BLE_SERVICE: NimBLE host task started[0m
+[0;32mI (1713) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1713) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1723) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (1723) BLE_SERVICE: AX characteristic handle: 16[0m
+[0;32mI (1723) BLE_SERVICE: AY characteristic handle: 20[0m
+[0;32mI (1733) BLE_SERVICE: AZ characteristic handle: 24[0m
+[0;32mI (1733) BLE_SERVICE: GX characteristic handle: 28[0m
+[0;32mI (1743) BLE_SERVICE: GY characteristic handle: 32[0m
+[0;32mI (1743) BLE_SERVICE: GZ characteristic handle: 36[0m
+[0;32mI (1753) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1753) NimBLE: disc_mode=2[0m
+[0;32mI (1753) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (1763) NimBLE: [0m
+
+[0;32mI (1773) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (1773) BLE_SERVICE: Internal heap after BLE: 39183 bytes[0m
+[0;32mI (1783) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (1783) BLE_SERVICE: Data source: QMI8658[0m
+[0;32mI (1783) BLE_SERVICE: Sensor characteristics: 6[0m
+[0;32mI (1793) BLE_SERVICE: Notification interval: 1000 ms[0m
+[0;32mI (1793) APP: BLE service started successfully[0m
+[0;32mI (1803) APP: Application initialized successfully[0m
+[0;32mI (1803) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (2373) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (2433) VOICE_RECOGNITION: Five commands registered successfully[0m
+[0;32mI (2433) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (2433) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (2433) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (2443) MN_COMMAND: Command ID3, phrase ID2: open max[0m
+[0;32mI (2443) MN_COMMAND: Command ID4, phrase ID3: open bee em pee[0m
+[0;32mI (2453) MN_COMMAND: Command ID5, phrase ID4: go back[0m
+[0;32mI (2453) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (2463) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2473) VOICE_RECOGNITION: ================================[0m
+[0;32mI (2473) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (2483) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (2483) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (2493) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (2493) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (2493) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (2503) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (2503) VOICE_RECOGNITION: 2. Open QMI[0m
+[0;32mI (2513) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (2513) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (2513) VOICE_RECOGNITION: 5. Go back[0m
+[0;32mI (2523) VOICE_RECOGNITION: ================================[0m
+[0;32mI (4903) BLE_SERVICE: Mobile connected[0m
+[0;32mI (4903) BLE_SERVICE: Connection handle: 1[0m
+[0;32mI (7473) VOICE_RECOGNITION: Listening | Rate: 15951 Hz | Average: 310 | Peak: 3484 | Clipped: 0[0m
+[0;32mI (7483) VOICE_RECOGNITION: MultiNet processing: avg 12.95 ms, max 23.74 ms, frame 32.00 ms[0m
+[0;32mI (12493) VOICE_RECOGNITION: Listening | Rate: 16032 Hz | Average: 265 | Peak: 2640 | Clipped: 0[0m
+[0;32mI (12493) VOICE_RECOGNITION: MultiNet processing: avg 14.11 ms, max 23.45 ms, frame 32.00 ms[0m
+[0;32mI (17283) BLE_SERVICE: AX notifications: ENABLED[0m
+[0;32mI (17283) BLE_SERVICE: Subscription mask: 0x01[0m
+[0;32mI (17493) VOICE_RECOGNITION: Listening | Rate: 15970 Hz | Average: 282 | Peak: 1900 | Clipped: 0[0m
+[0;32mI (17493) VOICE_RECOGNITION: MultiNet processing: avg 13.13 ms, max 22.84 ms, frame 32.00 ms[0m
+[0;32mI (17713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (17713) NimBLE: att_handle=16[0m
+
+[0;32mI (17733) BLE_SERVICE: QMI sent (1/6) | AX:0.02 AY:0.11 AZ:1.00 | GX:-0.56 GY:0.25 GZ:0.44[0m
+[0;32mI (18713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (18713) NimBLE: att_handle=16[0m
+
+[0;32mI (18733) BLE_SERVICE: QMI sent (1/6) | AX:0.02 AY:0.11 AZ:1.00 | GX:-0.36 GY:0.05 GZ:0.05[0m
+[0;32mI (19713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (19713) NimBLE: att_handle=16[0m
+
+[0;32mI (19733) BLE_SERVICE: QMI sent (1/6) | AX:0.02 AY:0.11 AZ:1.00 | GX:-0.91 GY:-0.11 GZ:0.03[0m
+[0;32mI (20713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (20713) NimBLE: att_handle=16[0m
+
+[0;32mI (20733) BLE_SERVICE: QMI sent (1/6) | AX:0.14 AY:0.15 AZ:1.07 | GX:-2.73 GY:-7.17 GZ:0.97[0m
+[0;32mI (21713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (21713) NimBLE: att_handle=16[0m
+
+[0;32mI (21733) BLE_SERVICE: QMI sent (1/6) | AX:0.11 AY:-0.08 AZ:1.02 | GX:-191.30 GY:32.25 GZ:19.67[0m
+[0;32mI (22523) VOICE_RECOGNITION: Listening | Rate: 15993 Hz | Average: 342 | Peak: 3912 | Clipped: 0[0m
+[0;32mI (22523) VOICE_RECOGNITION: MultiNet processing: avg 14.78 ms, max 23.74 ms, frame 32.00 ms[0m
+[0;32mI (22713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (22713) NimBLE: att_handle=16[0m
+
+[0;32mI (22733) BLE_SERVICE: QMI sent (1/6) | AX:0.09 AY:0.39 AZ:0.96 | GX:77.23 GY:2.91 GZ:-7.31[0m
+[0;32mI (23713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (23713) NimBLE: att_handle=16[0m
+
+[0;32mI (23733) BLE_SERVICE: QMI sent (1/6) | AX:-0.05 AY:0.14 AZ:0.99 | GX:-0.30 GY:-0.09 GZ:0.23[0m
+[0;32mI (24663) BLE_SERVICE: AY notifications: ENABLED[0m
+[0;32mI (24663) BLE_SERVICE: Subscription mask: 0x03[0m
+[0;32mI (24713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24713) NimBLE: att_handle=16[0m
+
+[0;32mI (24733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (24733) NimBLE: att_handle=20[0m
+
+[0;32mI (24753) BLE_SERVICE: QMI sent (2/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.77 GY:-0.08 GZ:0.08[0m
+[0;32mI (25713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25713) NimBLE: att_handle=16[0m
+
+[0;32mI (25733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (25733) NimBLE: att_handle=20[0m
+
+[0;32mI (25753) BLE_SERVICE: QMI sent (2/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.20 GY:-0.16 GZ:0.38[0m
+[0;32mI (26713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26713) NimBLE: att_handle=16[0m
+
+[0;32mI (26733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (26733) NimBLE: att_handle=20[0m
+
+[0;32mI (26753) BLE_SERVICE: QMI sent (2/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.39 GY:-0.09 GZ:0.03[0m
+[0;32mI (27533) VOICE_RECOGNITION: Listening | Rate: 16024 Hz | Average: 305 | Peak: 6824 | Clipped: 0[0m
+[0;32mI (27533) VOICE_RECOGNITION: MultiNet processing: avg 15.85 ms, max 24.03 ms, frame 32.00 ms[0m
+[0;32mI (27713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27713) NimBLE: att_handle=16[0m
+
+[0;32mI (27733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (27733) NimBLE: att_handle=20[0m
+
+[0;32mI (27753) BLE_SERVICE: QMI sent (2/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.45 GY:0.38 GZ:0.03[0m
+[0;32mI (28393) BLE_SERVICE: AZ notifications: ENABLED[0m
+[0;32mI (28393) BLE_SERVICE: Subscription mask: 0x07[0m
+[0;32mI (28713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28713) NimBLE: att_handle=16[0m
+
+[0;32mI (28733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28733) NimBLE: att_handle=20[0m
+
+[0;32mI (28753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (28753) NimBLE: att_handle=24[0m
+
+[0;32mI (28773) BLE_SERVICE: QMI sent (3/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.17 GY:0.39 GZ:0.05[0m
+[0;32mI (29713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29713) NimBLE: att_handle=16[0m
+
+[0;32mI (29733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29733) NimBLE: att_handle=20[0m
+
+[0;32mI (29753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (29753) NimBLE: att_handle=24[0m
+
+[0;32mI (29773) BLE_SERVICE: QMI sent (3/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.39 GY:-0.19 GZ:0.30[0m
+[0;32mI (30713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30713) NimBLE: att_handle=16[0m
+
+[0;32mI (30733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30733) NimBLE: att_handle=20[0m
+
+[0;32mI (30753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (30753) NimBLE: att_handle=24[0m
+
+[0;32mI (30773) BLE_SERVICE: QMI sent (3/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.38 GY:-0.28 GZ:0.31[0m
+[0;32mI (31593) BLE_SERVICE: GX notifications: ENABLED[0m
+[0;32mI (31593) BLE_SERVICE: Subscription mask: 0x0F[0m
+[0;32mI (31713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31713) NimBLE: att_handle=16[0m
+
+[0;32mI (31733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31733) NimBLE: att_handle=20[0m
+
+[0;32mI (31753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31753) NimBLE: att_handle=24[0m
+
+[0;32mI (31773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (31773) NimBLE: att_handle=28[0m
+
+[0;32mI (31793) BLE_SERVICE: QMI sent (4/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.44 GY:0.25 GZ:0.36[0m
+[0;32mI (32553) VOICE_RECOGNITION: Listening | Rate: 16017 Hz | Average: 428 | Peak: 3888 | Clipped: 0[0m
+[0;32mI (32553) VOICE_RECOGNITION: MultiNet processing: avg 15.21 ms, max 24.80 ms, frame 32.00 ms[0m
+[0;32mI (32713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32713) NimBLE: att_handle=16[0m
+
+[0;32mI (32733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32733) NimBLE: att_handle=20[0m
+
+[0;32mI (32753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32753) NimBLE: att_handle=24[0m
+
+[0;32mI (32773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (32773) NimBLE: att_handle=28[0m
+
+[0;32mI (32793) BLE_SERVICE: QMI sent (4/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.62 GY:-0.22 GZ:0.62[0m
+[0;32mI (33713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33713) NimBLE: att_handle=16[0m
+
+[0;32mI (33733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33733) NimBLE: att_handle=20[0m
+
+[0;32mI (33753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33753) NimBLE: att_handle=24[0m
+
+[0;32mI (33773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (33773) NimBLE: att_handle=28[0m
+
+[0;32mI (33793) BLE_SERVICE: QMI sent (4/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.30 GY:0.02 GZ:0.22[0m
+[0;32mI (34713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34713) NimBLE: att_handle=16[0m
+
+[0;32mI (34733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34733) NimBLE: att_handle=20[0m
+
+[0;32mI (34753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34753) NimBLE: att_handle=24[0m
+
+[0;32mI (34773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (34773) NimBLE: att_handle=28[0m
+
+[0;32mI (34793) BLE_SERVICE: QMI sent (4/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.52 GY:0.20 GZ:0.27[0m
+[0;32mI (34873) BLE_SERVICE: GY notifications: ENABLED[0m
+[0;32mI (34873) BLE_SERVICE: Subscription mask: 0x1F[0m
+[0;32mI (35713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35713) NimBLE: att_handle=16[0m
+
+[0;32mI (35733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35733) NimBLE: att_handle=20[0m
+
+[0;32mI (35753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35753) NimBLE: att_handle=24[0m
+
+[0;32mI (35773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35773) NimBLE: att_handle=28[0m
+
+[0;32mI (35793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (35793) NimBLE: att_handle=32[0m
+
+[0;32mI (35813) BLE_SERVICE: QMI sent (5/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.47 GY:-0.06 GZ:0.45[0m
+[0;32mI (36673) BLE_SERVICE: GZ notifications: ENABLED[0m
+[0;32mI (36673) BLE_SERVICE: Subscription mask: 0x3F[0m
+[0;32mI (36713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36713) NimBLE: att_handle=16[0m
+
+[0;32mI (36733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36733) NimBLE: att_handle=20[0m
+
+[0;32mI (36753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36753) NimBLE: att_handle=24[0m
+
+[0;32mI (36773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36773) NimBLE: att_handle=28[0m
+
+[0;32mI (36793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36793) NimBLE: att_handle=32[0m
+
+[0;32mI (36813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (36813) NimBLE: att_handle=36[0m
+
+[0;32mI (36833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.39 GY:0.02 GZ:0.28[0m
+[0;32mI (37583) VOICE_RECOGNITION: Listening | Rate: 15984 Hz | Average: 505 | Peak: 4952 | Clipped: 0[0m
+[0;32mI (37583) VOICE_RECOGNITION: MultiNet processing: avg 14.43 ms, max 24.88 ms, frame 32.00 ms[0m
+[0;32mI (37713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37713) NimBLE: att_handle=16[0m
+
+[0;32mI (37733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37733) NimBLE: att_handle=20[0m
+
+[0;32mI (37753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37753) NimBLE: att_handle=24[0m
+
+[0;32mI (37773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37773) NimBLE: att_handle=28[0m
+
+[0;32mI (37793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37793) NimBLE: att_handle=32[0m
+
+[0;32mI (37813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (37813) NimBLE: att_handle=36[0m
+
+[0;32mI (37833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.45 GY:0.44 GZ:0.58[0m
+[0;32mI (38713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38713) NimBLE: att_handle=16[0m
+
+[0;32mI (38733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38733) NimBLE: att_handle=20[0m
+
+[0;32mI (38753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38753) NimBLE: att_handle=24[0m
+
+[0;32mI (38773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38773) NimBLE: att_handle=28[0m
+
+[0;32mI (38793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38793) NimBLE: att_handle=32[0m
+
+[0;32mI (38813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (38813) NimBLE: att_handle=36[0m
+
+[0;32mI (38833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.14 AZ:0.99 | GX:-0.31 GY:-0.14 GZ:0.02[0m
+[0;32mI (39713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39713) NimBLE: att_handle=16[0m
+
+[0;32mI (39733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39733) NimBLE: att_handle=20[0m
+
+[0;32mI (39753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39753) NimBLE: att_handle=24[0m
+
+[0;32mI (39773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39773) NimBLE: att_handle=28[0m
+
+[0;32mI (39793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39793) NimBLE: att_handle=32[0m
+
+[0;32mI (39813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (39813) NimBLE: att_handle=36[0m
+
+[0;32mI (39833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.58 GY:0.23 GZ:0.47[0m
+[0;32mI (40713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40713) NimBLE: att_handle=16[0m
+
+[0;32mI (40733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40733) NimBLE: att_handle=20[0m
+
+[0;32mI (40753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40753) NimBLE: att_handle=24[0m
+
+[0;32mI (40773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40773) NimBLE: att_handle=28[0m
+
+[0;32mI (40793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40793) NimBLE: att_handle=32[0m
+
+[0;32mI (40813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (40813) NimBLE: att_handle=36[0m
+
+[0;32mI (40833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.33 GY:0.34 GZ:0.22[0m
+[0;32mI (41713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41713) NimBLE: att_handle=16[0m
+
+[0;32mI (41733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41733) NimBLE: att_handle=20[0m
+
+[0;32mI (41753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41753) NimBLE: att_handle=24[0m
+
+[0;32mI (41773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41773) NimBLE: att_handle=28[0m
+
+[0;32mI (41793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41793) NimBLE: att_handle=32[0m
+
+[0;32mI (41813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (41813) NimBLE: att_handle=36[0m
+
+[0;32mI (41833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.47 GY:-0.05 GZ:0.28[0m
+[0;32mI (42603) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 386 | Peak: 2736 | Clipped: 0[0m
+[0;32mI (42603) VOICE_RECOGNITION: MultiNet processing: avg 12.97 ms, max 24.90 ms, frame 32.00 ms[0m
+[0;32mI (42713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42713) NimBLE: att_handle=16[0m
+
+[0;32mI (42733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42733) NimBLE: att_handle=20[0m
+
+[0;32mI (42753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42753) NimBLE: att_handle=24[0m
+
+[0;32mI (42773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42773) NimBLE: att_handle=28[0m
+
+[0;32mI (42793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42793) NimBLE: att_handle=32[0m
+
+[0;32mI (42813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (42813) NimBLE: att_handle=36[0m
+
+[0;32mI (42833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.58 GY:0.03 GZ:0.31[0m
+[0;32mI (43713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43713) NimBLE: att_handle=16[0m
+
+[0;32mI (43733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43733) NimBLE: att_handle=20[0m
+
+[0;32mI (43753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43753) NimBLE: att_handle=24[0m
+
+[0;32mI (43773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43773) NimBLE: att_handle=28[0m
+
+[0;32mI (43793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43793) NimBLE: att_handle=32[0m
+
+[0;32mI (43813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (43813) NimBLE: att_handle=36[0m
+
+[0;32mI (43833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.31 GY:0.08 GZ:-0.03[0m
+[0;32mI (44713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44713) NimBLE: att_handle=16[0m
+
+[0;32mI (44733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44733) NimBLE: att_handle=20[0m
+
+[0;32mI (44753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44753) NimBLE: att_handle=24[0m
+
+[0;32mI (44773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44773) NimBLE: att_handle=28[0m
+
+[0;32mI (44793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44793) NimBLE: att_handle=32[0m
+
+[0;32mI (44813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (44813) NimBLE: att_handle=36[0m
+
+[0;32mI (44833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.31 GY:0.31 GZ:0.39[0m
+[0;32mI (45713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45713) NimBLE: att_handle=16[0m
+
+[0;32mI (45733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45733) NimBLE: att_handle=20[0m
+
+[0;32mI (45753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45753) NimBLE: att_handle=24[0m
+
+[0;32mI (45773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45773) NimBLE: att_handle=28[0m
+
+[0;32mI (45793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45793) NimBLE: att_handle=32[0m
+
+[0;32mI (45813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (45813) NimBLE: att_handle=36[0m
+
+[0;32mI (45833) BLE_SERVICE: QMI sent (6/6) | AX:-0.06 AY:0.15 AZ:0.99 | GX:-0.52 GY:-0.02 GZ:0.39[0m
+[0;32mI (46713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46713) NimBLE: att_handle=16[0m
+
+[0;32mI (46733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46733) NimBLE: att_handle=20[0m
+
+[0;32mI (46753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46753) NimBLE: att_handle=24[0m
+
+[0;32mI (46773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46773) NimBLE: att_handle=28[0m
+
+[0;32mI (46793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46793) NimBLE: att_handle=32[0m
+
+[0;32mI (46813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (46813) NimBLE: att_handle=36[0m
+
+[0;32mI (46833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.95 GY:-0.22 GZ:0.20[0m
+[0;32mI (47623) VOICE_RECOGNITION: Listening | Rate: 16013 Hz | Average: 333 | Peak: 2124 | Clipped: 0[0m
+[0;32mI (47623) VOICE_RECOGNITION: MultiNet processing: avg 14.13 ms, max 23.97 ms, frame 32.00 ms[0m
+[0;32mI (47713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47713) NimBLE: att_handle=16[0m
+
+[0;32mI (47733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47733) NimBLE: att_handle=20[0m
+
+[0;32mI (47753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47753) NimBLE: att_handle=24[0m
+
+[0;32mI (47773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47773) NimBLE: att_handle=28[0m
+
+[0;32mI (47793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47793) NimBLE: att_handle=32[0m
+
+[0;32mI (47813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (47813) NimBLE: att_handle=36[0m
+
+[0;32mI (47833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.34 GY:0.20 GZ:0.28[0m
+[0;32mI (48713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48713) NimBLE: att_handle=16[0m
+
+[0;32mI (48733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48733) NimBLE: att_handle=20[0m
+
+[0;32mI (48753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48753) NimBLE: att_handle=24[0m
+
+[0;32mI (48773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48773) NimBLE: att_handle=28[0m
+
+[0;32mI (48793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48793) NimBLE: att_handle=32[0m
+
+[0;32mI (48813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (48813) NimBLE: att_handle=36[0m
+
+[0;32mI (48833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.53 GY:-0.30 GZ:0.30[0m
+[0;32mI (49713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49713) NimBLE: att_handle=16[0m
+
+[0;32mI (49733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49733) NimBLE: att_handle=20[0m
+
+[0;32mI (49753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49753) NimBLE: att_handle=24[0m
+
+[0;32mI (49773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49773) NimBLE: att_handle=28[0m
+
+[0;32mI (49793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49793) NimBLE: att_handle=32[0m
+
+[0;32mI (49813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (49813) NimBLE: att_handle=36[0m
+
+[0;32mI (49833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.91 GY:0.28 GZ:0.22[0m
+[0;32mI (50713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50713) NimBLE: att_handle=16[0m
+
+[0;32mI (50733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50733) NimBLE: att_handle=20[0m
+
+[0;32mI (50753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50753) NimBLE: att_handle=24[0m
+
+[0;32mI (50773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50773) NimBLE: att_handle=28[0m
+
+[0;32mI (50793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50793) NimBLE: att_handle=32[0m
+
+[0;32mI (50813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (50813) NimBLE: att_handle=36[0m
+
+[0;32mI (50833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.38 GY:-0.47 GZ:0.09[0m
+[0;32mI (51713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51713) NimBLE: att_handle=16[0m
+
+[0;32mI (51733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51733) NimBLE: att_handle=20[0m
+
+[0;32mI (51753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51753) NimBLE: att_handle=24[0m
+
+[0;32mI (51773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51773) NimBLE: att_handle=28[0m
+
+[0;32mI (51793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51793) NimBLE: att_handle=32[0m
+
+[0;32mI (51813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (51813) NimBLE: att_handle=36[0m
+
+[0;32mI (51833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.50 GY:-0.09 GZ:0.44[0m
+[0;32mI (52663) VOICE_RECOGNITION: Listening | Rate: 15960 Hz | Average: 304 | Peak: 2748 | Clipped: 0[0m
+[0;32mI (52663) VOICE_RECOGNITION: MultiNet processing: avg 14.33 ms, max 24.80 ms, frame 32.00 ms[0m
+[0;32mI (52713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52713) NimBLE: att_handle=16[0m
+
+[0;32mI (52733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52733) NimBLE: att_handle=20[0m
+
+[0;32mI (52753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52753) NimBLE: att_handle=24[0m
+
+[0;32mI (52773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52773) NimBLE: att_handle=28[0m
+
+[0;32mI (52793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52793) NimBLE: att_handle=32[0m
+
+[0;32mI (52813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (52813) NimBLE: att_handle=36[0m
+
+[0;32mI (52833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.41 GY:0.03 GZ:0.17[0m
+[0;32mI (53713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53713) NimBLE: att_handle=16[0m
+
+[0;32mI (53733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53733) NimBLE: att_handle=20[0m
+
+[0;32mI (53753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53753) NimBLE: att_handle=24[0m
+
+[0;32mI (53773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53773) NimBLE: att_handle=28[0m
+
+[0;32mI (53793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53793) NimBLE: att_handle=32[0m
+
+[0;32mI (53813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (53813) NimBLE: att_handle=36[0m
+
+[0;32mI (53833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.27 GY:-0.48 GZ:0.38[0m
+[0;32mI (54713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54713) NimBLE: att_handle=16[0m
+
+[0;32mI (54733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54733) NimBLE: att_handle=20[0m
+
+[0;32mI (54753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54753) NimBLE: att_handle=24[0m
+
+[0;32mI (54773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54773) NimBLE: att_handle=28[0m
+
+[0;32mI (54793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54793) NimBLE: att_handle=32[0m
+
+[0;32mI (54813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (54813) NimBLE: att_handle=36[0m
+
+[0;32mI (54833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:0.16 GY:0.08 GZ:0.34[0m
+[0;32mI (55713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55713) NimBLE: att_handle=16[0m
+
+[0;32mI (55733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55733) NimBLE: att_handle=20[0m
+
+[0;32mI (55753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55753) NimBLE: att_handle=24[0m
+
+[0;32mI (55773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55773) NimBLE: att_handle=28[0m
+
+[0;32mI (55793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55793) NimBLE: att_handle=32[0m
+
+[0;32mI (55813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (55813) NimBLE: att_handle=36[0m
+
+[0;32mI (55833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.56 GY:-0.02 GZ:0.11[0m
+[0;32mI (56713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56713) NimBLE: att_handle=16[0m
+
+[0;32mI (56733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56733) NimBLE: att_handle=20[0m
+
+[0;32mI (56753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56753) NimBLE: att_handle=24[0m
+
+[0;32mI (56773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56773) NimBLE: att_handle=28[0m
+
+[0;32mI (56793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56793) NimBLE: att_handle=32[0m
+
+[0;32mI (56813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (56813) NimBLE: att_handle=36[0m
+
+[0;32mI (56833) BLE_SERVICE: QMI sent (6/6) | AX:-0.06 AY:0.15 AZ:0.99 | GX:-0.55 GY:0.30 GZ:-0.02[0m
+[0;32mI (57683) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 302 | Peak: 2364 | Clipped: 0[0m
+[0;32mI (57683) VOICE_RECOGNITION: MultiNet processing: avg 14.24 ms, max 26.31 ms, frame 32.00 ms[0m
+[0;32mI (57713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57713) NimBLE: att_handle=16[0m
+
+[0;32mI (57733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57733) NimBLE: att_handle=20[0m
+
+[0;32mI (57753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57753) NimBLE: att_handle=24[0m
+
+[0;32mI (57773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57773) NimBLE: att_handle=28[0m
+
+[0;32mI (57793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57793) NimBLE: att_handle=32[0m
+
+[0;32mI (57813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (57813) NimBLE: att_handle=36[0m
+
+[0;32mI (57833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.22 GY:0.25 GZ:-0.02[0m
+[0;32mI (58713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58713) NimBLE: att_handle=16[0m
+
+[0;32mI (58733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58733) NimBLE: att_handle=20[0m
+
+[0;32mI (58753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58753) NimBLE: att_handle=24[0m
+
+[0;32mI (58773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58773) NimBLE: att_handle=28[0m
+
+[0;32mI (58793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58793) NimBLE: att_handle=32[0m
+
+[0;32mI (58813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (58813) NimBLE: att_handle=36[0m
+
+[0;32mI (58833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.23 GY:0.55 GZ:0.20[0m
+[0;32mI (59713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59713) NimBLE: att_handle=16[0m
+
+[0;32mI (59733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59733) NimBLE: att_handle=20[0m
+
+[0;32mI (59753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59753) NimBLE: att_handle=24[0m
+
+[0;32mI (59773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59773) NimBLE: att_handle=28[0m
+
+[0;32mI (59793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59793) NimBLE: att_handle=32[0m
+
+[0;32mI (59813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (59813) NimBLE: att_handle=36[0m
+
+[0;32mI (59833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.45 GY:0.31 GZ:0.39[0m
+[0;32mI (60713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60713) NimBLE: att_handle=16[0m
+
+[0;32mI (60733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60733) NimBLE: att_handle=20[0m
+
+[0;32mI (60753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60753) NimBLE: att_handle=24[0m
+
+[0;32mI (60773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60773) NimBLE: att_handle=28[0m
+
+[0;32mI (60793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60793) NimBLE: att_handle=32[0m
+
+[0;32mI (60813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (60813) NimBLE: att_handle=36[0m
+
+[0;32mI (60833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.31 GY:-0.11 GZ:-0.02[0m
+[0;32mI (61713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61713) NimBLE: att_handle=16[0m
+
+[0;32mI (61733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61733) NimBLE: att_handle=20[0m
+
+[0;32mI (61753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61753) NimBLE: att_handle=24[0m
+
+[0;32mI (61773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61773) NimBLE: att_handle=28[0m
+
+[0;32mI (61793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61793) NimBLE: att_handle=32[0m
+
+[0;32mI (61813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (61813) NimBLE: att_handle=36[0m
+
+[0;32mI (61833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.55 GY:-0.05 GZ:0.22[0m
+[0;32mI (62703) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 355 | Peak: 2892 | Clipped: 0[0m
+[0;32mI (62703) VOICE_RECOGNITION: MultiNet processing: avg 15.43 ms, max 24.60 ms, frame 32.00 ms[0m
+[0;32mI (62713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62713) NimBLE: att_handle=16[0m
+
+[0;32mI (62743) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62743) NimBLE: att_handle=20[0m
+
+[0;32mI (62763) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62763) NimBLE: att_handle=24[0m
+
+[0;32mI (62783) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62783) NimBLE: att_handle=28[0m
+
+[0;32mI (62803) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62803) NimBLE: att_handle=32[0m
+
+[0;32mI (62823) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (62823) NimBLE: att_handle=36[0m
+
+[0;32mI (62843) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.28 GY:-4.00 GZ:-0.08[0m
+[0;32mI (63713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63713) NimBLE: att_handle=16[0m
+
+[0;32mI (63733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63733) NimBLE: att_handle=20[0m
+
+[0;32mI (63753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63753) NimBLE: att_handle=24[0m
+
+[0;32mI (63773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63773) NimBLE: att_handle=28[0m
+
+[0;32mI (63793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63793) NimBLE: att_handle=32[0m
+
+[0;32mI (63813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (63813) NimBLE: att_handle=36[0m
+
+[0;32mI (63833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.45 GY:-0.06 GZ:0.31[0m
+[0;32mI (64713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64713) NimBLE: att_handle=16[0m
+
+[0;32mI (64733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64733) NimBLE: att_handle=20[0m
+
+[0;32mI (64753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64753) NimBLE: att_handle=24[0m
+
+[0;32mI (64773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64773) NimBLE: att_handle=28[0m
+
+[0;32mI (64793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64793) NimBLE: att_handle=32[0m
+
+[0;32mI (64813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (64813) NimBLE: att_handle=36[0m
+
+[0;32mI (64833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.45 GY:0.14 GZ:0.53[0m
+[0;32mI (65713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65713) NimBLE: att_handle=16[0m
+
+[0;32mI (65733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65733) NimBLE: att_handle=20[0m
+
+[0;32mI (65753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65753) NimBLE: att_handle=24[0m
+
+[0;32mI (65773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65773) NimBLE: att_handle=28[0m
+
+[0;32mI (65793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65793) NimBLE: att_handle=32[0m
+
+[0;32mI (65813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (65813) NimBLE: att_handle=36[0m
+
+[0;32mI (65833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.31 GY:0.16 GZ:0.38[0m
+[0;32mI (66713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66713) NimBLE: att_handle=16[0m
+
+[0;32mI (66733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66733) NimBLE: att_handle=20[0m
+
+[0;32mI (66753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66753) NimBLE: att_handle=24[0m
+
+[0;32mI (66773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66773) NimBLE: att_handle=28[0m
+
+[0;32mI (66793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66793) NimBLE: att_handle=32[0m
+
+[0;32mI (66813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (66813) NimBLE: att_handle=36[0m
+
+[0;32mI (66833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.56 GY:0.28 GZ:0.48[0m
+[0;32mI (67713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67713) NimBLE: att_handle=16[0m
+
+[0;32mI (67713) VOICE_RECOGNITION: Listening | Rate: 16035 Hz | Average: 311 | Peak: 2712 | Clipped: 0[0m
+[0;32mI (67723) VOICE_RECOGNITION: MultiNet processing: avg 15.21 ms, max 24.80 ms, frame 32.00 ms[0m
+[0;32mI (67733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67733) NimBLE: att_handle=20[0m
+
+[0;32mI (67753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67753) NimBLE: att_handle=24[0m
+
+[0;32mI (67773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67773) NimBLE: att_handle=28[0m
+
+[0;32mI (67793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67793) NimBLE: att_handle=32[0m
+
+[0;32mI (67813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (67813) NimBLE: att_handle=36[0m
+
+[0;32mI (67833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.30 GY:0.20 GZ:0.36[0m
+[0;32mI (68713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68713) NimBLE: att_handle=16[0m
+
+[0;32mI (68733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68733) NimBLE: att_handle=20[0m
+
+[0;32mI (68753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68753) NimBLE: att_handle=24[0m
+
+[0;32mI (68773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68773) NimBLE: att_handle=28[0m
+
+[0;32mI (68793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68793) NimBLE: att_handle=32[0m
+
+[0;32mI (68813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (68813) NimBLE: att_handle=36[0m
+
+[0;32mI (68833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.47 GY:0.19 GZ:0.19[0m
+[0;32mI (69713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69713) NimBLE: att_handle=16[0m
+
+[0;32mI (69733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69733) NimBLE: att_handle=20[0m
+
+[0;32mI (69753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69753) NimBLE: att_handle=24[0m
+
+[0;32mI (69773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69773) NimBLE: att_handle=28[0m
+
+[0;32mI (69793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69793) NimBLE: att_handle=32[0m
+
+[0;32mI (69813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69813) NimBLE: att_handle=36[0m
+
+[0;32mI (69833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.47 GY:0.03 GZ:0.11[0m
+[0;32mI (70713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70713) NimBLE: att_handle=16[0m
+
+[0;32mI (70733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70733) NimBLE: att_handle=20[0m
+
+[0;32mI (70753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70753) NimBLE: att_handle=24[0m
+
+[0;32mI (70773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70773) NimBLE: att_handle=28[0m
+
+[0;32mI (70793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70793) NimBLE: att_handle=32[0m
+
+[0;32mI (70813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (70813) NimBLE: att_handle=36[0m
+
+[0;32mI (70833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.47 GY:0.08 GZ:0.23[0m
+[0;32mI (71713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71713) NimBLE: att_handle=16[0m
+
+[0;32mI (71733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71733) NimBLE: att_handle=20[0m
+
+[0;32mI (71753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71753) NimBLE: att_handle=24[0m
+
+[0;32mI (71773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71773) NimBLE: att_handle=28[0m
+
+[0;32mI (71793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71793) NimBLE: att_handle=32[0m
+
+[0;32mI (71813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (71813) NimBLE: att_handle=36[0m
+
+[0;32mI (71833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.55 GY:-0.16 GZ:0.38[0m
+[0;32mI (72713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72713) NimBLE: att_handle=16[0m
+
+[0;32mI (72733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72733) NimBLE: att_handle=20[0m
+
+[0;32mI (72743) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 361 | Peak: 2616 | Clipped: 0[0m
+[0;32mI (72743) VOICE_RECOGNITION: MultiNet processing: avg 14.11 ms, max 25.08 ms, frame 32.00 ms[0m
+[0;32mI (72753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72753) NimBLE: att_handle=24[0m
+
+[0;32mI (72783) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72783) NimBLE: att_handle=28[0m
+
+[0;32mI (72803) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72803) NimBLE: att_handle=32[0m
+
+[0;32mI (72823) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (72823) NimBLE: att_handle=36[0m
+
+[0;32mI (72843) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.48 GY:-0.30 GZ:0.34[0m
+[0;32mI (73713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73713) NimBLE: att_handle=16[0m
+
+[0;32mI (73733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73733) NimBLE: att_handle=20[0m
+
+[0;32mI (73753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73753) NimBLE: att_handle=24[0m
+
+[0;32mI (73773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73773) NimBLE: att_handle=28[0m
+
+[0;32mI (73793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73793) NimBLE: att_handle=32[0m
+
+[0;32mI (73813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (73813) NimBLE: att_handle=36[0m
+
+[0;32mI (73833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.47 GY:-0.02 GZ:0.25[0m
+[0;32mI (74713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74713) NimBLE: att_handle=16[0m
+
+[0;32mI (74733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74733) NimBLE: att_handle=20[0m
+
+[0;32mI (74753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74753) NimBLE: att_handle=24[0m
+
+[0;32mI (74773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74773) NimBLE: att_handle=28[0m
+
+[0;32mI (74793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74793) NimBLE: att_handle=32[0m
+
+[0;32mI (74813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (74813) NimBLE: att_handle=36[0m
+
+[0;32mI (74833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.31 GY:0.22 GZ:0.50[0m
+[0;32mI (75713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75713) NimBLE: att_handle=16[0m
+
+[0;32mI (75733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75733) NimBLE: att_handle=20[0m
+
+[0;32mI (75753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75753) NimBLE: att_handle=24[0m
+
+[0;32mI (75773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75773) NimBLE: att_handle=28[0m
+
+[0;32mI (75793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75793) NimBLE: att_handle=32[0m
+
+[0;32mI (75813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (75813) NimBLE: att_handle=36[0m
+
+[0;32mI (75833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.48 GY:0.11 GZ:0.06[0m
+[0;32mI (76713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76713) NimBLE: att_handle=16[0m
+
+[0;32mI (76733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76733) NimBLE: att_handle=20[0m
+
+[0;32mI (76753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76753) NimBLE: att_handle=24[0m
+
+[0;32mI (76773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76773) NimBLE: att_handle=28[0m
+
+[0;32mI (76793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76793) NimBLE: att_handle=32[0m
+
+[0;32mI (76813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (76813) NimBLE: att_handle=36[0m
+
+[0;32mI (76833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.45 GY:0.34 GZ:0.20[0m
+[0;32mI (76943) VOICE_RECOGNITION: ================================[0m
+[0;32mI (76943) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (76943) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (76953) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (76953) VOICE_RECOGNITION: Confidence: 0.136[0m
+[0;32mI (76953) VOICE_RECOGNITION: ================================[0m
+[0;32mI (76963) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (76993) APP: VOICE EVENT: 1[0m
+[0;32mI (76993) APP: State change: 0 -> 1[0m
+[0;32mI (76993) APP: Speaker active[0m
+[0;32mI (76993) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (76993) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (76993) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (77003) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (77713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77713) NimBLE: att_handle=16[0m
+
+[0;32mI (77733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77733) NimBLE: att_handle=20[0m
+
+[0;32mI (77753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77753) NimBLE: att_handle=24[0m
+
+[0;32mI (77773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77773) NimBLE: att_handle=28[0m
+
+[0;32mI (77773) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (77793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77793) NimBLE: att_handle=32[0m
+
+[0;32mI (77813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (77813) NimBLE: att_handle=36[0m
+
+[0;32mI (77833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.30 GY:0.14 GZ:0.05[0m
+[0;32mI (78173) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (78573) APP: Speaker finished; microphone enabled[0m
+[0;32mI (78583) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (78583) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (78713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78713) NimBLE: att_handle=16[0m
+
+[0;32mI (78733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78733) NimBLE: att_handle=20[0m
+
+[0;32mI (78753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78753) NimBLE: att_handle=24[0m
+
+[0;32mI (78773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78773) NimBLE: att_handle=28[0m
+
+[0;32mI (78793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78793) NimBLE: att_handle=32[0m
+
+[0;32mI (78813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (78813) NimBLE: att_handle=36[0m
+
+[0;32mI (78833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.42 GY:0.06 GZ:0.28[0m
+[0;32mI (79713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79713) NimBLE: att_handle=16[0m
+
+[0;32mI (79733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79733) NimBLE: att_handle=20[0m
+
+[0;32mI (79753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79753) NimBLE: att_handle=24[0m
+
+[0;32mI (79773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79773) NimBLE: att_handle=28[0m
+
+[0;32mI (79793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79793) NimBLE: att_handle=32[0m
+
+[0;32mI (79813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (79813) NimBLE: att_handle=36[0m
+
+[0;32mI (79833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.56 GY:0.38 GZ:0.31[0m
+[0;32mI (80713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80713) NimBLE: att_handle=16[0m
+
+[0;32mI (80733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80733) NimBLE: att_handle=20[0m
+
+[0;32mI (80753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80753) NimBLE: att_handle=24[0m
+
+[0;32mI (80773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80773) NimBLE: att_handle=28[0m
+
+[0;32mI (80793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80793) NimBLE: att_handle=32[0m
+
+[0;32mI (80813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (80813) NimBLE: att_handle=36[0m
+
+[0;32mI (80833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.41 GY:0.19 GZ:0.41[0m
+[0;32mI (81713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81713) NimBLE: att_handle=16[0m
+
+[0;32mI (81733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81733) NimBLE: att_handle=20[0m
+
+[0;32mI (81753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81753) NimBLE: att_handle=24[0m
+
+[0;32mI (81773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81773) NimBLE: att_handle=28[0m
+
+[0;32mI (81793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81793) NimBLE: att_handle=32[0m
+
+[0;32mI (81813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (81813) NimBLE: att_handle=36[0m
+
+[0;32mI (81833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.23 GY:0.12 GZ:0.14[0m
+[0;32mI (82713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82713) NimBLE: att_handle=16[0m
+
+[0;32mI (82733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82733) NimBLE: att_handle=20[0m
+
+[0;32mI (82753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82753) NimBLE: att_handle=24[0m
+
+[0;32mI (82773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82773) NimBLE: att_handle=28[0m
+
+[0;32mI (82793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82793) NimBLE: att_handle=32[0m
+
+[0;32mI (82813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (82813) NimBLE: att_handle=36[0m
+
+[0;32mI (82833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.28 GY:-0.02 GZ:0.20[0m
+[0;32mI (83593) VOICE_RECOGNITION: Listening | Rate: 15953 Hz | Average: 611 | Peak: 6468 | Clipped: 0[0m
+[0;32mI (83593) VOICE_RECOGNITION: MultiNet processing: avg 14.67 ms, max 25.16 ms, frame 32.00 ms[0m
+[0;32mI (83713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83713) NimBLE: att_handle=16[0m
+
+[0;32mI (83733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83733) NimBLE: att_handle=20[0m
+
+[0;32mI (83753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83753) NimBLE: att_handle=24[0m
+
+[0;32mI (83773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83773) NimBLE: att_handle=28[0m
+
+[0;32mI (83793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83793) NimBLE: att_handle=32[0m
+
+[0;32mI (83813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (83813) NimBLE: att_handle=36[0m
+
+[0;32mI (83833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:0.14 GY:0.19 GZ:0.14[0m
+[0;32mI (84713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84713) NimBLE: att_handle=16[0m
+
+[0;32mI (84733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84733) NimBLE: att_handle=20[0m
+
+[0;32mI (84753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84753) NimBLE: att_handle=24[0m
+
+[0;32mI (84773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84773) NimBLE: att_handle=28[0m
+
+[0;32mI (84793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84793) NimBLE: att_handle=32[0m
+
+[0;32mI (84813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (84813) NimBLE: att_handle=36[0m
+
+[0;32mI (84833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.73 GY:-0.06 GZ:0.11[0m
+[0;32mI (85713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85713) NimBLE: att_handle=16[0m
+
+[0;32mI (85733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85733) NimBLE: att_handle=20[0m
+
+[0;32mI (85753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85753) NimBLE: att_handle=24[0m
+
+[0;32mI (85773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85773) NimBLE: att_handle=28[0m
+
+[0;32mI (85793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85793) NimBLE: att_handle=32[0m
+
+[0;32mI (85813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (85813) NimBLE: att_handle=36[0m
+
+[0;32mI (85833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.72 GY:-0.19 GZ:0.38[0m
+[0;32mI (86713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86713) NimBLE: att_handle=16[0m
+
+[0;32mI (86733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86733) NimBLE: att_handle=20[0m
+
+[0;32mI (86753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86753) NimBLE: att_handle=24[0m
+
+[0;32mI (86773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86773) NimBLE: att_handle=28[0m
+
+[0;32mI (86793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86793) NimBLE: att_handle=32[0m
+
+[0;32mI (86813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (86813) NimBLE: att_handle=36[0m
+
+[0;32mI (86833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:1.00 | GX:-0.28 GY:3.97 GZ:0.30[0m
+[0;32mI (87713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87713) NimBLE: att_handle=16[0m
+
+[0;32mI (87733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87733) NimBLE: att_handle=20[0m
+
+[0;32mI (87753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87753) NimBLE: att_handle=24[0m
+
+[0;32mI (87773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87773) NimBLE: att_handle=28[0m
+
+[0;32mI (87793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87793) NimBLE: att_handle=32[0m
+
+[0;32mI (87813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (87813) NimBLE: att_handle=36[0m
+
+[0;32mI (87833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.19 GY:0.00 GZ:0.30[0m
+[0;32mI (88623) VOICE_RECOGNITION: Listening | Rate: 15994 Hz | Average: 552 | Peak: 4888 | Clipped: 0[0m
+[0;32mI (88623) VOICE_RECOGNITION: MultiNet processing: avg 16.15 ms, max 25.86 ms, frame 32.00 ms[0m
+[0;32mI (88713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88713) NimBLE: att_handle=16[0m
+
+[0;32mI (88733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88733) NimBLE: att_handle=20[0m
+
+[0;32mI (88753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88753) NimBLE: att_handle=24[0m
+
+[0;32mI (88773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88773) NimBLE: att_handle=28[0m
+
+[0;32mI (88793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88793) NimBLE: att_handle=32[0m
+
+[0;32mI (88813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (88813) NimBLE: att_handle=36[0m
+
+[0;32mI (88833) BLE_SERVICE: QMI sent (6/6) | AX:-0.05 AY:0.15 AZ:0.99 | GX:-0.55 GY:-0.14 GZ:0.14[0m
+[0;32mI (89713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89713) NimBLE: att_handle=16[0m
+
+[0;32mI (89733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89733) NimBLE: att_handle=20[0m
+
+[0;32mI (89753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89753) NimBLE: att_handle=24[0m
+
+[0;32mI (89773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89773) NimBLE: att_handle=28[0m
+
+[0;32mI (89793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89793) NimBLE: att_handle=32[0m
+
+[0;32mI (89813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (89813) NimBLE: att_handle=36[0m
+
+[0;32mI (89833) BLE_SERVICE: QMI sent (6/6) | AX:-0.03 AY:0.17 AZ:0.98 | GX:0.36 GY:-2.36 GZ:0.97[0m
+[0;32mI (90713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90713) NimBLE: att_handle=16[0m
+
+[0;32mI (90733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90733) NimBLE: att_handle=20[0m
+
+[0;32mI (90753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90753) NimBLE: att_handle=24[0m
+
+[0;32mI (90773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90773) NimBLE: att_handle=28[0m
+
+[0;32mI (90793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90793) NimBLE: att_handle=32[0m
+
+[0;32mI (90813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (90813) NimBLE: att_handle=36[0m
+
+[0;32mI (90833) BLE_SERVICE: QMI sent (6/6) | AX:0.18 AY:0.93 AZ:0.49 | GX:-41.69 GY:29.64 GZ:10.14[0m
+[0;32mI (91713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91713) NimBLE: att_handle=16[0m
+
+[0;32mI (91733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91733) NimBLE: att_handle=20[0m
+
+[0;32mI (91753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91753) NimBLE: att_handle=24[0m
+
+[0;32mI (91773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91773) NimBLE: att_handle=28[0m
+
+[0;32mI (91793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91793) NimBLE: att_handle=32[0m
+
+[0;32mI (91813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (91813) NimBLE: att_handle=36[0m
+
+[0;32mI (91833) BLE_SERVICE: QMI sent (6/6) | AX:0.21 AY:1.01 AZ:0.11 | GX:121.42 GY:-13.30 GZ:15.58[0m
+[0;32mI (92713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92713) NimBLE: att_handle=16[0m
+
+[0;32mI (92733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92733) NimBLE: att_handle=20[0m
+
+[0;32mI (92753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92753) NimBLE: att_handle=24[0m
+
+[0;32mI (92773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92773) NimBLE: att_handle=28[0m
+
+[0;32mI (92793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92793) NimBLE: att_handle=32[0m
+
+[0;32mI (92813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (92813) NimBLE: att_handle=36[0m
+
+[0;32mI (92833) BLE_SERVICE: QMI sent (6/6) | AX:0.24 AY:0.98 AZ:-0.07 | GX:94.73 GY:41.83 GZ:83.17[0m
+[0;32mI (93643) VOICE_RECOGNITION: Listening | Rate: 16010 Hz | Average: 649 | Peak: 7344 | Clipped: 0[0m
+[0;32mI (93643) VOICE_RECOGNITION: MultiNet processing: avg 16.27 ms, max 25.82 ms, frame 32.00 ms[0m
+[0;32mI (93713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93713) NimBLE: att_handle=16[0m
+
+[0;32mI (93733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93733) NimBLE: att_handle=20[0m
+
+[0;32mI (93753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93753) NimBLE: att_handle=24[0m
+
+[0;32mI (93773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93773) NimBLE: att_handle=28[0m
+
+[0;32mI (93793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93793) NimBLE: att_handle=32[0m
+
+[0;32mI (93813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (93813) NimBLE: att_handle=36[0m
+
+[0;32mI (93833) BLE_SERVICE: QMI sent (6/6) | AX:-0.06 AY:0.31 AZ:1.32 | GX:-124.34 GY:38.17 GZ:-11.28[0m
+[0;32mI (94713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94713) NimBLE: att_handle=16[0m
+
+[0;32mI (94733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94733) NimBLE: att_handle=20[0m
+
+[0;32mI (94753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94753) NimBLE: att_handle=24[0m
+
+[0;32mI (94773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94773) NimBLE: att_handle=28[0m
+
+[0;32mI (94793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94793) NimBLE: att_handle=32[0m
+
+[0;32mI (94813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (94813) NimBLE: att_handle=36[0m
+
+[0;32mI (94833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.69 GY:-0.22 GZ:0.27[0m
+[0;32mI (95713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95713) NimBLE: att_handle=16[0m
+
+[0;32mI (95733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95733) NimBLE: att_handle=20[0m
+
+[0;32mI (95753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95753) NimBLE: att_handle=24[0m
+
+[0;32mI (95773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95773) NimBLE: att_handle=28[0m
+
+[0;32mI (95793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95793) NimBLE: att_handle=32[0m
+
+[0;32mI (95813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (95813) NimBLE: att_handle=36[0m
+
+[0;32mI (95833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.59 GY:-0.19 GZ:0.39[0m
+[0;32mI (96713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96713) NimBLE: att_handle=16[0m
+
+[0;32mI (96733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96733) NimBLE: att_handle=20[0m
+
+[0;32mI (96753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96753) NimBLE: att_handle=24[0m
+
+[0;32mI (96773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96773) NimBLE: att_handle=28[0m
+
+[0;32mI (96793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96793) NimBLE: att_handle=32[0m
+
+[0;32mI (96813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (96813) NimBLE: att_handle=36[0m
+
+[0;32mI (96833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.42 GY:0.30 GZ:-0.02[0m
+[0;32mI (97713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97713) NimBLE: att_handle=16[0m
+
+[0;32mI (97733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97733) NimBLE: att_handle=20[0m
+
+[0;32mI (97753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97753) NimBLE: att_handle=24[0m
+
+[0;32mI (97773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97773) NimBLE: att_handle=28[0m
+
+[0;32mI (97793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97793) NimBLE: att_handle=32[0m
+
+[0;32mI (97813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (97813) NimBLE: att_handle=36[0m
+
+[0;32mI (97833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.20 GY:-0.12 GZ:0.34[0m
+[0;32mI (98643) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 706 | Peak: 7624 | Clipped: 0[0m
+[0;32mI (98643) VOICE_RECOGNITION: MultiNet processing: avg 14.97 ms, max 24.68 ms, frame 32.00 ms[0m
+[0;32mI (98713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98713) NimBLE: att_handle=16[0m
+
+[0;32mI (98733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98733) NimBLE: att_handle=20[0m
+
+[0;32mI (98753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98753) NimBLE: att_handle=24[0m
+
+[0;32mI (98773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98773) NimBLE: att_handle=28[0m
+
+[0;32mI (98793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98793) NimBLE: att_handle=32[0m
+
+[0;32mI (98813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (98813) NimBLE: att_handle=36[0m
+
+[0;32mI (98833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.50 GY:0.06 GZ:0.64[0m
+[0;32mI (99713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99713) NimBLE: att_handle=16[0m
+
+[0;32mI (99733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99733) NimBLE: att_handle=20[0m
+
+[0;32mI (99753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99753) NimBLE: att_handle=24[0m
+
+[0;32mI (99773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99773) NimBLE: att_handle=28[0m
+
+[0;32mI (99793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99793) NimBLE: att_handle=32[0m
+
+[0;32mI (99813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (99813) NimBLE: att_handle=36[0m
+
+[0;32mI (99833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.58 GY:0.12 GZ:0.17[0m
+[0;32mI (100713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100713) NimBLE: att_handle=16[0m
+
+[0;32mI (100733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100733) NimBLE: att_handle=20[0m
+
+[0;32mI (100753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100753) NimBLE: att_handle=24[0m
+
+[0;32mI (100773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100773) NimBLE: att_handle=28[0m
+
+[0;32mI (100793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100793) NimBLE: att_handle=32[0m
+
+[0;32mI (100813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (100813) NimBLE: att_handle=36[0m
+
+[0;32mI (100833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.41 GY:0.38 GZ:0.22[0m
+[0;32mI (101713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101713) NimBLE: att_handle=16[0m
+
+[0;32mI (101733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101733) NimBLE: att_handle=20[0m
+
+[0;32mI (101753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101753) NimBLE: att_handle=24[0m
+
+[0;32mI (101773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101773) NimBLE: att_handle=28[0m
+
+[0;32mI (101793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101793) NimBLE: att_handle=32[0m
+
+[0;32mI (101813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (101813) NimBLE: att_handle=36[0m
+
+[0;32mI (101833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.58 GY:-0.17 GZ:0.09[0m
+[0;32mI (102713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102713) NimBLE: att_handle=16[0m
+
+[0;32mI (102733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102733) NimBLE: att_handle=20[0m
+
+[0;32mI (102753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102753) NimBLE: att_handle=24[0m
+
+[0;32mI (102773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102773) NimBLE: att_handle=28[0m
+
+[0;32mI (102793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102793) NimBLE: att_handle=32[0m
+
+[0;32mI (102813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (102813) NimBLE: att_handle=36[0m
+
+[0;32mI (102833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.30 GY:0.39 GZ:0.48[0m
+[0;32mI (103653) VOICE_RECOGNITION: Listening | Rate: 16031 Hz | Average: 531 | Peak: 6500 | Clipped: 0[0m
+[0;32mI (103653) VOICE_RECOGNITION: MultiNet processing: avg 15.16 ms, max 24.50 ms, frame 32.00 ms[0m
+[0;32mI (103713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103713) NimBLE: att_handle=16[0m
+
+[0;32mI (103733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103733) NimBLE: att_handle=20[0m
+
+[0;32mI (103753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103753) NimBLE: att_handle=24[0m
+
+[0;32mI (103773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103773) NimBLE: att_handle=28[0m
+
+[0;32mI (103793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103793) NimBLE: att_handle=32[0m
+
+[0;32mI (103813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (103813) NimBLE: att_handle=36[0m
+
+[0;32mI (103833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.23 GY:-0.38 GZ:0.50[0m
+[0;32mI (104713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104713) NimBLE: att_handle=16[0m
+
+[0;32mI (104733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104733) NimBLE: att_handle=20[0m
+
+[0;32mI (104753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104753) NimBLE: att_handle=24[0m
+
+[0;32mI (104773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104773) NimBLE: att_handle=28[0m
+
+[0;32mI (104793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104793) NimBLE: att_handle=32[0m
+
+[0;32mI (104813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (104813) NimBLE: att_handle=36[0m
+
+[0;32mI (104833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.61 GY:0.25 GZ:0.12[0m
+[0;32mI (105713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105713) NimBLE: att_handle=16[0m
+
+[0;32mI (105733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105733) NimBLE: att_handle=20[0m
+
+[0;32mI (105753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105753) NimBLE: att_handle=24[0m
+
+[0;32mI (105773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105773) NimBLE: att_handle=28[0m
+
+[0;32mI (105793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105793) NimBLE: att_handle=32[0m
+
+[0;32mI (105813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (105813) NimBLE: att_handle=36[0m
+
+[0;32mI (105833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.62 GY:0.44 GZ:0.17[0m
+[0;32mI (106713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106713) NimBLE: att_handle=16[0m
+
+[0;32mI (106733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106733) NimBLE: att_handle=20[0m
+
+[0;32mI (106753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106753) NimBLE: att_handle=24[0m
+
+[0;32mI (106773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106773) NimBLE: att_handle=28[0m
+
+[0;32mI (106793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106793) NimBLE: att_handle=32[0m
+
+[0;32mI (106813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (106813) NimBLE: att_handle=36[0m
+
+[0;32mI (106833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.45 GY:0.19 GZ:0.23[0m
+[0;32mI (107713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107713) NimBLE: att_handle=16[0m
+
+[0;32mI (107733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107733) NimBLE: att_handle=20[0m
+
+[0;32mI (107753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107753) NimBLE: att_handle=24[0m
+
+[0;32mI (107773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107773) NimBLE: att_handle=28[0m
+
+[0;32mI (107793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107793) NimBLE: att_handle=32[0m
+
+[0;32mI (107813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (107813) NimBLE: att_handle=36[0m
+
+[0;32mI (107833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.64 GY:-0.06 GZ:0.28[0m
+[0;32mI (108673) VOICE_RECOGNITION: Listening | Rate: 16008 Hz | Average: 547 | Peak: 4528 | Clipped: 0[0m
+[0;32mI (108673) VOICE_RECOGNITION: MultiNet processing: avg 14.25 ms, max 25.69 ms, frame 32.00 ms[0m
+[0;32mI (108713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108713) NimBLE: att_handle=16[0m
+
+[0;32mI (108733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108733) NimBLE: att_handle=20[0m
+
+[0;32mI (108753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108753) NimBLE: att_handle=24[0m
+
+[0;32mI (108773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108773) NimBLE: att_handle=28[0m
+
+[0;32mI (108793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108793) NimBLE: att_handle=32[0m
+
+[0;32mI (108813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (108813) NimBLE: att_handle=36[0m
+
+[0;32mI (108833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.55 GY:-0.44 GZ:0.17[0m
+[0;32mI (109713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109713) NimBLE: att_handle=16[0m
+
+[0;32mI (109733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109733) NimBLE: att_handle=20[0m
+
+[0;32mI (109753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109753) NimBLE: att_handle=24[0m
+
+[0;32mI (109773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109773) NimBLE: att_handle=28[0m
+
+[0;32mI (109793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109793) NimBLE: att_handle=32[0m
+
+[0;32mI (109813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (109813) NimBLE: att_handle=36[0m
+
+[0;32mI (109833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.53 GY:0.28 GZ:0.11[0m
+[0;32mI (110713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110713) NimBLE: att_handle=16[0m
+
+[0;32mI (110733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110733) NimBLE: att_handle=20[0m
+
+[0;32mI (110753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110753) NimBLE: att_handle=24[0m
+
+[0;32mI (110773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110773) NimBLE: att_handle=28[0m
+
+[0;32mI (110793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110793) NimBLE: att_handle=32[0m
+
+[0;32mI (110813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (110813) NimBLE: att_handle=36[0m
+
+[0;32mI (110833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.45 GY:0.08 GZ:0.09[0m
+[0;32mI (111713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111713) NimBLE: att_handle=16[0m
+
+[0;32mI (111733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111733) NimBLE: att_handle=20[0m
+
+[0;32mI (111753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111753) NimBLE: att_handle=24[0m
+
+[0;32mI (111773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111773) NimBLE: att_handle=28[0m
+
+[0;32mI (111793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111793) NimBLE: att_handle=32[0m
+
+[0;32mI (111813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (111813) NimBLE: att_handle=36[0m
+
+[0;32mI (111833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.78 GY:-0.03 GZ:0.19[0m
+[0;32mI (112713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112713) NimBLE: att_handle=16[0m
+
+[0;32mI (112733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112733) NimBLE: att_handle=20[0m
+
+[0;32mI (112753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112753) NimBLE: att_handle=24[0m
+
+[0;32mI (112773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112773) NimBLE: att_handle=28[0m
+
+[0;32mI (112793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112793) NimBLE: att_handle=32[0m
+
+[0;32mI (112813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (112813) NimBLE: att_handle=36[0m
+
+[0;32mI (112833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.52 GY:-0.30 GZ:0.11[0m
+[0;32mI (113713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113713) NimBLE: att_handle=16[0m
+
+[0;32mI (113713) VOICE_RECOGNITION: Listening | Rate: 15957 Hz | Average: 380 | Peak: 5112 | Clipped: 0[0m
+[0;32mI (113713) VOICE_RECOGNITION: MultiNet processing: avg 14.48 ms, max 24.19 ms, frame 32.00 ms[0m
+[0;32mI (113733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113733) NimBLE: att_handle=20[0m
+
+[0;32mI (113753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113753) NimBLE: att_handle=24[0m
+
+[0;32mI (113773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113773) NimBLE: att_handle=28[0m
+
+[0;32mI (113793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113793) NimBLE: att_handle=32[0m
+
+[0;32mI (113813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (113813) NimBLE: att_handle=36[0m
+
+[0;32mI (113833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.39 GY:-0.05 GZ:0.03[0m
+[0;32mI (114713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114713) NimBLE: att_handle=16[0m
+
+[0;32mI (114733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114733) NimBLE: att_handle=20[0m
+
+[0;32mI (114753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114753) NimBLE: att_handle=24[0m
+
+[0;32mI (114773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114773) NimBLE: att_handle=28[0m
+
+[0;32mI (114793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114793) NimBLE: att_handle=32[0m
+
+[0;32mI (114813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (114813) NimBLE: att_handle=36[0m
+
+[0;32mI (114833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.41 GY:-0.33 GZ:0.38[0m
+[0;32mI (115683) VOICE_RECOGNITION: ================================[0m
+[0;32mI (115683) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (115683) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (115693) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (115693) VOICE_RECOGNITION: Confidence: 0.147[0m
+[0;32mI (115703) VOICE_RECOGNITION: ================================[0m
+[0;32mI (115703) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (115713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115713) NimBLE: att_handle=16[0m
+
+[0;32mI (115733) APP: VOICE EVENT: 1[0m
+[0;32mI (115733) APP: START ignored on current screen[0m
+[0;32mI (115733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115733) NimBLE: att_handle=20[0m
+
+[0;32mI (115753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115753) NimBLE: att_handle=24[0m
+
+[0;32mI (115773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115773) NimBLE: att_handle=28[0m
+
+[0;32mI (115793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115793) NimBLE: att_handle=32[0m
+
+[0;32mI (115813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (115813) NimBLE: att_handle=36[0m
+
+[0;32mI (115833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.22 GY:0.06 GZ:0.09[0m
+[0;32mI (116713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116713) NimBLE: att_handle=16[0m
+
+[0;32mI (116733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116733) NimBLE: att_handle=20[0m
+
+[0;32mI (116753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116753) NimBLE: att_handle=24[0m
+
+[0;32mI (116773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116773) NimBLE: att_handle=28[0m
+
+[0;32mI (116793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116793) NimBLE: att_handle=32[0m
+
+[0;32mI (116813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (116813) NimBLE: att_handle=36[0m
+
+[0;32mI (116833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.50 GY:0.14 GZ:0.23[0m
+[0;32mI (117713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117713) NimBLE: att_handle=16[0m
+
+[0;32mI (117733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117733) NimBLE: att_handle=20[0m
+
+[0;32mI (117753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117753) NimBLE: att_handle=24[0m
+
+[0;32mI (117773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117773) NimBLE: att_handle=28[0m
+
+[0;32mI (117793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117793) NimBLE: att_handle=32[0m
+
+[0;32mI (117813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (117813) NimBLE: att_handle=36[0m
+
+[0;32mI (117833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.48 GY:-0.20 GZ:0.55[0m
+[0;32mI (118713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118713) NimBLE: att_handle=16[0m
+
+[0;32mI (118733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118733) NimBLE: att_handle=20[0m
+
+[0;32mI (118733) VOICE_RECOGNITION: Listening | Rate: 16018 Hz | Average: 420 | Peak: 7156 | Clipped: 0[0m
+[0;32mI (118733) VOICE_RECOGNITION: MultiNet processing: avg 15.88 ms, max 25.94 ms, frame 32.00 ms[0m
+[0;32mI (118753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118753) NimBLE: att_handle=24[0m
+
+[0;32mI (118773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118773) NimBLE: att_handle=28[0m
+
+[0;32mI (118793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118793) NimBLE: att_handle=32[0m
+
+[0;32mI (118813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (118813) NimBLE: att_handle=36[0m
+
+[0;32mI (118833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.38 GY:-0.08 GZ:0.03[0m
+[0;32mI (119713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119713) NimBLE: att_handle=16[0m
+
+[0;32mI (119733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119733) NimBLE: att_handle=20[0m
+
+[0;32mI (119753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119753) NimBLE: att_handle=24[0m
+
+[0;32mI (119773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119773) NimBLE: att_handle=28[0m
+
+[0;32mI (119793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119793) NimBLE: att_handle=32[0m
+
+[0;32mI (119813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (119813) NimBLE: att_handle=36[0m
+
+[0;32mI (119833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.36 GY:-0.03 GZ:0.39[0m
+[0;32mI (120713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120713) NimBLE: att_handle=16[0m
+
+[0;32mI (120733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120733) NimBLE: att_handle=20[0m
+
+[0;32mI (120753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120753) NimBLE: att_handle=24[0m
+
+[0;32mI (120773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120773) NimBLE: att_handle=28[0m
+
+[0;32mI (120793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120793) NimBLE: att_handle=32[0m
+
+[0;32mI (120813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (120813) NimBLE: att_handle=36[0m
+
+[0;32mI (120833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:0.99 | GX:-0.59 GY:0.12 GZ:0.05[0m
+[0;32mI (121713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121713) NimBLE: att_handle=16[0m
+
+[0;32mI (121733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121733) NimBLE: att_handle=20[0m
+
+[0;32mI (121753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121753) NimBLE: att_handle=24[0m
+
+[0;32mI (121773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121773) NimBLE: att_handle=28[0m
+
+[0;32mI (121793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121793) NimBLE: att_handle=32[0m
+
+[0;32mI (121813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (121813) NimBLE: att_handle=36[0m
+
+[0;32mI (121833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.53 GY:0.00 GZ:0.34[0m
+[0;32mI (122713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122713) NimBLE: att_handle=16[0m
+
+[0;32mI (122733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122733) NimBLE: att_handle=20[0m
+
+[0;32mI (122753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122753) NimBLE: att_handle=24[0m
+
+[0;32mI (122773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122773) NimBLE: att_handle=28[0m
+
+[0;32mI (122793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122793) NimBLE: att_handle=32[0m
+
+[0;32mI (122813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (122813) NimBLE: att_handle=36[0m
+
+[0;32mI (122833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.58 GY:0.03 GZ:0.25[0m
+[0;32mI (123713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123713) NimBLE: att_handle=16[0m
+
+[0;32mI (123733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123733) NimBLE: att_handle=20[0m
+
+[0;32mI (123753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123753) NimBLE: att_handle=24[0m
+
+[0;32mI (123753) VOICE_RECOGNITION: Listening | Rate: 16010 Hz | Average: 348 | Peak: 5032 | Clipped: 0[0m
+[0;32mI (123753) VOICE_RECOGNITION: MultiNet processing: avg 13.53 ms, max 24.21 ms, frame 32.00 ms[0m
+[0;32mI (123773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123773) NimBLE: att_handle=28[0m
+
+[0;32mI (123793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123793) NimBLE: att_handle=32[0m
+
+[0;32mI (123813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (123813) NimBLE: att_handle=36[0m
+
+[0;32mI (123833) BLE_SERVICE: QMI sent (6/6) | AX:-0.01 AY:0.20 AZ:1.00 | GX:-0.31 GY:0.12 GZ:0.06[0m
+[0;32mI (124713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124713) NimBLE: att_handle=16[0m
+
+[0;32mI (124733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124733) NimBLE: att_handle=20[0m
+
+[0;32mI (124753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124753) NimBLE: att_handle=24[0m
+
+[0;32mI (124773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124773) NimBLE: att_handle=28[0m
+
+[0;32mI (124793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124793) NimBLE: att_handle=32[0m
+
+[0;32mI (124813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (124813) NimBLE: att_handle=36[0m
+
+[0;32mI (124833) BLE_SERVICE: QMI sent (6/6) | AX:0.03 AY:0.22 AZ:0.91 | GX:-6.81 GY:-8.73 GZ:-0.20[0m
+[0;32mI (125713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125713) NimBLE: att_handle=16[0m
+
+[0;32mI (125733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125733) NimBLE: att_handle=20[0m
+
+[0;32mI (125753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125753) NimBLE: att_handle=24[0m
+
+[0;32mI (125773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125773) NimBLE: att_handle=28[0m
+
+[0;32mI (125793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125793) NimBLE: att_handle=32[0m
+
+[0;32mI (125813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (125813) NimBLE: att_handle=36[0m
+
+[0;32mI (125833) BLE_SERVICE: QMI sent (6/6) | AX:0.45 AY:1.06 AZ:0.65 | GX:170.33 GY:-33.48 GZ:55.86[0m
+[0;32mI (126713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126713) NimBLE: att_handle=16[0m
+
+[0;32mI (126733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126733) NimBLE: att_handle=20[0m
+
+[0;32mI (126753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126753) NimBLE: att_handle=24[0m
+
+[0;32mI (126773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126773) NimBLE: att_handle=28[0m
+
+[0;32mI (126793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126793) NimBLE: att_handle=32[0m
+
+[0;32mI (126813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (126813) NimBLE: att_handle=36[0m
+
+[0;32mI (126833) BLE_SERVICE: QMI sent (6/6) | AX:0.44 AY:-0.73 AZ:0.10 | GX:-1.25 GY:-1.50 GZ:3.38[0m
+[0;32mI (127713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127713) NimBLE: att_handle=16[0m
+
+[0;32mI (127733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127733) NimBLE: att_handle=20[0m
+
+[0;32mI (127753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127753) NimBLE: att_handle=24[0m
+
+[0;32mI (127773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127773) NimBLE: att_handle=28[0m
+
+[0;32mI (127793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127793) NimBLE: att_handle=32[0m
+
+[0;32mI (127813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (127813) NimBLE: att_handle=36[0m
+
+[0;32mI (127833) BLE_SERVICE: QMI sent (6/6) | AX:0.41 AY:-0.30 AZ:0.81 | GX:47.84 GY:1.95 GZ:-8.11[0m
+[0;32mI (128713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128713) NimBLE: att_handle=16[0m
+
+[0;32mI (128733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128733) NimBLE: att_handle=20[0m
+
+[0;32mI (128753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128753) NimBLE: att_handle=24[0m
+
+[0;32mI (128753) VOICE_RECOGNITION: Listening | Rate: 15969 Hz | Average: 309 | Peak: 2920 | Clipped: 0[0m
+[0;32mI (128753) VOICE_RECOGNITION: MultiNet processing: avg 14.56 ms, max 25.98 ms, frame 32.00 ms[0m
+[0;32mI (128773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128773) NimBLE: att_handle=28[0m
+
+[0;32mI (128793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128793) NimBLE: att_handle=32[0m
+
+[0;32mI (128813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (128813) NimBLE: att_handle=36[0m
+
+[0;32mI (128833) BLE_SERVICE: QMI sent (6/6) | AX:0.46 AY:0.59 AZ:0.78 | GX:-37.19 GY:4.48 GZ:-2.80[0m
+[0;32mI (129713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129713) NimBLE: att_handle=16[0m
+
+[0;32mI (129733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129733) NimBLE: att_handle=20[0m
+
+[0;32mI (129753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129753) NimBLE: att_handle=24[0m
+
+[0;32mI (129773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129773) NimBLE: att_handle=28[0m
+
+[0;32mI (129793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129793) NimBLE: att_handle=32[0m
+
+[0;32mI (129813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (129813) NimBLE: att_handle=36[0m
+
+[0;32mI (129833) BLE_SERVICE: QMI sent (6/6) | AX:0.10 AY:0.14 AZ:1.15 | GX:-42.56 GY:96.22 GZ:-10.34[0m
+[0;32mI (130713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130713) NimBLE: att_handle=16[0m
+
+[0;32mI (130733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130733) NimBLE: att_handle=20[0m
+
+[0;32mI (130753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130753) NimBLE: att_handle=24[0m
+
+[0;32mI (130773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130773) NimBLE: att_handle=28[0m
+
+[0;32mI (130793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130793) NimBLE: att_handle=32[0m
+
+[0;32mI (130813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (130813) NimBLE: att_handle=36[0m
+
+[0;32mI (130833) BLE_SERVICE: QMI sent (6/6) | AX:0.43 AY:0.22 AZ:0.64 | GX:5.47 GY:34.91 GZ:25.91[0m
+[0;32mI (131713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131713) NimBLE: att_handle=16[0m
+
+[0;32mI (131733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131733) NimBLE: att_handle=20[0m
+
+[0;32mI (131753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131753) NimBLE: att_handle=24[0m
+
+[0;32mI (131773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131773) NimBLE: att_handle=28[0m
+
+[0;32mI (131793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131793) NimBLE: att_handle=32[0m
+
+[0;32mI (131813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (131813) NimBLE: att_handle=36[0m
+
+[0;32mI (131833) BLE_SERVICE: QMI sent (6/6) | AX:0.54 AY:-0.12 AZ:0.92 | GX:-35.44 GY:16.55 GZ:-13.19[0m
+[0;32mI (132713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132713) NimBLE: att_handle=16[0m
+
+[0;32mI (132733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132733) NimBLE: att_handle=20[0m
+
+[0;32mI (132753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132753) NimBLE: att_handle=24[0m
+
+[0;32mI (132773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132773) NimBLE: att_handle=28[0m
+
+[0;32mI (132793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132793) NimBLE: att_handle=32[0m
+
+[0;32mI (132813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (132813) NimBLE: att_handle=36[0m
+
+[0;32mI (132833) BLE_SERVICE: QMI sent (6/6) | AX:0.46 AY:0.06 AZ:0.97 | GX:-8.97 GY:20.39 GZ:-12.31[0m
+[0;32mI (133713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133713) NimBLE: att_handle=16[0m
+
+[0;32mI (133733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133733) NimBLE: att_handle=20[0m
+
+[0;32mI (133753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133753) NimBLE: att_handle=24[0m
+
+[0;32mI (133763) VOICE_RECOGNITION: Listening | Rate: 16041 Hz | Average: 278 | Peak: 2144 | Clipped: 0[0m
+[0;32mI (133763) VOICE_RECOGNITION: MultiNet processing: avg 14.60 ms, max 24.43 ms, frame 32.00 ms[0m
+[0;32mI (133773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133773) NimBLE: att_handle=28[0m
+
+[0;32mI (133803) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133803) NimBLE: att_handle=32[0m
+
+[0;32mI (133823) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (133823) NimBLE: att_handle=36[0m
+
+[0;32mI (133843) BLE_SERVICE: QMI sent (6/6) | AX:-0.03 AY:0.11 AZ:0.85 | GX:21.64 GY:-17.92 GZ:10.70[0m
+[0;32mI (134713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134713) NimBLE: att_handle=16[0m
+
+[0;32mI (134733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134733) NimBLE: att_handle=20[0m
+
+[0;32mI (134753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134753) NimBLE: att_handle=24[0m
+
+[0;32mI (134773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134773) NimBLE: att_handle=28[0m
+
+[0;32mI (134793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134793) NimBLE: att_handle=32[0m
+
+[0;32mI (134813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (134813) NimBLE: att_handle=36[0m
+
+[0;32mI (134833) BLE_SERVICE: QMI sent (6/6) | AX:0.00 AY:0.13 AZ:1.00 | GX:-0.44 GY:0.00 GZ:0.34[0m
+[0;32mI (135713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135713) NimBLE: att_handle=16[0m
+
+[0;32mI (135733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135733) NimBLE: att_handle=20[0m
+
+[0;32mI (135753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135753) NimBLE: att_handle=24[0m
+
+[0;32mI (135773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135773) NimBLE: att_handle=28[0m
+
+[0;32mI (135793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135793) NimBLE: att_handle=32[0m
+
+[0;32mI (135813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (135813) NimBLE: att_handle=36[0m
+
+[0;32mI (135833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.13 AZ:1.00 | GX:-0.34 GY:0.31 GZ:0.34[0m
+[0;32mI (136713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136713) NimBLE: att_handle=16[0m
+
+[0;32mI (136733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136733) NimBLE: att_handle=20[0m
+
+[0;32mI (136753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136753) NimBLE: att_handle=24[0m
+
+[0;32mI (136773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136773) NimBLE: att_handle=28[0m
+
+[0;32mI (136793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136793) NimBLE: att_handle=32[0m
+
+[0;32mI (136813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (136813) NimBLE: att_handle=36[0m
+
+[0;32mI (136833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.47 GY:-0.06 GZ:0.05[0m
+[0;32mI (137713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137713) NimBLE: att_handle=16[0m
+
+[0;32mI (137733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137733) NimBLE: att_handle=20[0m
+
+[0;32mI (137753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137753) NimBLE: att_handle=24[0m
+
+[0;32mI (137773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137773) NimBLE: att_handle=28[0m
+
+[0;32mI (137793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137793) NimBLE: att_handle=32[0m
+
+[0;32mI (137813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (137813) NimBLE: att_handle=36[0m
+
+[0;32mI (137833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.70 GY:-0.14 GZ:0.12[0m
+[0;32mI (138713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138713) NimBLE: att_handle=16[0m
+
+[0;32mI (138733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138733) NimBLE: att_handle=20[0m
+
+[0;32mI (138753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138753) NimBLE: att_handle=24[0m
+
+[0;32mI (138773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138773) NimBLE: att_handle=28[0m
+
+[0;32mI (138783) VOICE_RECOGNITION: Listening | Rate: 16006 Hz | Average: 340 | Peak: 4280 | Clipped: 0[0m
+[0;32mI (138793) VOICE_RECOGNITION: MultiNet processing: avg 13.85 ms, max 26.01 ms, frame 32.00 ms[0m
+[0;32mI (138793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138803) NimBLE: att_handle=32[0m
+
+[0;32mI (138823) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (138823) NimBLE: att_handle=36[0m
+
+[0;32mI (138843) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.67 GY:0.06 GZ:0.31[0m
+[0;32mI (139713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139713) NimBLE: att_handle=16[0m
+
+[0;32mI (139733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139733) NimBLE: att_handle=20[0m
+
+[0;32mI (139753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139753) NimBLE: att_handle=24[0m
+
+[0;32mI (139773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139773) NimBLE: att_handle=28[0m
+
+[0;32mI (139793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139793) NimBLE: att_handle=32[0m
+
+[0;32mI (139813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (139813) NimBLE: att_handle=36[0m
+
+[0;32mI (139833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.47 GY:0.33 GZ:-0.03[0m
+[0;32mI (140713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140713) NimBLE: att_handle=16[0m
+
+[0;32mI (140733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140733) NimBLE: att_handle=20[0m
+
+[0;32mI (140753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140753) NimBLE: att_handle=24[0m
+
+[0;32mI (140773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140773) NimBLE: att_handle=28[0m
+
+[0;32mI (140793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140793) NimBLE: att_handle=32[0m
+
+[0;32mI (140813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (140813) NimBLE: att_handle=36[0m
+
+[0;32mI (140833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.52 GY:0.45 GZ:0.41[0m
+[0;32mI (141713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141713) NimBLE: att_handle=16[0m
+
+[0;32mI (141733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141733) NimBLE: att_handle=20[0m
+
+[0;32mI (141753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141753) NimBLE: att_handle=24[0m
+
+[0;32mI (141773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141773) NimBLE: att_handle=28[0m
+
+[0;32mI (141793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141793) NimBLE: att_handle=32[0m
+
+[0;32mI (141813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (141813) NimBLE: att_handle=36[0m
+
+[0;32mI (141833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.28 GY:0.14 GZ:0.55[0m
+[0;32mI (142713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142713) NimBLE: att_handle=16[0m
+
+[0;32mI (142733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142733) NimBLE: att_handle=20[0m
+
+[0;32mI (142753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142753) NimBLE: att_handle=24[0m
+
+[0;32mI (142773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142773) NimBLE: att_handle=28[0m
+
+[0;32mI (142793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142793) NimBLE: att_handle=32[0m
+
+[0;32mI (142813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (142813) NimBLE: att_handle=36[0m
+
+[0;32mI (142833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.52 GY:-0.16 GZ:0.16[0m
+[0;32mI (143713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143713) NimBLE: att_handle=16[0m
+
+[0;32mI (143733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143733) NimBLE: att_handle=20[0m
+
+[0;32mI (143753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143753) NimBLE: att_handle=24[0m
+
+[0;32mI (143773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143773) NimBLE: att_handle=28[0m
+
+[0;32mI (143793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143793) NimBLE: att_handle=32[0m
+
+[0;32mI (143813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (143813) NimBLE: att_handle=36[0m
+
+[0;32mI (143813) VOICE_RECOGNITION: Listening | Rate: 15995 Hz | Average: 397 | Peak: 2368 | Clipped: 0[0m
+[0;32mI (143813) VOICE_RECOGNITION: MultiNet processing: avg 12.94 ms, max 23.61 ms, frame 32.00 ms[0m
+[0;32mI (143833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.41 GY:0.20 GZ:0.09[0m
+[0;32mI (144203) VOICE_RECOGNITION: ================================[0m
+[0;32mI (144203) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (144203) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (144203) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (144203) VOICE_RECOGNITION: Confidence: 0.147[0m
+[0;32mI (144213) VOICE_RECOGNITION: ================================[0m
+[0;32mI (144213) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (144233) APP: VOICE EVENT: 1[0m
+[0;32mI (144233) APP: START ignored on current screen[0m
+[0;32mI (144713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144713) NimBLE: att_handle=16[0m
+
+[0;32mI (144733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144733) NimBLE: att_handle=20[0m
+
+[0;32mI (144753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144753) NimBLE: att_handle=24[0m
+
+[0;32mI (144773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144773) NimBLE: att_handle=28[0m
+
+[0;32mI (144793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144793) NimBLE: att_handle=32[0m
+
+[0;32mI (144813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (144813) NimBLE: att_handle=36[0m
+
+[0;32mI (144833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.34 GY:0.17 GZ:0.41[0m
+[0;32mI (145713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145713) NimBLE: att_handle=16[0m
+
+[0;32mI (145733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145733) NimBLE: att_handle=20[0m
+
+[0;32mI (145753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145753) NimBLE: att_handle=24[0m
+
+[0;32mI (145773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145773) NimBLE: att_handle=28[0m
+
+[0;32mI (145793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145793) NimBLE: att_handle=32[0m
+
+[0;32mI (145813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (145813) NimBLE: att_handle=36[0m
+
+[0;32mI (145833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.36 GY:0.02 GZ:0.23[0m
+[0;32mI (146713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146713) NimBLE: att_handle=16[0m
+
+[0;32mI (146733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146733) NimBLE: att_handle=20[0m
+
+[0;32mI (146753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146753) NimBLE: att_handle=24[0m
+
+[0;32mI (146773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146773) NimBLE: att_handle=28[0m
+
+[0;32mI (146793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146793) NimBLE: att_handle=32[0m
+
+[0;32mI (146813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (146813) NimBLE: att_handle=36[0m
+
+[0;32mI (146833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.53 GY:0.14 GZ:0.28[0m
+[0;32mI (147713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147713) NimBLE: att_handle=16[0m
+
+[0;32mI (147733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147733) NimBLE: att_handle=20[0m
+
+[0;32mI (147753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147753) NimBLE: att_handle=24[0m
+
+[0;32mI (147773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147773) NimBLE: att_handle=28[0m
+
+[0;32mI (147793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147793) NimBLE: att_handle=32[0m
+
+[0;32mI (147813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (147813) NimBLE: att_handle=36[0m
+
+[0;32mI (147833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.52 GY:-0.02 GZ:0.42[0m
+[0;32mI (148713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148713) NimBLE: att_handle=16[0m
+
+[0;32mI (148733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148733) NimBLE: att_handle=20[0m
+
+[0;32mI (148753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148753) NimBLE: att_handle=24[0m
+
+[0;32mI (148773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148773) NimBLE: att_handle=28[0m
+
+[0;32mI (148793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148793) NimBLE: att_handle=32[0m
+
+[0;32mI (148813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (148813) NimBLE: att_handle=36[0m
+
+[0;32mI (148833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.48 GY:0.12 GZ:0.02[0m
+[0;32mI (148843) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 547 | Peak: 3900 | Clipped: 0[0m
+[0;32mI (148843) VOICE_RECOGNITION: MultiNet processing: avg 13.60 ms, max 24.66 ms, frame 32.00 ms[0m
+[0;32mI (149713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149713) NimBLE: att_handle=16[0m
+
+[0;32mI (149733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149733) NimBLE: att_handle=20[0m
+
+[0;32mI (149753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149753) NimBLE: att_handle=24[0m
+
+[0;32mI (149773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149773) NimBLE: att_handle=28[0m
+
+[0;32mI (149793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149793) NimBLE: att_handle=32[0m
+
+[0;32mI (149813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (149813) NimBLE: att_handle=36[0m
+
+[0;32mI (149833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.39 GY:0.36 GZ:0.36[0m
+[0;32mI (150713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150713) NimBLE: att_handle=16[0m
+
+[0;32mI (150733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150733) NimBLE: att_handle=20[0m
+
+[0;32mI (150753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150753) NimBLE: att_handle=24[0m
+
+[0;32mI (150773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150773) NimBLE: att_handle=28[0m
+
+[0;32mI (150793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150793) NimBLE: att_handle=32[0m
+
+[0;32mI (150813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (150813) NimBLE: att_handle=36[0m
+
+[0;32mI (150833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.28 GY:0.25 GZ:0.30[0m
+[0;32mI (151713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151713) NimBLE: att_handle=16[0m
+
+[0;32mI (151733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151733) NimBLE: att_handle=20[0m
+
+[0;32mI (151753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151753) NimBLE: att_handle=24[0m
+
+[0;32mI (151773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151773) NimBLE: att_handle=28[0m
+
+[0;32mI (151793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151793) NimBLE: att_handle=32[0m
+
+[0;32mI (151813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (151813) NimBLE: att_handle=36[0m
+
+[0;32mI (151833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.44 GY:0.06 GZ:0.09[0m
+[0;32mI (152713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152713) NimBLE: att_handle=16[0m
+
+[0;32mI (152733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152733) NimBLE: att_handle=20[0m
+
+[0;32mI (152753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152753) NimBLE: att_handle=24[0m
+
+[0;32mI (152773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152773) NimBLE: att_handle=28[0m
+
+[0;32mI (152793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152793) NimBLE: att_handle=32[0m
+
+[0;32mI (152813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (152813) NimBLE: att_handle=36[0m
+
+[0;32mI (152833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.50 GY:0.17 GZ:0.50[0m
+[0;32mI (153713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153713) NimBLE: att_handle=16[0m
+
+[0;32mI (153733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153733) NimBLE: att_handle=20[0m
+
+[0;32mI (153753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153753) NimBLE: att_handle=24[0m
+
+[0;32mI (153773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153773) NimBLE: att_handle=28[0m
+
+[0;32mI (153793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153793) NimBLE: att_handle=32[0m
+
+[0;32mI (153813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (153813) NimBLE: att_handle=36[0m
+
+[0;32mI (153833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.41 GY:0.23 GZ:0.33[0m
+[0;32mI (153843) VOICE_RECOGNITION: Listening | Rate: 15959 Hz | Average: 502 | Peak: 4364 | Clipped: 0[0m
+[0;32mI (153843) VOICE_RECOGNITION: MultiNet processing: avg 13.17 ms, max 25.88 ms, frame 32.00 ms[0m
+[0;32mI (154713) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154713) NimBLE: att_handle=16[0m
+
+[0;32mI (154733) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154733) NimBLE: att_handle=20[0m
+
+[0;32mI (154753) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154753) NimBLE: att_handle=24[0m
+
+[0;32mI (154773) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154773) NimBLE: att_handle=28[0m
+
+[0;32mI (154793) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154793) NimBLE: att_handle=32[0m
+
+[0;32mI (154813) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (154813) NimBLE: att_handle=36[0m
+
+[0;32mI (154833) BLE_SERVICE: QMI sent (6/6) | AX:0.01 AY:0.12 AZ:1.00 | GX:-0.67 GY:0.00 GZ:0.12[0m
