@@ -1,4 +1,3 @@
-
 #include "ui.h"
 
 #include <stddef.h>
@@ -11,9 +10,9 @@
 #include "lvgl.h"
 #include "esp_log.h"
 
-/* =========================================================
+/* =====================================================
  * NEXUS THEME
- * ========================================================= */
+ * ===================================================== */
 
 #define UI_SCREEN_SIZE      412
 
@@ -28,6 +27,7 @@
 #define UI_QMI_COLOR        0x38D9F5
 #define UI_BMP_COLOR        0xFFBD59
 #define UI_MAX_COLOR        0xFF718B
+#define UI_MAX_IR_COLOR     0xA78BFA
 #define UI_BLE_COLOR        0x659BFF
 #define UI_SUCCESS_COLOR    0x40E5A0
 
@@ -42,17 +42,26 @@ static lv_obj_t *s_bmp_screen = NULL;
 static lv_obj_t *s_max_screen = NULL;
 static lv_obj_t *s_bluetooth_screen = NULL;
 
-/* QMI labels */
+/* QMI8658 labels */
 
 static lv_obj_t *s_qmi_status_label = NULL;
-
 static lv_obj_t *s_accel_labels[3] = {NULL};
 static lv_obj_t *s_gyro_labels[3] = {NULL};
 
-/* Other sensor labels */
+/* BMP280 labels */
 
-static lv_obj_t *s_bmp_value_label = NULL;
-static lv_obj_t *s_max_value_label = NULL;
+static lv_obj_t *s_bmp_status_label = NULL;
+static lv_obj_t *s_bmp_temperature_label = NULL;
+static lv_obj_t *s_bmp_pressure_label = NULL;
+static lv_obj_t *s_bmp_hint_label = NULL;
+
+/* MAX30100 labels */
+
+static lv_obj_t *s_max_status_label = NULL;
+static lv_obj_t *s_max_red_label = NULL;
+static lv_obj_t *s_max_ir_label = NULL;
+static lv_obj_t *s_max_red_hint = NULL;
+static lv_obj_t *s_max_ir_hint = NULL;
 
 /* Application callback */
 
@@ -66,9 +75,9 @@ typedef enum {
     UI_ICON_BLUETOOTH
 } ui_icon_t;
 
-/* =========================================================
+/* =====================================================
  * UI EVENTS
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_emit_event(ui_event_t event)
 {
@@ -113,21 +122,32 @@ static void ui_back_clicked(lv_event_t *event)
     ui_emit_event(UI_EVENT_BACK);
 }
 
-/* =========================================================
+/* =====================================================
  * COMMON SCREEN
- * ========================================================= */
+ * ===================================================== */
 
 static lv_obj_t *ui_create_screen(void)
 {
     lv_obj_t *screen = lv_obj_create(NULL);
 
-    lv_obj_set_size(screen, UI_SCREEN_SIZE, UI_SCREEN_SIZE);
-
-    lv_obj_set_style_bg_color(
-        screen, lv_color_hex(UI_BG_COLOR), 0
+    lv_obj_set_size(
+        screen,
+        UI_SCREEN_SIZE,
+        UI_SCREEN_SIZE
     );
 
-    lv_obj_set_style_bg_opa(screen, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_color(
+        screen,
+        lv_color_hex(UI_BG_COLOR),
+        0
+    );
+
+    lv_obj_set_style_bg_opa(
+        screen,
+        LV_OPA_COVER,
+        0
+    );
+
     lv_obj_set_style_border_width(screen, 0, 0);
     lv_obj_set_style_pad_all(screen, 0, 0);
 
@@ -136,9 +156,9 @@ static lv_obj_t *ui_create_screen(void)
     return screen;
 }
 
-/* =========================================================
+/* =====================================================
  * COMMON LABEL
- * ========================================================= */
+ * ===================================================== */
 
 static lv_obj_t *ui_create_label(
     lv_obj_t *parent,
@@ -151,28 +171,42 @@ static lv_obj_t *ui_create_label(
     lv_obj_t *label = lv_label_create(parent);
 
     lv_label_set_text(label, text);
+
     lv_obj_set_width(label, width);
 
-    lv_obj_set_style_text_font(label, font, 0);
+    lv_obj_set_style_text_font(
+        label,
+        font,
+        0
+    );
 
     lv_obj_set_style_text_color(
-        label, lv_color_hex(color), 0
+        label,
+        lv_color_hex(color),
+        0
     );
 
     lv_obj_set_style_text_align(
-        label, LV_TEXT_ALIGN_CENTER, 0
+        label,
+        LV_TEXT_ALIGN_CENTER,
+        0
     );
 
-    lv_obj_align(label, LV_ALIGN_TOP_MID, 0, y);
+    lv_obj_align(
+        label,
+        LV_ALIGN_TOP_MID,
+        0,
+        y
+    );
 
     lv_obj_set_clickable(label, false);
 
     return label;
 }
 
-/* =========================================================
+/* =====================================================
  * COMMON PANEL
- * ========================================================= */
+ * ===================================================== */
 
 static lv_obj_t *ui_create_panel(
     lv_obj_t *parent,
@@ -188,15 +222,27 @@ static lv_obj_t *ui_create_panel(
     lv_obj_remove_style_all(panel);
 
     lv_obj_set_size(panel, width, height);
+
     lv_obj_set_pos(panel, x, y);
 
-    lv_obj_set_style_radius(panel, radius, 0);
-
-    lv_obj_set_style_bg_color(
-        panel, lv_color_hex(color), 0
+    lv_obj_set_style_radius(
+        panel,
+        radius,
+        0
     );
 
-    lv_obj_set_style_bg_opa(panel, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_color(
+        panel,
+        lv_color_hex(color),
+        0
+    );
+
+    lv_obj_set_style_bg_opa(
+        panel,
+        LV_OPA_COVER,
+        0
+    );
+
     lv_obj_set_style_pad_all(panel, 0, 0);
 
     lv_obj_set_clickable(panel, false);
@@ -205,20 +251,32 @@ static lv_obj_t *ui_create_panel(
     return panel;
 }
 
-static void ui_add_border(lv_obj_t *obj, uint32_t color)
+static void ui_add_border(
+    lv_obj_t *obj,
+    uint32_t color)
 {
-    lv_obj_set_style_border_width(obj, 1, 0);
-
-    lv_obj_set_style_border_color(
-        obj, lv_color_hex(color), 0
+    lv_obj_set_style_border_width(
+        obj,
+        1,
+        0
     );
 
-    lv_obj_set_style_border_opa(obj, LV_OPA_COVER, 0);
+    lv_obj_set_style_border_color(
+        obj,
+        lv_color_hex(color),
+        0
+    );
+
+    lv_obj_set_style_border_opa(
+        obj,
+        LV_OPA_COVER,
+        0
+    );
 }
 
-/* =========================================================
+/* =====================================================
  * COMMON BUTTON
- * ========================================================= */
+ * ===================================================== */
 
 static lv_obj_t *ui_create_button(
     lv_obj_t *parent,
@@ -235,17 +293,36 @@ static lv_obj_t *ui_create_button(
 
     lv_obj_remove_style_all(button);
 
-    lv_obj_set_size(button, width, height);
-
-    lv_obj_align(button, LV_ALIGN_TOP_MID, 0, y);
-
-    lv_obj_set_style_radius(button, height / 2, 0);
-
-    lv_obj_set_style_bg_color(
-        button, lv_color_hex(bg_color), 0
+    lv_obj_set_size(
+        button,
+        width,
+        height
     );
 
-    lv_obj_set_style_bg_opa(button, LV_OPA_COVER, 0);
+    lv_obj_align(
+        button,
+        LV_ALIGN_TOP_MID,
+        0,
+        y
+    );
+
+    lv_obj_set_style_radius(
+        button,
+        height / 2,
+        0
+    );
+
+    lv_obj_set_style_bg_color(
+        button,
+        lv_color_hex(bg_color),
+        0
+    );
+
+    lv_obj_set_style_bg_opa(
+        button,
+        LV_OPA_COVER,
+        0
+    );
 
     lv_obj_set_style_bg_color(
         button,
@@ -258,19 +335,30 @@ static lv_obj_t *ui_create_button(
     );
 
     lv_obj_set_style_pad_all(button, 0, 0);
+
     lv_obj_set_scrollable(button, false);
 
     lv_obj_add_event_cb(
-        button, callback, LV_EVENT_CLICKED, NULL
+        button,
+        callback,
+        LV_EVENT_CLICKED,
+        NULL
     );
 
     lv_obj_t *label = lv_label_create(button);
 
     lv_label_set_text(label, text);
-    lv_obj_set_style_text_font(label, font, 0);
+
+    lv_obj_set_style_text_font(
+        label,
+        font,
+        0
+    );
 
     lv_obj_set_style_text_color(
-        label, lv_color_hex(text_color), 0
+        label,
+        lv_color_hex(text_color),
+        0
     );
 
     lv_obj_set_clickable(label, false);
@@ -280,9 +368,9 @@ static lv_obj_t *ui_create_button(
     return button;
 }
 
-/* =========================================================
+/* =====================================================
  * BACK BUTTON
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_create_back_button(lv_obj_t *parent)
 {
@@ -298,12 +386,15 @@ static void ui_create_back_button(lv_obj_t *parent)
         ui_back_clicked
     );
 
-    ui_add_border(button, UI_BORDER_COLOR);
+    ui_add_border(
+        button,
+        UI_BORDER_COLOR
+    );
 }
 
-/* =========================================================
+/* =====================================================
  * VECTOR LINE
- * ========================================================= */
+ * ===================================================== */
 
 static lv_obj_t *ui_draw_line(
     lv_obj_t *parent,
@@ -314,15 +405,35 @@ static lv_obj_t *ui_draw_line(
 {
     lv_obj_t *line = lv_line_create(parent);
 
-    lv_line_set_points(line, points, count);
-
-    lv_obj_set_style_line_color(
-        line, lv_color_hex(color), 0
+    lv_line_set_points(
+        line,
+        points,
+        count
     );
 
-    lv_obj_set_style_line_width(line, width, 0);
-    lv_obj_set_style_line_opa(line, LV_OPA_COVER, 0);
-    lv_obj_set_style_line_rounded(line, true, 0);
+    lv_obj_set_style_line_color(
+        line,
+        lv_color_hex(color),
+        0
+    );
+
+    lv_obj_set_style_line_width(
+        line,
+        width,
+        0
+    );
+
+    lv_obj_set_style_line_opa(
+        line,
+        LV_OPA_COVER,
+        0
+    );
+
+    lv_obj_set_style_line_rounded(
+        line,
+        true,
+        0
+    );
 
     lv_obj_set_clickable(line, false);
 
@@ -331,9 +442,9 @@ static lv_obj_t *ui_draw_line(
     return line;
 }
 
-/* =========================================================
+/* =====================================================
  * DASHBOARD VECTOR ICONS
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_draw_icon(
     lv_obj_t *parent,
@@ -360,14 +471,28 @@ static void ui_draw_icon(
                 {8, 32}, {32, 8}
             };
 
-            ui_draw_line(parent, horizontal, 2, color, 3);
-            ui_draw_line(parent, vertical, 2, color, 3);
-            ui_draw_line(parent, diagonal_1, 2, color, 3);
-            ui_draw_line(parent, diagonal_2, 2, color, 3);
+            ui_draw_line(
+                parent, horizontal, 2, color, 3
+            );
+
+            ui_draw_line(
+                parent, vertical, 2, color, 3
+            );
+
+            ui_draw_line(
+                parent, diagonal_1, 2, color, 3
+            );
+
+            ui_draw_line(
+                parent, diagonal_2, 2, color, 3
+            );
 
             ui_create_panel(
-                parent, 10, 10, 15, 15,
-                LV_RADIUS_CIRCLE, color
+                parent,
+                10, 10,
+                15, 15,
+                LV_RADIUS_CIRCLE,
+                color
             );
 
             break;
@@ -393,15 +518,26 @@ static void ui_draw_icon(
             ui_draw_line(
                 parent,
                 thermometer,
-                sizeof(thermometer) / sizeof(thermometer[0]),
-                color, 3
+                sizeof(thermometer) /
+                    sizeof(thermometer[0]),
+                color,
+                3
             );
 
-            ui_draw_line(parent, mercury, 2, color, 3);
+            ui_draw_line(
+                parent,
+                mercury,
+                2,
+                color,
+                3
+            );
 
             ui_create_panel(
-                parent, 8, 8, 16, 27,
-                LV_RADIUS_CIRCLE, color
+                parent,
+                8, 8,
+                16, 27,
+                LV_RADIUS_CIRCLE,
+                color
             );
 
             break;
@@ -426,15 +562,19 @@ static void ui_draw_icon(
             };
 
             ui_draw_line(
-                parent, heart,
+                parent,
+                heart,
                 sizeof(heart) / sizeof(heart[0]),
-                color, 3
+                color,
+                3
             );
 
             ui_draw_line(
-                parent, pulse,
+                parent,
+                pulse,
                 sizeof(pulse) / sizeof(pulse[0]),
-                color, 2
+                color,
+                2
             );
 
             break;
@@ -451,8 +591,21 @@ static void ui_draw_icon(
                 {20, 2}, {33, 13}, {7, 31}
             };
 
-            ui_draw_line(parent, bluetooth, 4, color, 3);
-            ui_draw_line(parent, bluetooth_2, 3, color, 3);
+            ui_draw_line(
+                parent,
+                bluetooth,
+                4,
+                color,
+                3
+            );
+
+            ui_draw_line(
+                parent,
+                bluetooth_2,
+                3,
+                color,
+                3
+            );
 
             break;
         }
@@ -462,9 +615,9 @@ static void ui_draw_icon(
     }
 }
 
-/* =========================================================
+/* =====================================================
  * DASHBOARD TILE
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_create_dashboard_tile(
     lv_obj_t *parent,
@@ -481,17 +634,27 @@ static void ui_create_dashboard_tile(
     lv_obj_remove_style_all(tile);
 
     lv_obj_set_size(tile, 128, 106);
+
     lv_obj_set_pos(tile, x, y);
 
     lv_obj_set_style_radius(tile, 22, 0);
 
     lv_obj_set_style_bg_color(
-        tile, lv_color_hex(UI_CARD_COLOR), 0
+        tile,
+        lv_color_hex(UI_CARD_COLOR),
+        0
     );
 
-    lv_obj_set_style_bg_opa(tile, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(
+        tile,
+        LV_OPA_COVER,
+        0
+    );
 
-    ui_add_border(tile, UI_BORDER_COLOR);
+    ui_add_border(
+        tile,
+        UI_BORDER_COLOR
+    );
 
     lv_obj_set_style_bg_color(
         tile,
@@ -500,14 +663,20 @@ static void ui_create_dashboard_tile(
     );
 
     lv_obj_set_style_border_color(
-        tile, lv_color_hex(accent), LV_STATE_PRESSED
+        tile,
+        lv_color_hex(accent),
+        LV_STATE_PRESSED
     );
 
     lv_obj_set_style_pad_all(tile, 0, 0);
+
     lv_obj_set_scrollable(tile, false);
 
     lv_obj_add_event_cb(
-        tile, callback, LV_EVENT_CLICKED, NULL
+        tile,
+        callback,
+        LV_EVENT_CLICKED,
+        NULL
     );
 
     lv_obj_t *icon_box = lv_obj_create(tile);
@@ -516,27 +685,44 @@ static void ui_create_dashboard_tile(
 
     lv_obj_set_size(icon_box, 40, 40);
 
-    lv_obj_align(icon_box, LV_ALIGN_TOP_MID, 0, 8);
+    lv_obj_align(
+        icon_box,
+        LV_ALIGN_TOP_MID,
+        0,
+        8
+    );
 
     lv_obj_set_clickable(icon_box, false);
     lv_obj_set_scrollable(icon_box, false);
 
-    ui_draw_icon(icon_box, icon, accent);
-
-    ui_create_label(
-        tile, title, 120, 49,
-        UI_TEXT_COLOR, &lv_font_montserrat_22
+    ui_draw_icon(
+        icon_box,
+        icon,
+        accent
     );
 
     ui_create_label(
-        tile, subtitle, 124, 77,
-        UI_MUTED_COLOR, &lv_font_montserrat_14
+        tile,
+        title,
+        120,
+        49,
+        UI_TEXT_COLOR,
+        &lv_font_montserrat_22
+    );
+
+    ui_create_label(
+        tile,
+        subtitle,
+        124,
+        77,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_14
     );
 }
 
-/* =========================================================
+/* =====================================================
  * SCREEN 1: NEXUS WELCOME
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_build_home_screen(void)
 {
@@ -547,17 +733,38 @@ static void ui_build_home_screen(void)
     lv_obj_remove_style_all(ring);
 
     lv_obj_set_size(ring, 380, 380);
+
     lv_obj_center(ring);
 
-    lv_obj_set_style_radius(ring, LV_RADIUS_CIRCLE, 0);
-    lv_obj_set_style_bg_opa(ring, LV_OPA_TRANSP, 0);
-    lv_obj_set_style_border_width(ring, 2, 0);
-
-    lv_obj_set_style_border_color(
-        ring, lv_color_hex(UI_CARD_COLOR), 0
+    lv_obj_set_style_radius(
+        ring,
+        LV_RADIUS_CIRCLE,
+        0
     );
 
-    lv_obj_set_style_border_opa(ring, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(
+        ring,
+        LV_OPA_TRANSP,
+        0
+    );
+
+    lv_obj_set_style_border_width(
+        ring,
+        2,
+        0
+    );
+
+    lv_obj_set_style_border_color(
+        ring,
+        lv_color_hex(UI_CARD_COLOR),
+        0
+    );
+
+    lv_obj_set_style_border_opa(
+        ring,
+        LV_OPA_COVER,
+        0
+    );
 
     lv_obj_set_clickable(ring, false);
     lv_obj_set_scrollable(ring, false);
@@ -565,22 +772,36 @@ static void ui_build_home_screen(void)
     lv_obj_t *heading = ui_create_label(
         s_home_screen,
         "SMART SYSTEM",
-        250, 48,
+        250,
+        48,
         UI_MUTED_COLOR,
         &lv_font_montserrat_16
     );
 
-    lv_obj_set_style_text_letter_space(heading, 3, 0);
+    lv_obj_set_style_text_letter_space(
+        heading,
+        3,
+        0
+    );
 
     lv_obj_t *logo = ui_create_panel(
         s_home_screen,
-        84, 84, 164, 93,
+        84, 84,
+        164, 93,
         LV_RADIUS_CIRCLE,
         0x132B38
     );
 
-    ui_add_border(logo, UI_PRIMARY_COLOR);
-    lv_obj_set_style_border_width(logo, 2, 0);
+    ui_add_border(
+        logo,
+        UI_PRIMARY_COLOR
+    );
+
+    lv_obj_set_style_border_width(
+        logo,
+        2,
+        0
+    );
 
     static const lv_point_precise_t pulse_points[] = {
         {0, 23}, {14, 23},
@@ -592,7 +813,8 @@ static void ui_build_home_screen(void)
     lv_obj_t *pulse = ui_draw_line(
         logo,
         pulse_points,
-        sizeof(pulse_points) / sizeof(pulse_points[0]),
+        sizeof(pulse_points) /
+            sizeof(pulse_points[0]),
         UI_PRIMARY_COLOR,
         4
     );
@@ -602,7 +824,8 @@ static void ui_build_home_screen(void)
     ui_create_label(
         s_home_screen,
         "NEXUS",
-        280, 190,
+        280,
+        190,
         UI_TEXT_COLOR,
         &lv_font_montserrat_40
     );
@@ -610,17 +833,24 @@ static void ui_build_home_screen(void)
     lv_obj_t *subtitle = ui_create_label(
         s_home_screen,
         "SENSOR HUB",
-        260, 241,
+        260,
+        241,
         UI_MUTED_COLOR,
         &lv_font_montserrat_18
     );
 
-    lv_obj_set_style_text_letter_space(subtitle, 3, 0);
+    lv_obj_set_style_text_letter_space(
+        subtitle,
+        3,
+        0
+    );
 
     ui_create_button(
         s_home_screen,
         "GET STARTED",
-        220, 56, 280,
+        220,
+        56,
+        280,
         UI_PRIMARY_COLOR,
         UI_BG_COLOR,
         &lv_font_montserrat_22,
@@ -630,15 +860,16 @@ static void ui_build_home_screen(void)
     ui_create_label(
         s_home_screen,
         "Say \"Start\" or tap",
-        220, 351,
+        220,
+        351,
         UI_MUTED_COLOR,
         &lv_font_montserrat_16
     );
 }
 
-/* =========================================================
+/* =====================================================
  * SCREEN 2: DASHBOARD
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_build_menu_screen(void)
 {
@@ -647,7 +878,8 @@ static void ui_build_menu_screen(void)
     ui_create_label(
         s_menu_screen,
         "Dashboard",
-        280, 30,
+        280,
+        30,
         UI_TEXT_COLOR,
         &lv_font_montserrat_28
     );
@@ -655,7 +887,8 @@ static void ui_build_menu_screen(void)
     ui_create_label(
         s_menu_screen,
         "NEXUS Sensor Hub",
-        250, 68,
+        250,
+        68,
         UI_MUTED_COLOR,
         &lv_font_montserrat_16
     );
@@ -663,7 +896,8 @@ static void ui_build_menu_screen(void)
     ui_create_dashboard_tile(
         s_menu_screen,
         72, 104,
-        "QMI", "Motion",
+        "QMI",
+        "Motion",
         UI_QMI_COLOR,
         UI_ICON_MOTION,
         ui_qmi_clicked
@@ -672,7 +906,8 @@ static void ui_build_menu_screen(void)
     ui_create_dashboard_tile(
         s_menu_screen,
         212, 104,
-        "BMP", "Environment",
+        "BMP",
+        "Environment",
         UI_BMP_COLOR,
         UI_ICON_TEMPERATURE,
         ui_bmp_clicked
@@ -681,7 +916,8 @@ static void ui_build_menu_screen(void)
     ui_create_dashboard_tile(
         s_menu_screen,
         72, 222,
-        "MAX", "Optical",
+        "MAX",
+        "Optical",
         UI_MAX_COLOR,
         UI_ICON_OPTICAL,
         ui_max_clicked
@@ -690,25 +926,21 @@ static void ui_build_menu_screen(void)
     ui_create_dashboard_tile(
         s_menu_screen,
         212, 222,
-        "BLE", "Bluetooth",
+        "BLE",
+        "Bluetooth",
         UI_BLE_COLOR,
         UI_ICON_BLUETOOTH,
         ui_bluetooth_clicked
     );
 
-    ui_create_back_button(s_menu_screen);
+    ui_create_back_button(
+        s_menu_screen
+    );
 }
 
-/* =========================================================
+/* =====================================================
  * QMI MOTION CARD
- *
- * Each card contains:
- *
- *       CARD TITLE
- *
- *     X      Y      Z
- *   value  value  value
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_create_motion_card(
     lv_obj_t *parent,
@@ -727,7 +959,10 @@ static void ui_create_motion_card(
         UI_CARD_COLOR
     );
 
-    ui_add_border(card, UI_BORDER_COLOR);
+    ui_add_border(
+        card,
+        UI_BORDER_COLOR
+    );
 
     ui_create_label(
         card,
@@ -746,8 +981,6 @@ static void ui_create_motion_card(
 
         int x = 4 + i * 95;
 
-        /* Axis name */
-
         lv_obj_t *axis_label = ui_create_label(
             card,
             axis_names[i],
@@ -757,9 +990,14 @@ static void ui_create_motion_card(
             &lv_font_montserrat_16
         );
 
-        lv_obj_align(axis_label, LV_ALIGN_TOP_LEFT, x, 34);
+        /* Corrected QMI alignment */
 
-        /* Independent numerical value */
+        lv_obj_align(
+            axis_label,
+            LV_ALIGN_TOP_LEFT,
+            x,
+            34
+        );
 
         value_labels[i] = ui_create_label(
             card,
@@ -770,15 +1008,18 @@ static void ui_create_motion_card(
             &lv_font_montserrat_24
         );
 
-        lv_obj_align(value_labels[i], LV_ALIGN_TOP_LEFT, x, 60);
+        lv_obj_align(
+            value_labels[i],
+            LV_ALIGN_TOP_LEFT,
+            x,
+            60
+        );
 
         lv_label_set_long_mode(
             value_labels[i],
             LV_LABEL_LONG_CLIP
         );
     }
-
-    /* Vertical dividers */
 
     ui_create_panel(
         card,
@@ -797,15 +1038,13 @@ static void ui_create_motion_card(
     );
 }
 
-/* =========================================================
+/* =====================================================
  * SCREEN 3: QMI8658 MOTION DASHBOARD
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_build_qmi_screen(void)
 {
     s_qmi_screen = ui_create_screen();
-
-    /* Screen heading */
 
     ui_create_label(
         s_qmi_screen,
@@ -816,8 +1055,6 @@ static void ui_build_qmi_screen(void)
         &lv_font_montserrat_28
     );
 
-    /* Live sensor status */
-
     s_qmi_status_label = ui_create_label(
         s_qmi_screen,
         "QMI8658 - Waiting",
@@ -827,8 +1064,6 @@ static void ui_build_qmi_screen(void)
         &lv_font_montserrat_16
     );
 
-    /* Accelerometer card */
-
     ui_create_motion_card(
         s_qmi_screen,
         101,
@@ -836,8 +1071,6 @@ static void ui_build_qmi_screen(void)
         UI_QMI_COLOR,
         s_accel_labels
     );
-
-    /* Gyroscope card */
 
     ui_create_motion_card(
         s_qmi_screen,
@@ -847,73 +1080,340 @@ static void ui_build_qmi_screen(void)
         s_gyro_labels
     );
 
-    ui_create_back_button(s_qmi_screen);
+    ui_create_back_button(
+        s_qmi_screen
+    );
 }
 
-/* =========================================================
- * COMMON BMP AND MAX SENSOR PAGE
- * ========================================================= */
+/* =====================================================
+ * SCREEN 4: BMP280 ENVIRONMENT DASHBOARD
+ * ===================================================== */
 
-static lv_obj_t *ui_create_sensor_page(
-    const char *title,
-    const char *initial_text,
-    uint32_t accent,
-    lv_obj_t **value_label)
+static void ui_build_bmp_screen(void)
 {
-    lv_obj_t *screen = ui_create_screen();
+    s_bmp_screen = ui_create_screen();
 
     ui_create_label(
-        screen,
-        title,
-        280, 55,
-        accent,
+        s_bmp_screen,
+        "Environment",
+        280,
+        30,
+        UI_TEXT_COLOR,
         &lv_font_montserrat_28
     );
 
-    lv_obj_t *card = ui_create_panel(
-        screen,
-        290, 210,
-        61, 105,
+    s_bmp_status_label = ui_create_label(
+        s_bmp_screen,
+        "BMP280 - Waiting",
+        280,
+        66,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_16
+    );
+
+    /* Temperature card */
+
+    lv_obj_t *temperature_card = ui_create_panel(
+        s_bmp_screen,
+        294, 126,
+        59, 101,
+        22,
+        UI_CARD_COLOR
+    );
+
+    ui_add_border(
+        temperature_card,
+        UI_BORDER_COLOR
+    );
+
+    lv_obj_t *icon_box = lv_obj_create(
+        temperature_card
+    );
+
+    lv_obj_remove_style_all(icon_box);
+
+    lv_obj_set_size(icon_box, 40, 40);
+
+    lv_obj_set_pos(icon_box, 12, 8);
+
+    lv_obj_set_clickable(icon_box, false);
+    lv_obj_set_scrollable(icon_box, false);
+
+    ui_draw_icon(
+        icon_box,
+        UI_ICON_TEMPERATURE,
+        UI_BMP_COLOR
+    );
+
+    lv_obj_t *temperature_title = ui_create_label(
+        temperature_card,
+        "TEMPERATURE",
+        220,
+        10,
+        UI_BMP_COLOR,
+        &lv_font_montserrat_16
+    );
+
+    lv_obj_align(
+        temperature_title,
+        LV_ALIGN_TOP_LEFT,
+        55,
+        10
+    );
+
+    s_bmp_temperature_label = ui_create_label(
+        temperature_card,
+        "--",
+        210,
+        38,
+        UI_TEXT_COLOR,
+        &lv_font_montserrat_48
+    );
+
+    lv_obj_align(
+        s_bmp_temperature_label,
+        LV_ALIGN_TOP_LEFT,
+        10,
+        38
+    );
+
+    lv_label_set_long_mode(
+        s_bmp_temperature_label,
+        LV_LABEL_LONG_CLIP
+    );
+
+    lv_obj_t *temperature_unit = ui_create_label(
+        temperature_card,
+        "\xC2\xB0" "C",
+        54,
+        59,
+        UI_BMP_COLOR,
+        &lv_font_montserrat_24
+    );
+
+    lv_obj_align(
+        temperature_unit,
+        LV_ALIGN_TOP_LEFT,
+        226,
+        59
+    );
+
+    s_bmp_hint_label = ui_create_label(
+        temperature_card,
+        "Waiting for sensor data",
+        280,
+        102,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_14
+    );
+
+    /* Pressure card */
+
+    lv_obj_t *pressure_card = ui_create_panel(
+        s_bmp_screen,
+        294, 91,
+        59, 239,
         20,
         UI_CARD_COLOR
     );
 
-    ui_add_border(card, UI_BORDER_COLOR);
-
-    *value_label = lv_label_create(card);
-
-    lv_label_set_text(*value_label, initial_text);
-
-    lv_obj_set_width(*value_label, 260);
-
-    lv_obj_set_style_text_font(
-        *value_label,
-        &lv_font_montserrat_14,
-        0
+    ui_add_border(
+        pressure_card,
+        UI_BORDER_COLOR
     );
 
-    lv_obj_set_style_text_color(
-        *value_label,
-        lv_color_hex(UI_TEXT_COLOR),
-        0
+    ui_create_label(
+        pressure_card,
+        "AIR PRESSURE",
+        280,
+        8,
+        UI_PRIMARY_COLOR,
+        &lv_font_montserrat_16
     );
 
-    lv_obj_set_style_text_align(
-        *value_label,
-        LV_TEXT_ALIGN_CENTER,
-        0
+    s_bmp_pressure_label = ui_create_label(
+        pressure_card,
+        "--",
+        210,
+        33,
+        UI_TEXT_COLOR,
+        &lv_font_montserrat_36
     );
 
-    lv_obj_center(*value_label);
+    lv_obj_align(
+        s_bmp_pressure_label,
+        LV_ALIGN_TOP_LEFT,
+        10,
+        33
+    );
 
-    ui_create_back_button(screen);
+    lv_label_set_long_mode(
+        s_bmp_pressure_label,
+        LV_LABEL_LONG_CLIP
+    );
 
-    return screen;
+    lv_obj_t *pressure_unit = ui_create_label(
+        pressure_card,
+        "hPa",
+        60,
+        48,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_18
+    );
+
+    lv_obj_align(
+        pressure_unit,
+        LV_ALIGN_TOP_LEFT,
+        224,
+        48
+    );
+
+    ui_create_back_button(
+        s_bmp_screen
+    );
 }
 
-/* =========================================================
+/* =====================================================
+ * MAX30100 OPTICAL CHANNEL CARD
+ * ===================================================== */
+
+static void ui_create_optical_card(
+    lv_obj_t *parent,
+    int y,
+    const char *title,
+    uint32_t accent,
+    lv_obj_t **value_label,
+    lv_obj_t **hint_label)
+{
+    lv_obj_t *card = ui_create_panel(
+        parent,
+        294,
+        108,
+        59,
+        y,
+        20,
+        UI_CARD_COLOR
+    );
+
+    ui_add_border(
+        card,
+        UI_BORDER_COLOR
+    );
+
+    /* Optical channel indicator */
+
+    ui_create_panel(
+        card,
+        14, 14,
+        21, 17,
+        LV_RADIUS_CIRCLE,
+        accent
+    );
+
+    /* Channel heading */
+
+    lv_obj_t *heading = ui_create_label(
+        card,
+        title,
+        240,
+        13,
+        accent,
+        &lv_font_montserrat_16
+    );
+
+    lv_obj_align(
+        heading,
+        LV_ALIGN_TOP_LEFT,
+        42,
+        13
+    );
+
+    /* Raw numerical reading */
+
+    *value_label = ui_create_label(
+        card,
+        "--",
+        270,
+        34,
+        UI_TEXT_COLOR,
+        &lv_font_montserrat_40
+    );
+
+    lv_label_set_long_mode(
+        *value_label,
+        LV_LABEL_LONG_CLIP
+    );
+
+    /* Reading description */
+
+    *hint_label = ui_create_label(
+        card,
+        "Waiting for sensor data",
+        270,
+        86,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_14
+    );
+}
+
+/* =====================================================
+ * SCREEN 5: MAX30100 OPTICAL DASHBOARD
+ * ===================================================== */
+
+static void ui_build_max_screen(void)
+{
+    s_max_screen = ui_create_screen();
+
+    ui_create_label(
+        s_max_screen,
+        "Optical Sensor",
+        280,
+        30,
+        UI_TEXT_COLOR,
+        &lv_font_montserrat_28
+    );
+
+    /* Live sensor availability */
+
+    s_max_status_label = ui_create_label(
+        s_max_screen,
+        "MAX30100 - Waiting",
+        280,
+        66,
+        UI_MUTED_COLOR,
+        &lv_font_montserrat_16
+    );
+
+    /* RED optical channel */
+
+    ui_create_optical_card(
+        s_max_screen,
+        101,
+        "RED CHANNEL",
+        UI_MAX_COLOR,
+        &s_max_red_label,
+        &s_max_red_hint
+    );
+
+    /* Infrared optical channel */
+
+    ui_create_optical_card(
+        s_max_screen,
+        219,
+        "INFRARED CHANNEL",
+        UI_MAX_IR_COLOR,
+        &s_max_ir_label,
+        &s_max_ir_hint
+    );
+
+    ui_create_back_button(
+        s_max_screen
+    );
+}
+
+/* =====================================================
  * SCREEN 6: BLUETOOTH
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_build_bluetooth_screen(void)
 {
@@ -922,7 +1422,8 @@ static void ui_build_bluetooth_screen(void)
     ui_create_label(
         s_bluetooth_screen,
         "Bluetooth",
-        280, 30,
+        280,
+        30,
         UI_TEXT_COLOR,
         &lv_font_montserrat_28
     );
@@ -935,8 +1436,16 @@ static void ui_build_bluetooth_screen(void)
         0x142A49
     );
 
-    ui_add_border(logo, UI_BLE_COLOR);
-    lv_obj_set_style_border_width(logo, 2, 0);
+    ui_add_border(
+        logo,
+        UI_BLE_COLOR
+    );
+
+    lv_obj_set_style_border_width(
+        logo,
+        2,
+        0
+    );
 
     static const lv_point_precise_t bluetooth_large[] = {
         {35, 2}, {35, 68},
@@ -959,19 +1468,26 @@ static void ui_build_bluetooth_screen(void)
     lv_obj_set_scrollable(icon_box, false);
 
     ui_draw_line(
-        icon_box, bluetooth_large,
-        4, UI_BLE_COLOR, 5
+        icon_box,
+        bluetooth_large,
+        4,
+        UI_BLE_COLOR,
+        5
     );
 
     ui_draw_line(
-        icon_box, bluetooth_large_2,
-        3, UI_BLE_COLOR, 5
+        icon_box,
+        bluetooth_large_2,
+        3,
+        UI_BLE_COLOR,
+        5
     );
 
     ui_create_label(
         s_bluetooth_screen,
         "ESP32_SENSOR",
-        280, 205,
+        280,
+        205,
         UI_TEXT_COLOR,
         &lv_font_montserrat_22
     );
@@ -984,12 +1500,16 @@ static void ui_build_bluetooth_screen(void)
         UI_CARD_COLOR
     );
 
-    ui_add_border(control_card, UI_BORDER_COLOR);
+    ui_add_border(
+        control_card,
+        UI_BORDER_COLOR
+    );
 
     ui_create_label(
         control_card,
         "Bluetooth control",
-        250, 10,
+        250,
+        10,
         UI_BLE_COLOR,
         &lv_font_montserrat_18
     );
@@ -997,64 +1517,73 @@ static void ui_build_bluetooth_screen(void)
     ui_create_label(
         control_card,
         "Integration pending",
-        250, 40,
+        250,
+        40,
         UI_MUTED_COLOR,
         &lv_font_montserrat_16
     );
 
-    ui_create_back_button(s_bluetooth_screen);
+    ui_create_back_button(
+        s_bluetooth_screen
+    );
 }
 
-/* =========================================================
+/* =====================================================
  * PUBLIC UI INITIALIZATION
- * ========================================================= */
+ * ===================================================== */
 
 esp_err_t ui_init(void)
 {
-    ESP_LOGI(TAG, "Creating NEXUS smartwatch UI");
+    ESP_LOGI(
+        TAG,
+        "Creating NEXUS smartwatch UI"
+    );
 
     ui_build_home_screen();
 
     ui_build_menu_screen();
 
-    /* New dedicated QMI dashboard */
-
     ui_build_qmi_screen();
 
-    /* Existing BMP screen */
+    ui_build_bmp_screen();
 
-    s_bmp_screen = ui_create_sensor_page(
-        "BMP280",
-        "Waiting for BMP data...",
-        UI_BMP_COLOR,
-        &s_bmp_value_label
-    );
-
-    /* Existing MAX screen */
-
-    s_max_screen = ui_create_sensor_page(
-        "MAX30100",
-        "Waiting for MAX data...",
-        UI_MAX_COLOR,
-        &s_max_value_label
-    );
+    ui_build_max_screen();
 
     ui_build_bluetooth_screen();
 
     lv_screen_load(s_home_screen);
 
-    ESP_LOGI(TAG, "All six screens created");
+    ESP_LOGI(
+        TAG,
+        "All six screens created"
+    );
 
-    ESP_LOGI(TAG, "QMI motion dashboard initialized");
+    ESP_LOGI(
+        TAG,
+        "QMI motion dashboard initialized"
+    );
 
-    ESP_LOGI(TAG, "NEXUS UI initialized successfully");
+    ESP_LOGI(
+        TAG,
+        "BMP environment dashboard initialized"
+    );
+
+    ESP_LOGI(
+        TAG,
+        "MAX optical dashboard initialized"
+    );
+
+    ESP_LOGI(
+        TAG,
+        "NEXUS UI initialized successfully"
+    );
 
     return ESP_OK;
 }
 
-/* =========================================================
- * REGISTER CALLBACK
- * ========================================================= */
+/* =====================================================
+ * REGISTER APPLICATION CALLBACK
+ * ===================================================== */
 
 void ui_register_event_callback(
     ui_event_callback_t callback,
@@ -1064,9 +1593,9 @@ void ui_register_event_callback(
     s_event_user_data = user_data;
 }
 
-/* =========================================================
+/* =====================================================
  * SCREEN NAVIGATION
- * ========================================================= */
+ * ===================================================== */
 
 void ui_show_home(void)
 {
@@ -1110,9 +1639,9 @@ void ui_show_bluetooth(void)
     }
 }
 
-/* =========================================================
+/* =====================================================
  * UPDATE LABEL ONLY WHEN TEXT CHANGES
- * ========================================================= */
+ * ===================================================== */
 
 static void ui_update_label(
     lv_obj_t *label,
@@ -1122,14 +1651,70 @@ static void ui_update_label(
         return;
     }
 
-    if (strcmp(lv_label_get_text(label), text) != 0) {
+    if (strcmp(
+            lv_label_get_text(label),
+            text
+        ) != 0) {
+
         lv_label_set_text(label, text);
     }
 }
 
-/* =========================================================
- * UPDATE INDIVIDUAL MOTION VALUE
- * ========================================================= */
+/* =====================================================
+ * UPDATE LABEL COLOR ONLY WHEN REQUIRED
+ * ===================================================== */
+
+static void ui_update_label_color(
+    lv_obj_t *label,
+    uint32_t color)
+{
+    if (label == NULL) {
+        return;
+    }
+
+    lv_color_t new_color = lv_color_hex(color);
+
+    if (!lv_color_eq(
+            lv_obj_get_style_text_color(label, 0),
+            new_color
+        )) {
+
+        lv_obj_set_style_text_color(
+            label,
+            new_color,
+            0
+        );
+    }
+}
+
+/* =====================================================
+ * UPDATE LABEL FONT ONLY WHEN REQUIRED
+ * ===================================================== */
+
+static void ui_update_label_font(
+    lv_obj_t *label,
+    const lv_font_t *font)
+{
+    if (label == NULL || font == NULL) {
+        return;
+    }
+
+    if (lv_obj_get_style_text_font(
+            label,
+            0
+        ) != font) {
+
+        lv_obj_set_style_text_font(
+            label,
+            font,
+            0
+        );
+    }
+}
+
+/* =====================================================
+ * UPDATE INDIVIDUAL QMI VALUE
+ * ===================================================== */
 
 static void ui_update_motion_value(
     lv_obj_t *label,
@@ -1141,6 +1726,11 @@ static void ui_update_motion_value(
     }
 
     if (!available || !isfinite(value)) {
+
+        ui_update_label_font(
+            label,
+            &lv_font_montserrat_24
+        );
 
         ui_update_label(label, "--");
 
@@ -1156,25 +1746,24 @@ static void ui_update_motion_value(
         (double)value
     );
 
-    if (length < 0 || length >= (int)sizeof(text)) {
+    if (length < 0 ||
+        length >= (int)sizeof(text)) {
 
         ui_update_label(label, "--");
 
         return;
     }
 
-    /*
-     * Select a smaller font for longer values
-     * to prevent overlap between axis columns.
-     */
-
-    const lv_font_t *font = &lv_font_montserrat_24;
+    const lv_font_t *font =
+        &lv_font_montserrat_24;
 
     if (length > 5) {
+
         font = &lv_font_montserrat_18;
     }
 
     if (length > 7) {
+
         font = &lv_font_montserrat_14;
     }
 
@@ -1190,16 +1779,20 @@ static void ui_update_motion_value(
         font = &lv_font_montserrat_14;
     }
 
-    if (lv_obj_get_style_text_font(label, 0) != font) {
-        lv_obj_set_style_text_font(label, font, 0);
-    }
+    ui_update_label_font(
+        label,
+        font
+    );
 
-    ui_update_label(label, text);
+    ui_update_label(
+        label,
+        text
+    );
 }
 
-/* =========================================================
+/* =====================================================
  * PUBLIC QMI8658 UPDATE
- * ========================================================= */
+ * ===================================================== */
 
 void ui_set_qmi_values(
     bool available,
@@ -1221,10 +1814,9 @@ void ui_set_qmi_values(
             "QMI8658 - Active"
         );
 
-        lv_obj_set_style_text_color(
+        ui_update_label_color(
             s_qmi_status_label,
-            lv_color_hex(UI_SUCCESS_COLOR),
-            0
+            UI_SUCCESS_COLOR
         );
 
     } else {
@@ -1234,44 +1826,370 @@ void ui_set_qmi_values(
             "QMI8658 - Unavailable"
         );
 
-        lv_obj_set_style_text_color(
+        ui_update_label_color(
             s_qmi_status_label,
-            lv_color_hex(UI_MAX_COLOR),
-            0
+            UI_MAX_COLOR
         );
     }
 
     ui_update_motion_value(
-        s_accel_labels[0], available, ax
+        s_accel_labels[0],
+        available,
+        ax
     );
 
     ui_update_motion_value(
-        s_accel_labels[1], available, ay
+        s_accel_labels[1],
+        available,
+        ay
     );
 
     ui_update_motion_value(
-        s_accel_labels[2], available, az
+        s_accel_labels[2],
+        available,
+        az
     );
 
     ui_update_motion_value(
-        s_gyro_labels[0], available, gx
+        s_gyro_labels[0],
+        available,
+        gx
     );
 
     ui_update_motion_value(
-        s_gyro_labels[1], available, gy
+        s_gyro_labels[1],
+        available,
+        gy
     );
 
     ui_update_motion_value(
-        s_gyro_labels[2], available, gz
+        s_gyro_labels[2],
+        available,
+        gz
     );
 }
 
-/* =========================================================
+/* =====================================================
+ * BMP280 NUMERICAL UPDATE
+ * ===================================================== */
+
+static void ui_update_bmp_number(
+    lv_obj_t *label,
+    bool available,
+    float value,
+    const lv_font_t *default_font)
+{
+    if (label == NULL) {
+        return;
+    }
+
+    const lv_font_t *font = default_font;
+
+    char text[32];
+
+    uint32_t color = UI_TEXT_COLOR;
+
+    if (!available || !isfinite(value)) {
+
+        snprintf(
+            text,
+            sizeof(text),
+            "--"
+        );
+
+        color = UI_MUTED_COLOR;
+
+    } else {
+
+        int length = snprintf(
+            text,
+            sizeof(text),
+            "%.2f",
+            (double)value
+        );
+
+        if (length < 0 ||
+            length >= (int)sizeof(text)) {
+
+            snprintf(
+                text,
+                sizeof(text),
+                "--"
+            );
+
+            color = UI_MUTED_COLOR;
+
+        } else {
+
+            if (default_font ==
+                    &lv_font_montserrat_48 &&
+                length > 6) {
+
+                font = &lv_font_montserrat_36;
+            }
+
+            if (length > 8) {
+
+                font = &lv_font_montserrat_24;
+            }
+
+            if (length > 10) {
+
+                snprintf(
+                    text,
+                    sizeof(text),
+                    "%.2e",
+                    (double)value
+                );
+
+                font = &lv_font_montserrat_24;
+            }
+        }
+    }
+
+    ui_update_label_font(
+        label,
+        font
+    );
+
+    ui_update_label_color(
+        label,
+        color
+    );
+
+    ui_update_label(
+        label,
+        text
+    );
+}
+
+/* =====================================================
+ * PUBLIC BMP280 UPDATE
+ * ===================================================== */
+
+void ui_set_bmp_values(
+    bool available,
+    float temperature_c,
+    float pressure_hpa)
+{
+    if (s_bmp_status_label == NULL) {
+        return;
+    }
+
+    available = available &&
+                isfinite(temperature_c) &&
+                isfinite(pressure_hpa) &&
+                pressure_hpa > 0.0f;
+
+    if (available) {
+
+        ui_update_label(
+            s_bmp_status_label,
+            "BMP280 - Active"
+        );
+
+        ui_update_label_color(
+            s_bmp_status_label,
+            UI_SUCCESS_COLOR
+        );
+
+        ui_update_label(
+            s_bmp_hint_label,
+            "Ambient temperature"
+        );
+
+    } else {
+
+        ui_update_label(
+            s_bmp_status_label,
+            "BMP280 - Unavailable"
+        );
+
+        ui_update_label_color(
+            s_bmp_status_label,
+            UI_MAX_COLOR
+        );
+
+        ui_update_label(
+            s_bmp_hint_label,
+            "No sensor data"
+        );
+    }
+
+    ui_update_bmp_number(
+        s_bmp_temperature_label,
+        available,
+        temperature_c,
+        &lv_font_montserrat_48
+    );
+
+    ui_update_bmp_number(
+        s_bmp_pressure_label,
+        available,
+        pressure_hpa,
+        &lv_font_montserrat_36
+    );
+}
+
+/* =====================================================
+ * MAX30100 INDIVIDUAL NUMERICAL UPDATE
+ * ===================================================== */
+
+static void ui_update_max_number(
+    lv_obj_t *label,
+    bool available,
+    uint32_t value)
+{
+    if (label == NULL) {
+        return;
+    }
+
+    char text[24];
+
+    const lv_font_t *font =
+        &lv_font_montserrat_40;
+
+    uint32_t color = UI_TEXT_COLOR;
+
+    if (!available) {
+
+        snprintf(
+            text,
+            sizeof(text),
+            "--"
+        );
+
+        color = UI_MUTED_COLOR;
+
+    } else {
+
+        int length = snprintf(
+            text,
+            sizeof(text),
+            "%lu",
+            (unsigned long)value
+        );
+
+        if (length < 0 ||
+            length >= (int)sizeof(text)) {
+
+            snprintf(
+                text,
+                sizeof(text),
+                "--"
+            );
+
+            color = UI_MUTED_COLOR;
+
+        } else {
+
+            /* Prevent long readings from clipping */
+
+            if (length > 8) {
+
+                font = &lv_font_montserrat_28;
+
+            } else if (length > 6) {
+
+                font = &lv_font_montserrat_32;
+            }
+        }
+    }
+
+    ui_update_label_font(
+        label,
+        font
+    );
+
+    ui_update_label_color(
+        label,
+        color
+    );
+
+    ui_update_label(
+        label,
+        text
+    );
+}
+
+/* =====================================================
+ * PUBLIC MAX30100 UPDATE
+ * ===================================================== */
+
+void ui_set_max_values(
+    bool available,
+    uint32_t red,
+    uint32_t ir)
+{
+    if (s_max_status_label == NULL) {
+        return;
+    }
+
+    if (available) {
+
+        ui_update_label(
+            s_max_status_label,
+            "MAX30100 - Active"
+        );
+
+        ui_update_label_color(
+            s_max_status_label,
+            UI_SUCCESS_COLOR
+        );
+
+        ui_update_label(
+            s_max_red_hint,
+            "Raw optical reading"
+        );
+
+        ui_update_label(
+            s_max_ir_hint,
+            "Raw optical reading"
+        );
+
+    } else {
+
+        ui_update_label(
+            s_max_status_label,
+            "MAX30100 - Unavailable"
+        );
+
+        ui_update_label_color(
+            s_max_status_label,
+            UI_MAX_COLOR
+        );
+
+        ui_update_label(
+            s_max_red_hint,
+            "No sensor data"
+        );
+
+        ui_update_label(
+            s_max_ir_hint,
+            "No sensor data"
+        );
+    }
+
+    /* Independent RED channel */
+
+    ui_update_max_number(
+        s_max_red_label,
+        available,
+        red
+    );
+
+    /* Independent infrared channel */
+
+    ui_update_max_number(
+        s_max_ir_label,
+        available,
+        ir
+    );
+}
+
+/* =====================================================
  * LEGACY QMI TEXT INTERFACE
- *
- * Supports the previous formatted QMI text.
- * New application code uses ui_set_qmi_values().
- * ========================================================= */
+ * ===================================================== */
 
 void ui_set_qmi_text(const char *text)
 {
@@ -1292,8 +2210,12 @@ void ui_set_qmi_text(const char *text)
         "X: %f\n"
         "Y: %f\n"
         "Z: %f",
-        &ax, &ay, &az,
-        &gx, &gy, &gz
+        &ax,
+        &ay,
+        &az,
+        &gx,
+        &gy,
+        &gz
     );
 
     if (count == 6) {
@@ -1314,21 +2236,90 @@ void ui_set_qmi_text(const char *text)
     }
 }
 
-/* =========================================================
- * BMP AND MAX UPDATES
- * ========================================================= */
+/* =====================================================
+ * LEGACY BMP TEXT INTERFACE
+ * ===================================================== */
 
 void ui_set_bmp_text(const char *text)
 {
-    ui_update_label(s_bmp_value_label, text);
+    if (text == NULL) {
+        return;
+    }
+
+    float temperature;
+    float pressure;
+
+    int count = sscanf(
+        text,
+        "TEMPERATURE\n"
+        "%f C\n"
+        "PRESSURE\n"
+        "%f hPa",
+        &temperature,
+        &pressure
+    );
+
+    if (count == 2) {
+
+        ui_set_bmp_values(
+            true,
+            temperature,
+            pressure
+        );
+
+    } else {
+
+        ui_set_bmp_values(
+            false,
+            0.0f,
+            0.0f
+        );
+    }
 }
+
+/* =====================================================
+ * LEGACY MAX TEXT INTERFACE
+ * ===================================================== */
 
 void ui_set_max_text(const char *text)
 {
-    ui_update_label(s_max_value_label, text);
+    if (text == NULL) {
+        return;
+    }
+
+    unsigned long red = 0;
+    unsigned long ir = 0;
+
+    int count = sscanf(
+        text,
+        "OPTICAL SENSOR\n"
+        "RED: %lu\n"
+        "IR: %lu",
+        &red,
+        &ir
+    );
+
+    if (count == 2) {
+
+        ui_set_max_values(
+            true,
+            (uint32_t)red,
+            (uint32_t)ir
+        );
+
+    } else {
+
+        ui_set_max_values(
+            false,
+            0,
+            0
+        );
+    }
 }
 
-/* Backward compatibility */
+/* =====================================================
+ * BACKWARD COMPATIBILITY
+ * ===================================================== */
 
 void ui_set_sensor_text(const char *text)
 {

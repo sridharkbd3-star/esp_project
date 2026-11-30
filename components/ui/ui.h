@@ -1,8 +1,8 @@
-
 #ifndef UI_H
 #define UI_H
 
 #include <stdbool.h>
+#include <stdint.h>
 #include "esp_err.h"
 
 #ifdef __cplusplus
@@ -39,7 +39,7 @@ void ui_show_bmp(void);
 void ui_show_max(void);
 void ui_show_bluetooth(void);
 
-/* Structured QMI8658 update */
+/* QMI8658 structured update */
 
 void ui_set_qmi_values(
     bool available,
@@ -51,7 +51,23 @@ void ui_set_qmi_values(
     float gz
 );
 
-/* Existing sensor interfaces */
+/* BMP280 structured update */
+
+void ui_set_bmp_values(
+    bool available,
+    float temperature_c,
+    float pressure_hpa
+);
+
+/* MAX30100 structured update */
+
+void ui_set_max_values(
+    bool available,
+    uint32_t red,
+    uint32_t ir
+);
+
+/* Legacy sensor interfaces */
 
 void ui_set_qmi_text(const char *text);
 void ui_set_bmp_text(const char *text);
