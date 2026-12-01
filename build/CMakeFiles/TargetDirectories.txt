@@ -1064,6 +1064,13 @@ C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ble_service/CMa
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ble_service/CMakeFiles/install.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ble_service/CMakeFiles/install/local.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ble_service/CMakeFiles/install/strip.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/__idf_wifi_service.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/edit_cache.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/rebuild_cache.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/list_install_components.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/install.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/install/local.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/wifi_service/CMakeFiles/install/strip.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/espressif__esp_io_expander/CMakeFiles/__idf_espressif__esp_io_expander.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/espressif__esp_io_expander/CMakeFiles/edit_cache.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/espressif__esp_io_expander/CMakeFiles/rebuild_cache.dir

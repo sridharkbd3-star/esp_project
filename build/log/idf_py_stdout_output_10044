@@ -1,0 +1,576 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403821a6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  1 2026 13:29:04[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=162244h (1450564) map[0m
+[0;32mI (339) esp_image: segment 1: paddr=0017226c vaddr=3fca5600 size=0857ch ( 34172) load[0m
+[0;32mI (346) esp_image: segment 2: paddr=0017a7f0 vaddr=40374000 size=05828h ( 22568) load[0m
+[0;32mI (352) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aef8h (1421048) map[0m
+[0;32mI (607) esp_image: segment 4: paddr=002daf20 vaddr=40379828 size=1bcd8h (113880) load[0m
+[0;32mI (632) esp_image: segment 5: paddr=002f6c00 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (646) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (652) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (652) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (652) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (654) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (659) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (663) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (667) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (672) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (677) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (681) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (687) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (691) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (696) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (699) esp_psram: Speed: 80MHz[0m
+[0;32mI (702) cpu_start: Multicore app[0m
+[0;32mI (1137) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1145) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1146) cpu_start: Pro cpu start user code[0m
+[0;32mI (1146) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1148) app_init: Application information:[0m
+[0;32mI (1152) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1157) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1161) app_init: Compile time:     Dec  1 2026 20:11:14[0m
+[0;32mI (1166) app_init: ELF file SHA256:  99c7a75be...[0m
+[0;32mI (1171) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1175) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1178) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1183) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1187) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1193) heap_init: At 3FCB4490 len 00035280 (212 KiB): RAM[0m
+[0;32mI (1198) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1203) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1209) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1214) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1222) spi_flash: detected chip: generic[0m
+[0;32mI (1224) spi_flash: flash io: dio[0m
+[0;32mI (1228) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1234) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1249) main_task: Started on CPU0[0m
+[0;32mI (1249) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1259) main_task: Calling app_main()[0m
+[0;32mI (1259) APP: ========================================[0m
+[0;32mI (1269) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1269) APP: Memory-priority startup enabled[0m
+[0;32mI (1279) APP: ========================================[0m
+[0;32mI (1279) APP: Initial memory | Internal: 258447 | Largest: 163840 | DMA: 250659 | PSRAM: 8386156[0m
+[0;32mI (1289) BOARD: Board initialized[0m
+[0;32mI (1289) APP: After board init | Internal: 257523 | Largest: 163840 | DMA: 249735 | PSRAM: 8385820[0m
+[0;32mI (1299) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1309) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1319) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1319) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1319) I2C_SCANNER: I2C scan completed. Devices found: 3[0m
+[0;32mI (1319) DISPLAY: Initializing LCD[0m
+[0;32mI (1499) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1649) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1649) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1649) DISPLAY: Touch initialized[0m
+[0;32mI (1649) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1659) APP: After display init | Internal: 180167 | Largest: 94208 | DMA: 172379 | PSRAM: 8383888[0m
+[0;32mI (1659) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1929) UI: Nine screens created; password screen deferred[0m
+[0;32mI (1939) UI: QMI dashboard initialized[0m
+[0;32mI (1939) UI: BMP dashboard initialized[0m
+[0;32mI (1939) UI: MAX dashboard initialized[0m
+[0;32mI (1939) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1939) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1949) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1949) APP: After UI init | Internal: 131143 | Largest: 57344 | DMA: 123355 | PSRAM: 8383888[0m
+[0;32mI (1959) APP: GUI task started on Core 0[0m
+[0;32mI (1959) APP: GUI task created successfully[0m
+[0;32mI (2049) APP: After GUI task creation | Internal: 116251 | Largest: 40960 | DMA: 108463 | PSRAM: 8383888[0m
+[1;31mE (2069) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (2069) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (2069) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (2069) SPD2010: read_data(161): read data failed[0m
+[0;32mI (2149) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (2149) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (2149) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (2149) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (2149) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (2149) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (2159) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (2159) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (2169) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2169) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2169) APP: Sensor service initialized[0m
+[0;32mI (2179) APP: After sensor service | Internal: 109591 | Largest: 34816 | DMA: 101803 | PSRAM: 8383836[0m
+[0;32mI (2189) APP: Audio task started on Core 1[0m
+[0;32mI (2189) APP: After audio task | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2199) APP: Starting offline voice recognition[0m
+[0;32mI (2199) APP: Before voice recognition | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2209) VOICE_RECOGNITION: Before voice task creation | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2219) VOICE_RECOGNITION: Voice recognition task created successfully[0m
+[0;32mI (2219) VOICE_RECOGNITION: Voice recognition running on Core 1[0m
+[0;32mI (2229) APP: Voice recognition task created[0m
+[0;32mI (2239) VOICE_RECOGNITION: Voice task started | Internal: 96399 | Largest: 31744 | DMA: 88611 | PSRAM: 8383836[0m
+[0;32mI (2249) VOICE_RECOGNITION: Before microphone initialization | Internal: 96399 | Largest: 31744 | DMA: 88611 | PSRAM: 8383836[0m
+[0;32mI (2259) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2269) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (2269) VOICE_RECOGNITION: After microphone initialization | Internal: 87919 | Largest: 31744 | DMA: 80131 | PSRAM: 8383324[0m
+[0;32mI (2279) VOICE_RECOGNITION: Before MultiNet initialization | Internal: 87919 | Largest: 31744 | DMA: 80131 | PSRAM: 8383324[0m
+[0;32mI (2289) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2299) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2299) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2309) VOICE_RECOGNITION: Selected model: mn7_en[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3009) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3119) VOICE_RECOGNITION: 9 speech phrases registered successfully[0m
+[0;32mI (3119) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3129) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3129) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3139) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3139) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3149) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3149) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3159) MN_COMMAND: Command ID6, phrase ID6: open bluetooth[0m
+[0;32mI (3159) MN_COMMAND: Command ID6, phrase ID7: open bee el ee[0m
+[0;32mI (3169) MN_COMMAND: Command ID7, phrase ID8: open wi fi[0m
+[0;32mI (3169) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (3179) VOICE_RECOGNITION: Raw audio buffer in PSRAM: 4096 bytes[0m
+[0;32mI (3189) VOICE_RECOGNITION: MultiNet buffer in PSRAM: 1024 bytes[0m
+[0;32mI (3189) VOICE_RECOGNITION: After MultiNet initialization | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336548[0m
+[0;32mI (3199) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3209) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (3209) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (3219) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (3219) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (3229) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (3229) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (3239) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (3239) VOICE_RECOGNITION: 2. Open QMI / Open Motion[0m
+[0;32mI (3239) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (3249) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (3249) VOICE_RECOGNITION: 5. Go Back[0m
+[0;32mI (3249) VOICE_RECOGNITION: 6. Open Bluetooth / Open BLE[0m
+[0;32mI (3259) VOICE_RECOGNITION: 7. Open Wi-Fi[0m
+[0;32mI (3259) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3269) VOICE_RECOGNITION: Voice recognition ready | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336536[0m
+[0;32mI (5239) APP: After voice startup interval | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336568[0m
+[0;32mI (5239) APP: Initializing lightweight Wi-Fi service[0m
+[0;32mI (5239) WIFI_SERVICE: Before Wi-Fi service init | Internal: 68919 | Largest internal: 23552 | DMA: 61131 | PSRAM: 5331280[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi driver initialization deferred[0m
+[0;32mI (5269) WIFI_SERVICE: After Wi-Fi service init | Internal: 56979 | Largest internal: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5279) APP: Wi-Fi service ready; radio OFF[0m
+[0;32mI (5279) APP: After Wi-Fi service | Internal: 56923 | Largest: 19456 | DMA: 49135 | PSRAM: 5330224[0m
+[0;32mI (5289) APP: Before Bluetooth | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;33mW (5299) APP: Bluetooth startup skipped: insufficient internal memory[0m
+[0;33mW (5299) APP: Internal free: 56979, largest block: 19456[0m
+[0;32mI (5309) APP: After Bluetooth startup | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5319) APP: ========================================[0m
+[0;32mI (5319) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (5329) APP: GUI: READY[0m
+[0;32mI (5329) APP: Sensor service: READY[0m
+[0;32mI (5329) APP: Voice task: CREATED[0m
+[0;32mI (5339) APP: Bluetooth: UNAVAILABLE[0m
+[0;32mI (5339) APP: Wi-Fi: READY - RADIO OFF[0m
+[0;32mI (5339) APP: GUI assigned to Core 0[0m
+[0;32mI (5349) APP: Audio assigned to Core 1[0m
+[0;32mI (5349) APP: Final startup memory | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5359) APP: ========================================[0m
+[0;32mI (5359) main_task: Returned from app_main()[0m
+[0;32mI (8219) VOICE_RECOGNITION: Listening | Rate: 15923 Hz | Average: 459 | Peak: 5112 | Clipped: 0[0m
+[0;32mI (8219) VOICE_RECOGNITION: MultiNet processing: avg 13.04 ms, max 26.54 ms, frame 32.00 ms[0m
+[0;32mI (8229) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (13249) VOICE_RECOGNITION: Listening | Rate: 15977 Hz | Average: 480 | Peak: 12232 | Clipped: 0[0m
+[0;32mI (13249) VOICE_RECOGNITION: MultiNet processing: avg 13.33 ms, max 22.83 ms, frame 32.00 ms[0m
+[0;32mI (13259) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (13279) VOICE_RECOGNITION: ================================[0m
+[0;32mI (13279) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (13279) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (13289) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (13289) VOICE_RECOGNITION: Confidence: 0.238[0m
+[0;32mI (13299) VOICE_RECOGNITION: ================================[0m
+[0;32mI (13299) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (13319) APP: VOICE EVENT: 1[0m
+[0;32mI (13319) APP: State change: 0 -> 1[0m
+[0;32mI (13319) APP: Speaker active[0m
+[0;32mI (13319) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (13319) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (13319) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (13329) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (14099) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (14499) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (14899) APP: Speaker finished[0m
+[0;32mI (14899) VOICE_RECOGNITION: Before microphone initialization | Internal: 69607 | Largest: 19456 | DMA: 61819 | PSRAM: 5337052[0m
+[0;32mI (14899) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (14909) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (14909) VOICE_RECOGNITION: After microphone initialization | Internal: 61151 | Largest: 19456 | DMA: 53363 | PSRAM: 5336516[0m
+[0;32mI (14929) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (15549) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (15549) APP: State change: 1 -> 6[0m
+[0;32mI (19939) VOICE_RECOGNITION: Listening | Rate: 16032 Hz | Average: 827 | Peak: 32768 | Clipped: 69[0m
+[0;32mI (19939) VOICE_RECOGNITION: MultiNet processing: avg 15.08 ms, max 34.03 ms, frame 32.00 ms[0m
+[0;32mI (19949) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (20179) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (20179) APP: State change: 6 -> 7[0m
+[0;32mI (20179) APP: Wi-Fi screen opened[0m
+[0;32mI (21549) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (21549) APP: Wi-Fi requested: ON[0m
+[0;32mI (21549) APP: Before Wi-Fi ON request | Internal: 60271 | Largest: 19456 | DMA: 52483 | PSRAM: 5336516[0m
+[0;32mI (21559) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 60531 | Largest internal: 19456 | DMA: 52743 | PSRAM: 5336516[0m
+[0;32mI (21569) pp: pp rom version: e7ae62f[0m
+[0;32mI (21569) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (21579) wifi:wifi driver task: 3fce5c1c, prio:23, stack:6656, core=0[0m
+[0;32mI (21579) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (21579) wifi:wifi certification version: v7.0[0m
+[0;32mI (21589) wifi:config NVS flash: enabled[0m
+[0;32mI (21589) wifi:config nano formatting: disabled[0m
+[0;32mI (21599) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (21599) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (21599) wifi:Init management short buffer num: 32[0m
+[0;32mI (21609) wifi:Init static tx buffer num: 16[0m
+[0;32mI (21609) wifi:Init tx cache buffer num: 32[0m
+[0;33mW (21619) wifi:esf_buf_setup_static: alloc eb fail(10)[0m
+[0;32mI (21619) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (21629) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (21629) wifi:Deinit lldesc rx mblock:0[0m
+[0;33mW (21639) wifi_init: Failed to unregister Rx callbacks[0m
+[1;31mE (21639) wifi_init: Failed to deinit Wi-Fi driver (0x3001)[0m
+[1;31mE (21639) wifi_init: Failed to deinit Wi-Fi (0x3001)[0m
+[1;31mE (21649) WIFI_SERVICE: Wi-Fi driver initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (21649) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (21659) WIFI_SERVICE: Wi-Fi error | Internal: 49203 | Largest internal: 19456 | DMA: 41415 | PSRAM: 5336316[0m
+[1;31mE (21669) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (21669) WIFI_SERVICE: Wi-Fi error | Internal: 49143 | Largest internal: 19456 | DMA: 41355 | PSRAM: 5331028[0m
+[0;32mI (22849) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (22849) APP: Wi-Fi requested: ON[0m
+[0;32mI (22849) APP: Before Wi-Fi ON request | Internal: 48595 | Largest: 19456 | DMA: 40807 | PSRAM: 5336340[0m
+[0;32mI (22859) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 48875 | Largest internal: 19456 | DMA: 41087 | PSRAM: 5336340[0m
+[0;32mI (22869) pp: pp rom version: e7ae62f[0m
+[0;32mI (22869) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (22879) wifi:wifi driver task: 3fcbe528, prio:23, stack:6656, core=0[0m
+[0;32mI (22879) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (22879) wifi:wifi certification version: v7.0[0m
+[0;32mI (22889) wifi:config NVS flash: enabled[0m
+[0;32mI (22889) wifi:config nano formatting: disabled[0m
+[0;32mI (22899) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (22899) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (22899) wifi:Init management short buffer num: 32[0m
+[0;32mI (22909) wifi:Init static tx buffer num: 16[0m
+[0;32mI (22909) wifi:Init tx cache buffer num: 32[0m
+[0;33mW (22919) wifi:esf_buf_setup_static: alloc eb fail(10)[0m
+[0;32mI (22919) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (22929) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (22929) wifi:Deinit lldesc rx mblock:0[0m
+[0;33mW (22949) wifi_init: Failed to unregister Rx callbacks[0m
+[1;31mE (22949) wifi_init: Failed to deinit Wi-Fi driver (0x3001)[0m
+[1;31mE (22949) wifi_init: Failed to deinit Wi-Fi (0x3001)[0m
+[1;31mE (22949) WIFI_SERVICE: Wi-Fi driver initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (22959) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (22959) WIFI_SERVICE: Wi-Fi error | Internal: 48927 | Largest internal: 19456 | DMA: 41171 | PSRAM: 5332112[0m
+[1;31mE (22969) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (22969) WIFI_SERVICE: Wi-Fi error | Internal: 48927 | Largest internal: 19456 | DMA: 41139 | PSRAM: 5329996[0m
+[0;32mI (23699) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (23699) APP: Wi-Fi requested: ON[0m
+[0;32mI (23699) APP: Before Wi-Fi ON request | Internal: 48595 | Largest: 19456 | DMA: 40807 | PSRAM: 5336348[0m
+[0;32mI (23709) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 48875 | Largest internal: 19456 | DMA: 41087 | PSRAM: 5336348[0m
+[0;32mI (23709) pp: pp rom version: e7ae62f[0m
+[0;32mI (23719) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (23729) wifi:wifi driver task: 3fcbe528, prio:23, stack:6656, core=0[0m
+[0;32mI (23729) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (23729) wifi:wifi certification version: v7.0[0m
+[0;32mI (23739) wifi:config NVS flash: enabled[0m
+[0;32mI (23739) wifi:config nano formatting: disabled[0m
+[0;32mI (23739) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (23749) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (23749) wifi:Init management short buffer num: 32[0m
+[0;32mI (23759) wifi:Init static tx buffer num: 16[0m
+[0;32mI (23759) wifi:Init tx cache buffer num: 32[0m
+[0;33mW (23769) wifi:esf_buf_setup_static: alloc eb fail(10)[0m
+[0;32mI (23769) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (23769) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (23779) wifi:Deinit lldesc rx mblock:0[0m
+[0;33mW (23799) wifi_init: Failed to unregister Rx callbacks[0m
+[1;31mE (23799) wifi_init: Failed to deinit Wi-Fi driver (0x3001)[0m
+[1;31mE (23799) wifi_init: Failed to deinit Wi-Fi (0x3001)[0m
+[1;31mE (23799) WIFI_SERVICE: Wi-Fi driver initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (23809) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (23809) WIFI_SERVICE: Wi-Fi error | Internal: 48879 | Largest internal: 19456 | DMA: 41091 | PSRAM: 5336348[0m
+[1;31mE (23819) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (23819) WIFI_SERVICE: Wi-Fi error | Internal: 48879 | Largest internal: 19456 | DMA: 41091 | PSRAM: 5336348[0m
+[0;32mI (24959) VOICE_RECOGNITION: Listening | Rate: 16003 Hz | Average: 286 | Peak: 11612 | Clipped: 0[0m
+[0;32mI (24959) VOICE_RECOGNITION: MultiNet processing: avg 13.77 ms, max 29.94 ms, frame 32.00 ms[0m
+[0;32mI (24969) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (26189) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (26189) APP: Wi-Fi requested: ON[0m
+[0;32mI (26189) APP: Before Wi-Fi ON request | Internal: 48595 | Largest: 19456 | DMA: 40807 | PSRAM: 5336348[0m
+[0;32mI (26199) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 48875 | Largest internal: 19456 | DMA: 41087 | PSRAM: 5336348[0m
+[0;32mI (26209) pp: pp rom version: e7ae62f[0m
+[0;32mI (26209) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (26219) wifi:wifi driver task: 3fcbe528, prio:23, stack:6656, core=0[0m
+[0;32mI (26219) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (26219) wifi:wifi certification version: v7.0[0m
+[0;32mI (26229) wifi:config NVS flash: enabled[0m
+[0;32mI (26229) wifi:config nano formatting: disabled[0m
+[0;32mI (26239) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (26239) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (26239) wifi:Init management short buffer num: 32[0m
+[0;32mI (26249) wifi:Init static tx buffer num: 16[0m
+[0;32mI (26249) wifi:Init tx cache buffer num: 32[0m
+[0;33mW (26259) wifi:esf_buf_setup_static: alloc eb fail(10)[0m
+[0;32mI (26259) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (26269) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (26269) wifi:Deinit lldesc rx mblock:0[0m
+[0;33mW (26279) wifi_init: Failed to unregister Rx callbacks[0m
+[1;31mE (26279) wifi_init: Failed to deinit Wi-Fi driver (0x3001)[0m
+[1;31mE (26279) wifi_init: Failed to deinit Wi-Fi (0x3001)[0m
+[1;31mE (26289) WIFI_SERVICE: Wi-Fi driver initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (26289) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (26299) WIFI_SERVICE: Wi-Fi error | Internal: 49203 | Largest internal: 19456 | DMA: 41415 | PSRAM: 5336332[0m
+[1;31mE (26309) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (26309) WIFI_SERVICE: Wi-Fi error | Internal: 49203 | Largest internal: 19456 | DMA: 41415 | PSRAM: 5336332[0m
+[0;32mI (27329) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (27329) APP: Wi-Fi requested: ON[0m
+[0;32mI (27329) APP: Before Wi-Fi ON request | Internal: 48595 | Largest: 19456 | DMA: 40807 | PSRAM: 5336352[0m
+[0;32mI (27339) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 48875 | Largest internal: 19456 | DMA: 41087 | PSRAM: 5336352[0m
+[0;32mI (27349) pp: pp rom version: e7ae62f[0m
+[0;32mI (27349) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (27359) wifi:wifi driver task: 3fcbe528, prio:23, stack:6656, core=0[0m
+[0;32mI (27359) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (27359) wifi:wifi certification version: v7.0[0m
+[0;32mI (27369) wifi:config NVS flash: enabled[0m
+[0;32mI (27369) wifi:config nano formatting: disabled[0m
+[0;32mI (27379) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (27379) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (27379) wifi:Init management short buffer num: 32[0m
+[0;32mI (27389) wifi:Init static tx buffer num: 16[0m
+[0;32mI (27389) wifi:Init tx cache buffer num: 32[0m
+[0;33mW (27399) wifi:esf_buf_setup_static: alloc eb fail(10)[0m
+[0;32mI (27399) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (27409) wifi:Deinit lldesc rx mblock:0[0m
+[0;32mI (27409) wifi:Deinit lldesc rx mblock:0[0m
+[0;33mW (27429) wifi_init: Failed to unregister Rx callbacks[0m
+[1;31mE (27429) wifi_init: Failed to deinit Wi-Fi driver (0x3001)[0m
+[1;31mE (27429) wifi_init: Failed to deinit Wi-Fi (0x3001)[0m
+[1;31mE (27429) WIFI_SERVICE: Wi-Fi driver initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (27439) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (27439) WIFI_SERVICE: Wi-Fi error | Internal: 48819 | Largest internal: 19456 | DMA: 41031 | PSRAM: 5331064[0m
+[1;31mE (27449) WIFI_SERVICE: Wi-Fi error: ESP_ERR_NO_MEM[0m
+[0;32mI (27459) WIFI_SERVICE: Wi-Fi error | Internal: 48819 | Largest internal: 19456 | DMA: 41031 | PSRAM: 5330008[0m
+[0;32mI (29989) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 320 | Peak: 4408 | Clipped: 0[0m
+[0;32mI (29989) VOICE_RECOGNITION: MultiNet processing: avg 13.30 ms, max 24.80 ms, frame 32.00 ms[0m
+[0;32mI (29989) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (31009) VOICE_RECOGNITION: ================================[0m
+[0;32mI (31009) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (31009) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (31019) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (31019) VOICE_RECOGNITION: Confidence: 0.243[0m
+[0;32mI (31019) VOICE_RECOGNITION: ================================[0m
+[0;32mI (31029) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (31059) APP: VOICE EVENT: 5[0m
+[0;32mI (31059) APP: State change: 7 -> 6[0m
+[0;32mI (35009) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 360 | Peak: 15988 | Clipped: 0[0m
+[0;32mI (35009) VOICE_RECOGNITION: MultiNet processing: avg 13.19 ms, max 23.63 ms, frame 32.00 ms[0m
+[0;32mI (35019) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (40009) VOICE_RECOGNITION: Listening | Rate: 15974 Hz | Average: 203 | Peak: 2364 | Clipped: 0[0m
+[0;32mI (40009) VOICE_RECOGNITION: MultiNet processing: avg 12.93 ms, max 23.05 ms, frame 32.00 ms[0m
+[0;32mI (40019) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (45039) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 173 | Peak: 1324 | Clipped: 0[0m
+[0;32mI (45039) VOICE_RECOGNITION: MultiNet processing: avg 12.94 ms, max 23.19 ms, frame 32.00 ms[0m
+[0;32mI (45049) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (48749) VOICE_RECOGNITION: ================================[0m
+[0;32mI (48749) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (48749) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (48759) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (48759) VOICE_RECOGNITION: Confidence: 0.412[0m
+[0;32mI (48759) VOICE_RECOGNITION: ================================[0m
+[0;32mI (48769) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (48799) APP: VOICE EVENT: 5[0m
+[0;32mI (48799) APP: State change: 6 -> 1[0m
+[0;32mI (50059) VOICE_RECOGNITION: Listening | Rate: 16019 Hz | Average: 297 | Peak: 10184 | Clipped: 0[0m
+[0;32mI (50059) VOICE_RECOGNITION: MultiNet processing: avg 13.17 ms, max 22.80 ms, frame 32.00 ms[0m
+[0;32mI (50059) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (51559) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (51559) APP: State change: 1 -> 2[0m
+[0;32mI (51559) APP: Speaker active[0m
+[0;32mI (51559) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (51559) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (51569) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (51569) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (52939) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (53349) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (53749) APP: Speaker finished[0m
+[0;32mI (53759) VOICE_RECOGNITION: Before microphone initialization | Internal: 57511 | Largest: 19456 | DMA: 49723 | PSRAM: 5336860[0m
+[0;32mI (53759) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (53769) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (53769) VOICE_RECOGNITION: After microphone initialization | Internal: 49055 | Largest: 19456 | DMA: 41267 | PSRAM: 5336328[0m
+[0;32mI (53779) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (55919) VOICE_RECOGNITION: ================================[0m
+[0;32mI (55919) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (55919) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (55929) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (55929) VOICE_RECOGNITION: Confidence: 0.259[0m
+[0;32mI (55929) VOICE_RECOGNITION: ================================[0m
+[0;32mI (55939) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (55969) APP: VOICE EVENT: 5[0m
+[0;32mI (55969) APP: State change: 2 -> 1[0m
+[0;32mI (56889) APP: TOUCHSCREEN EVENT: 2[0m
+[0;32mI (56889) APP: State change: 1 -> 3[0m
+[0;32mI (56889) APP: Speaker active[0m
+[0;32mI (56889) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (56889) SPEAKER_TEST: Playing voice: Opened BMP[0m
+[0;32mI (56899) SPEAKER_TEST: Samples: 18048, duration: 1.13 seconds[0m
+[0;32mI (56899) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (58179) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (58569) SPEAKER_TEST: Voice playback completed: Opened BMP[0m
+[0;32mI (58969) APP: Speaker finished[0m
+[0;32mI (58969) VOICE_RECOGNITION: Before microphone initialization | Internal: 57491 | Largest: 19456 | DMA: 49703 | PSRAM: 5336852[0m
+[0;32mI (58969) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (58979) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (58979) VOICE_RECOGNITION: After microphone initialization | Internal: 49035 | Largest: 19456 | DMA: 41247 | PSRAM: 5336332[0m
+[0;32mI (58999) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (60109) VOICE_RECOGNITION: ================================[0m
+[0;32mI (60109) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (60109) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (60109) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (60119) VOICE_RECOGNITION: Confidence: 0.191[0m
+[0;32mI (60119) VOICE_RECOGNITION: ================================[0m
+[0;32mI (60129) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (60149) APP: VOICE EVENT: 5[0m
+[0;32mI (60149) APP: State change: 3 -> 1[0m
+[0;32mI (62189) VOICE_RECOGNITION: ================================[0m
+[0;32mI (62189) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (62189) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (62199) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (62199) VOICE_RECOGNITION: Confidence: 0.170[0m
+[0;32mI (62199) VOICE_RECOGNITION: ================================[0m
+[0;32mI (62209) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (62229) APP: VOICE EVENT: 5[0m
+[0;32mI (62229) APP: State change: 1 -> 0[0m
+[0;32mI (64009) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 491 | Peak: 11692 | Clipped: 0[0m
+[0;32mI (64009) VOICE_RECOGNITION: MultiNet processing: avg 12.42 ms, max 23.25 ms, frame 32.00 ms[0m
+[0;32mI (64009) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (64679) VOICE_RECOGNITION: ================================[0m
+[0;32mI (64679) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (64679) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (64689) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (64689) VOICE_RECOGNITION: Confidence: 0.210[0m
+[0;32mI (64689) VOICE_RECOGNITION: ================================[0m
+[0;32mI (64699) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (64729) APP: VOICE EVENT: 1[0m
+[0;32mI (64729) APP: State change: 0 -> 1[0m
+[0;32mI (64729) APP: Speaker active[0m
+[0;32mI (64729) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (64729) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (64729) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (64739) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (65509) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (65909) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (66309) APP: Speaker finished[0m
+[0;32mI (66319) VOICE_RECOGNITION: Before microphone initialization | Internal: 57491 | Largest: 19456 | DMA: 49703 | PSRAM: 5336856[0m
+[0;32mI (66319) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (66329) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (66329) VOICE_RECOGNITION: After microphone initialization | Internal: 49035 | Largest: 19456 | DMA: 41247 | PSRAM: 5336332[0m
+[0;32mI (66339) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (71369) VOICE_RECOGNITION: Listening | Rate: 15986 Hz | Average: 619 | Peak: 22660 | Clipped: 0[0m
+[0;32mI (71369) VOICE_RECOGNITION: MultiNet processing: avg 14.83 ms, max 23.75 ms, frame 32.00 ms[0m
+[0;32mI (71379) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (76389) VOICE_RECOGNITION: Listening | Rate: 16012 Hz | Average: 265 | Peak: 4324 | Clipped: 0[0m
+[0;32mI (76389) VOICE_RECOGNITION: MultiNet processing: avg 15.58 ms, max 23.11 ms, frame 32.00 ms[0m
+[0;32mI (76399) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (80159) VOICE_RECOGNITION: ================================[0m
+[0;32mI (80159) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (80159) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (80159) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (80169) VOICE_RECOGNITION: Confidence: 0.193[0m
+[0;32mI (80169) VOICE_RECOGNITION: ================================[0m
+[0;32mI (80179) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (80189) APP: VOICE EVENT: 5[0m
+[0;32mI (80189) APP: State change: 1 -> 0[0m
+[0;32mI (81399) VOICE_RECOGNITION: Listening | Rate: 16049 Hz | Average: 419 | Peak: 11040 | Clipped: 0[0m
+[0;32mI (81399) VOICE_RECOGNITION: MultiNet processing: avg 12.89 ms, max 22.89 ms, frame 32.00 ms[0m
+[0;32mI (81409) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (82049) VOICE_RECOGNITION: ================================[0m
+[0;32mI (82049) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (82049) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (82059) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (82059) VOICE_RECOGNITION: Confidence: 0.218[0m
+[0;32mI (82059) VOICE_RECOGNITION: ================================[0m
+[0;32mI (82069) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (82089) APP: VOICE EVENT: 1[0m
+[0;32mI (82089) APP: State change: 0 -> 1[0m
+[0;32mI (82089) APP: Speaker active[0m
+[0;32mI (82089) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (82089) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (82089) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (82099) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (82869) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (83269) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (83669) APP: Speaker finished[0m
+[0;32mI (83669) VOICE_RECOGNITION: Before microphone initialization | Internal: 57491 | Largest: 19456 | DMA: 49703 | PSRAM: 5336868[0m
+[0;32mI (83669) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (83679) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (83679) VOICE_RECOGNITION: After microphone initialization | Internal: 49035 | Largest: 19456 | DMA: 41247 | PSRAM: 5336332[0m
+[0;32mI (83699) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (86129) VOICE_RECOGNITION: ================================[0m
+[0;32mI (86129) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (86129) VOICE_RECOGNITION: Command ID: 2[0m
+[0;32mI (86129) VOICE_RECOGNITION: Command name: OPEN QMI[0m
+[0;32mI (86139) VOICE_RECOGNITION: Confidence: 0.141[0m
+[0;32mI (86139) VOICE_RECOGNITION: ================================[0m
+[0;32mI (86149) VOICE_RECOGNITION: Executing voice command: OPEN QMI[0m
+[0;32mI (86169) APP: VOICE EVENT: 2[0m
+[0;32mI (86169) APP: State change: 1 -> 2[0m
+[0;32mI (86169) APP: Speaker active[0m
+[0;32mI (86169) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (86169) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (86169) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (86179) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (87549) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (87949) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (88349) APP: Speaker finished[0m
+[0;32mI (88349) VOICE_RECOGNITION: Before microphone initialization | Internal: 57503 | Largest: 19456 | DMA: 49715 | PSRAM: 5336872[0m
+[0;32mI (88349) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (88359) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (88359) VOICE_RECOGNITION: After microphone initialization | Internal: 49047 | Largest: 19456 | DMA: 41259 | PSRAM: 5336332[0m
+[0;32mI (88379) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (90879) VOICE_RECOGNITION: ================================[0m
+[0;32mI (90879) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (90879) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (90889) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (90889) VOICE_RECOGNITION: Confidence: 0.189[0m
+[0;32mI (90889) VOICE_RECOGNITION: ================================[0m
+[0;32mI (90899) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (90949) APP: VOICE EVENT: 5[0m
+[0;32mI (90949) APP: State change: 2 -> 1[0m
+[0;32mI (92129) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (92129) APP: State change: 1 -> 0[0m
+[0;32mI (93399) VOICE_RECOGNITION: Listening | Rate: 15996 Hz | Average: 316 | Peak: 9316 | Clipped: 0[0m
+[0;32mI (93399) VOICE_RECOGNITION: MultiNet processing: avg 13.51 ms, max 36.42 ms, frame 32.00 ms[0m
+[0;32mI (93409) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (98429) VOICE_RECOGNITION: Listening | Rate: 15972 Hz | Average: 199 | Peak: 2312 | Clipped: 0[0m
+[0;32mI (98429) VOICE_RECOGNITION: MultiNet processing: avg 13.03 ms, max 22.87 ms, frame 32.00 ms[0m
+[0;32mI (98439) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (103449) VOICE_RECOGNITION: Listening | Rate: 16014 Hz | Average: 191 | Peak: 2216 | Clipped: 0[0m
+[0;32mI (103449) VOICE_RECOGNITION: MultiNet processing: avg 13.60 ms, max 22.67 ms, frame 32.00 ms[0m
+[0;32mI (103459) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (108459) VOICE_RECOGNITION: Listening | Rate: 15954 Hz | Average: 148 | Peak: 1172 | Clipped: 0[0m
+[0;32mI (108459) VOICE_RECOGNITION: MultiNet processing: avg 13.06 ms, max 23.11 ms, frame 32.00 ms[0m

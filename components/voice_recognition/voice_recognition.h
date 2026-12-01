@@ -9,11 +9,15 @@ extern "C" {
 #endif
 
 typedef enum {
-    VOICE_COMMAND_START = 1,
-    VOICE_COMMAND_QMI   = 2,
-    VOICE_COMMAND_MAX   = 3,
-    VOICE_COMMAND_BMP   = 4,
-    VOICE_COMMAND_BACK  = 5
+
+    VOICE_COMMAND_START     = 1,
+    VOICE_COMMAND_QMI       = 2,
+    VOICE_COMMAND_MAX       = 3,
+    VOICE_COMMAND_BMP       = 4,
+    VOICE_COMMAND_BACK      = 5,
+    VOICE_COMMAND_BLUETOOTH = 6,
+    VOICE_COMMAND_WIFI      = 7
+
 } voice_command_t;
 
 typedef void (*voice_command_callback_t)(

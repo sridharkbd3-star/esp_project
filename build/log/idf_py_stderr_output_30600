@@ -1,0 +1,271 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x42007fdc: s_test_psram at C:/esp/v5.5.6/esp-idf/components/esp_psram/system_layer/esp_psram.c:711
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x40385529: panic_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/panic.c:489
+--- 0x403854f1: esp_system_abort at C:/esp/v5.5.6/esp-idf/components/esp_system/port/esp_system_chip.c:87
+--- 0x4038e8dd: abort at C:/esp/v5.5.6/esp-idf/components/newlib/src/abort.c:38
+--- 0x4208a113: nimble_port_freertos_init at C:/esp/v5.5.6/esp-idf/components/bt/host/nimble/nimble/porting/npl/freertos/src/nimble_port_freertos.c:94
+--- 0x4207fb5b: ble_service_start at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ble_service/ble_service.c:1430
+--- 0x4200d7d7: app_init at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2576
+--- 0x4200c3bb: app_main at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/my_first_esp32.c:5
+--- 0x421592af: main_task at C:/esp/v5.5.6/esp-idf/components/freertos/app_startup.c:215
+--- 0x40386419: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x403856c9: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- ERROR: ClearCommError failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+--- Waiting for the device to reconnect--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+...........................
+

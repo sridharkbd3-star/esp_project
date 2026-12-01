@@ -1,0 +1,886 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42008066
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=161ad4h (1448660) map[0m
+[0;32mI (338) esp_image: segment 1: paddr=00171afc vaddr=3fca5400 size=0857ch ( 34172) load[0m
+[0;32mI (346) esp_image: segment 2: paddr=0017a080 vaddr=40374000 size=05f98h ( 24472) load[0m
+[0;32mI (352) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aa34h (1419828) map[0m
+[0;32mI (607) esp_image: segment 4: paddr=002daa5c vaddr=40379f98 size=1b3fch (111612) load[0m
+[0;32mI (632) esp_image: segment 5: paddr=002f5e60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (646) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (652) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (652) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (652) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (654) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (658) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (663) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (667) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (672) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (677) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (681) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (686) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (690) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (695) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (698) esp_psram: Speed: 80MHz[0m
+[0;32mI (701) cpu_start: Multicore app[0m
+[0;32mI (1137) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1145) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1146) cpu_start: Pro cpu start user code[0m
+[0;32mI (1146) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1148) app_init: Application information:[0m
+[0;32mI (1152) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1156) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1161) app_init: Compile time:     Nov 30 2026 20:44:56[0m
+[0;32mI (1166) app_init: ELF file SHA256:  d733bbd8e...[0m
+[0;32mI (1170) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1174) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1178) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1182) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1186) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1193) heap_init: At 3FCC4268 len 000254A8 (149 KiB): RAM[0m
+[0;32mI (1198) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1203) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1208) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1214) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1221) spi_flash: detected chip: generic[0m
+[0;32mI (1224) spi_flash: flash io: dio[0m
+[0;32mI (1227) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1234) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1249) main_task: Started on CPU0[0m
+[0;32mI (1249) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1259) main_task: Calling app_main()[0m
+[0;32mI (1259) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1269) BOARD: Board initialized[0m
+[0;32mI (1269) APP: Scanning I2C bus[0m
+[0;32mI (1269) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1279) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1289) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1289) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1289) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1299) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1299) DISPLAY: Initializing LCD[0m
+[0;32mI (1469) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1619) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1619) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1619) DISPLAY: Touch initialized[0m
+[0;32mI (1619) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1629) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1959) UI: All ten screens created[0m
+[0;32mI (1959) UI: QMI dashboard initialized[0m
+[0;32mI (1959) UI: BMP dashboard initialized[0m
+[0;32mI (1959) UI: MAX dashboard initialized[0m
+[0;32mI (1959) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1959) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1969) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1969) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1979) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1979) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1979) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1989) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1989) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1999) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1999) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1999) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2009) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2009) APP: Initializing Wi-Fi service[0m
+[0;32mI (2009) APP: Audio task started[0m
+[0;32mI (2029) pp: pp rom version: e7ae62f[0m
+[0;32mI (2029) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (2039) wifi:wifi driver task: 3fce6140, prio:23, stack:6656, core=0[0m
+[0;32mI (2039) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (2039) wifi:wifi certification version: v7.0[0m
+[0;32mI (2039) wifi:config NVS flash: enabled[0m
+[0;32mI (2039) wifi:config nano formatting: disabled[0m
+[0;32mI (2049) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2049) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2059) wifi:Init management short buffer num: 32[0m
+[0;32mI (2059) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2069) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (2069) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2069) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2079) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2079) wifi_init: rx ba win: 6[0m
+[0;32mI (2089) wifi_init: accept mbox: 6[0m
+[0;32mI (2089) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2089) wifi_init: udp mbox: 6[0m
+[0;32mI (2089) wifi_init: tcp mbox: 6[0m
+[0;32mI (2099) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2099) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2099) wifi_init: tcp mss: 1440[0m
+[0;32mI (2109) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2109) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2119) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (2119) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (2129) APP: Wi-Fi service initialized successfully[0m
+[0;32mI (2129) APP: Wi-Fi UI control enabled[0m
+[0;32mI (2129) APP: Wi-Fi waiting for user activation[0m
+[0;32mI (2139) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (2139) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (2149) BLE_SERVICE: Internal heap before BLE: 49427 bytes[0m
+[0;32mI (2149) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (2159) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (2159) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (2169) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (2179) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (2239) BLE_INIT: hci inits failed[0m
+
+[1;31mE (2239) BLE_INIT: nimble host init failed[0m
+
+[1;31mE (2239) BLE_SERVICE: NimBLE initialization failed: ESP_FAIL[0m
+[0;33mW (2239) APP: BLE service failed: ESP_FAIL[0m
+[0;32mI (2239) APP: Voice recognition started[0m
+[0;32mI (2239) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2249) APP: GUI task started[0m
+[0;32mI (2249) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2259) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2259) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (2249) APP: ========================================[0m
+[0;32mI (2379) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (2379) APP: QMI8658, BMP280 and MAX30100 UI ready[0m
+[0;32mI (2379) APP: Bluetooth service: Unavailable[0m
+[0;32mI (2379) APP: Wi-Fi service: Ready[0m
+[0;32mI (2379) APP: GUI task running on Core 0[0m
+[1;31mE (2389) lcd_panel.io.i2c: panel_io_i2c_rx_buffer(151): i2c transaction failed[0m
+[1;31mE (2399) SPD2010: read_tp_status_length(302): Rx failed[0m
+[1;31mE (2399) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (2409) SPD2010: read_data(161): read data failed[0m
+[0;32mI (2409) APP: Audio task assigned to Core 1[0m
+[0;32mI (2409) APP: ========================================[0m
+[0;32mI (2419) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3129) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3209) VOICE_RECOGNITION: Six phrases registered successfully[0m
+[0;32mI (3209) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3219) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3219) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3229) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3229) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3239) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3239) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3249) MN_COMMAND: ---------------------------------------------------------[0m
+
+[1;31mE (3249) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (3259) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (3269) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (3279) i2s_common: i2s_channel_disable(1378): the channel has not been enabled yet[0m
+[1;31mE (3279) VOICE_RECOGNITION: Microphone initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (3299) MN_COMMAND: esp_mn_commands_clear(69): The mn commands is not initialized[0m
+[0;32mI (15959) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (15959) APP: State change: 0 -> 1[0m
+[0;32mI (15959) APP: Speaker active[0m
+[0;32mI (15959) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (15959) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (15959) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (16739) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (17149) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (17549) APP: Speaker finished; microphone enabled[0m
+[0;32mI (21979) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (21979) APP: State change: 1 -> 5[0m
+[0;32mI (21979) APP: Bluetooth screen opened[0m
+[0;32mI (32739) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (32739) APP: State change: 5 -> 1[0m
+[0;32mI (33999) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (33999) APP: State change: 1 -> 6[0m
+[0;32mI (34869) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (34869) APP: State change: 6 -> 7[0m
+[0;32mI (34869) APP: Wi-Fi screen opened[0m
+[0;32mI (37269) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (37269) APP: Wi-Fi switch requested: ON[0m
+[0;32mI (37279) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (37279) wifi:enable tsf[0m
+[0;32mI (37279) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (37289) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (40819) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (40819) APP: State change: 7 -> 8[0m
+[0;32mI (40819) APP: Wi-Fi scan request accepted[0m
+[0;32mI (40889) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (43679) WIFI_SERVICE: Scan completed: 13 networks[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4201d6db  PS      : 0x00060230  A0      : 0x8201fab5  A1      : 0x3fcf3ab0  
+A2      : 0x00000000  A3      : 0x3fcf3ad0  A4      : 0x00000001  A5      : 0x3fcf3bb4  
+A6      : 0x00000080  A7      : 0x3fcb003c  A8      : 0x8201d6d5  A9      : 0x00000000  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x00004000  A13     : 0x00000000  
+A14     : 0x3fcba748  A15     : 0x000000b0  SAR     : 0x0000001e  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000008  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4201d6d8:0x3fcf3ab0 0x4201fab2:0x3fcf3ad0 0x420135c1:0x3fcf3be0 0x4201447e:0x3fcf3cf0 0x421412c9:0x3fcf3d30 0x4201592c:0x3fcf3d50 0x42015a2a:0x3fcf3d70 0x4201be52:0x3fcf3db0 0x4201bb19:0x3fcf3f10 0x4201c168:0x3fcf4000 0x4201c2ca:0x3fcf4020 0x4201c3d8:0x3fcf4050 0x4201c5ea:0x3fcf4090 0x4201c72e:0x3fcf40d0 0x42027f41:0x3fcf40f0 0x42027ff1:0x3fcf4110 0x4200e2ef:0x3fcf4130 0x4200d558:0x3fcf4150 0x403862e5:0x3fcf4180
+
+
+
+
+ELF file SHA256: d733bbd8e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40385599
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=161ad4h (1448660) map[0m
+[0;32mI (338) esp_image: segment 1: paddr=00171afc vaddr=3fca5400 size=0857ch ( 34172) load[0m
+[0;32mI (345) esp_image: segment 2: paddr=0017a080 vaddr=40374000 size=05f98h ( 24472) load[0m
+[0;32mI (351) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aa34h (1419828) map[0m
+[0;32mI (606) esp_image: segment 4: paddr=002daa5c vaddr=40379f98 size=1b3fch (111612) load[0m
+[0;32mI (631) esp_image: segment 5: paddr=002f5e60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (645) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (651) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (651) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (652) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (653) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (658) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (662) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (666) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (671) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (676) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (680) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (686) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (690) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (695) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (698) esp_psram: Speed: 80MHz[0m
+[0;32mI (701) cpu_start: Multicore app[0m
+[0;32mI (1136) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1145) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1145) cpu_start: Pro cpu start user code[0m
+[0;32mI (1145) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1147) app_init: Application information:[0m
+[0;32mI (1151) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1156) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1160) app_init: Compile time:     Nov 30 2026 20:44:56[0m
+[0;32mI (1165) app_init: ELF file SHA256:  d733bbd8e...[0m
+[0;32mI (1170) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1174) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1178) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1182) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1186) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1192) heap_init: At 3FCC4268 len 000254A8 (149 KiB): RAM[0m
+[0;32mI (1197) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1202) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1208) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1213) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1221) spi_flash: detected chip: generic[0m
+[0;32mI (1223) spi_flash: flash io: dio[0m
+[0;32mI (1227) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1233) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1248) main_task: Started on CPU0[0m
+[0;32mI (1248) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1258) main_task: Calling app_main()[0m
+[0;32mI (1258) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1268) BOARD: Board initialized[0m
+[0;32mI (1268) APP: Scanning I2C bus[0m
+[0;32mI (1268) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1278) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1298) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1298) DISPLAY: Initializing LCD[0m
+[0;32mI (1468) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1618) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1618) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1618) DISPLAY: Touch initialized[0m
+[0;32mI (1618) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1628) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1958) UI: All ten screens created[0m
+[0;32mI (1958) UI: QMI dashboard initialized[0m
+[0;32mI (1958) UI: BMP dashboard initialized[0m
+[0;32mI (1958) UI: MAX dashboard initialized[0m
+[0;32mI (1958) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1958) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1968) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1968) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1978) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1978) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1978) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1988) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1988) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1998) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1998) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1998) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2008) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2008) APP: Initializing Wi-Fi service[0m
+[0;32mI (2008) APP: Audio task started[0m
+[0;32mI (2028) pp: pp rom version: e7ae62f[0m
+[0;32mI (2028) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (2038) wifi:wifi driver task: 3fce6140, prio:23, stack:6656, core=0[0m
+[0;32mI (2038) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (2038) wifi:wifi certification version: v7.0[0m
+[0;32mI (2038) wifi:config NVS flash: enabled[0m
+[0;32mI (2038) wifi:config nano formatting: disabled[0m
+[0;32mI (2048) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2048) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2058) wifi:Init management short buffer num: 32[0m
+[0;32mI (2058) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2068) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (2068) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2068) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2078) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2078) wifi_init: rx ba win: 6[0m
+[0;32mI (2088) wifi_init: accept mbox: 6[0m
+[0;32mI (2088) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2088) wifi_init: udp mbox: 6[0m
+[0;32mI (2088) wifi_init: tcp mbox: 6[0m
+[0;32mI (2098) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp mss: 1440[0m
+[0;32mI (2108) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2108) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (2128) APP: Wi-Fi service initialized successfully[0m
+[0;32mI (2128) APP: Wi-Fi UI control enabled[0m
+[0;32mI (2128) APP: Wi-Fi waiting for user activation[0m
+[0;32mI (2138) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (2138) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (2148) BLE_SERVICE: Internal heap before BLE: 49427 bytes[0m
+[0;32mI (2148) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (2158) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (2158) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (2168) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (2178) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (2238) BLE_INIT: hci inits failed[0m
+
+[1;31mE (2238) BLE_INIT: nimble host init failed[0m
+
+[1;31mE (2238) BLE_SERVICE: NimBLE initialization failed: ESP_FAIL[0m
+[0;33mW (2238) APP: BLE service failed: ESP_FAIL[0m
+[0;32mI (2238) APP: Voice recognition started[0m
+[0;32mI (2238) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2248) APP: GUI task started[0m
+[0;32mI (2248) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2258) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2258) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (2248) APP: ========================================[0m
+[0;32mI (2368) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (2368) APP: QMI8658, BMP280 and MAX30100 UI ready[0m
+[0;32mI (2378) APP: Bluetooth service: Unavailable[0m
+[0;32mI (2378) APP: Wi-Fi service: Ready[0m
+[0;32mI (2378) APP: GUI task running on Core 0[0m
+[1;31mE (2388) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (2388) SPD2010: read_tp_status_length(300): Tx failed[0m
+[1;31mE (2398) SPD2010: tp_read_data(460): Read status length failed[0m
+[1;31mE (2398) SPD2010: read_data(161): read data failed[0m
+[0;32mI (2408) APP: Audio task assigned to Core 1[0m
+[0;32mI (2408) APP: ========================================[0m
+[0;32mI (2418) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3118) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3208) VOICE_RECOGNITION: Six phrases registered successfully[0m
+[0;32mI (3208) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3208) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3218) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3218) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3228) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3228) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3238) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3238) MN_COMMAND: ---------------------------------------------------------[0m
+
+[1;31mE (3248) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (3258) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (3258) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (3268) i2s_common: i2s_channel_disable(1378): the channel has not been enabled yet[0m
+[1;31mE (3278) VOICE_RECOGNITION: Microphone initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (3288) MN_COMMAND: esp_mn_commands_clear(69): The mn commands is not initialized[0m
+[0;32mI (7278) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (7278) APP: State change: 0 -> 1[0m
+[0;32mI (7278) APP: Speaker active[0m
+[0;32mI (7278) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (7278) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (7278) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (8058) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (8468) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (8498) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (8498) APP: State change: 1 -> 6[0m
+[0;32mI (8868) APP: Speaker finished; microphone enabled[0m
+[0;32mI (9128) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (9128) APP: State change: 6 -> 7[0m
+[0;32mI (9128) APP: Wi-Fi screen opened[0m
+[0;32mI (10688) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (10688) APP: Wi-Fi switch requested: ON[0m
+[0;32mI (10688) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (10688) wifi:enable tsf[0m
+[0;32mI (10698) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (10698) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (11468) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (11468) APP: State change: 7 -> 8[0m
+[0;32mI (11468) APP: Wi-Fi scan request accepted[0m
+[0;32mI (11538) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (14328) WIFI_SERVICE: Scan completed: 13 networks[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4201d6db  PS      : 0x00060230  A0      : 0x8201fab5  A1      : 0x3fcf3ab0  
+A2      : 0x00000000  A3      : 0x3fcf3ad0  A4      : 0x00000001  A5      : 0x3fcf3bb4  
+A6      : 0x00000080  A7      : 0x3fcb003c  A8      : 0x8201d6d5  A9      : 0x00000000  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x00004000  A13     : 0x00000000  
+A14     : 0x3fcba748  A15     : 0x000000b0  SAR     : 0x0000001e  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000008  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4201d6d8:0x3fcf3ab0 0x4201fab2:0x3fcf3ad0 0x420135c1:0x3fcf3be0 0x4201447e:0x3fcf3cf0 0x421412c9:0x3fcf3d30 0x4201592c:0x3fcf3d50 0x42015a2a:0x3fcf3d70 0x4201be52:0x3fcf3db0 0x4201bb19:0x3fcf3f10 0x4201c168:0x3fcf4000 0x4201c2ca:0x3fcf4020 0x4201c3d8:0x3fcf4050 0x4201c5ea:0x3fcf4090 0x4201c72e:0x3fcf40d0 0x42027f41:0x3fcf40f0 0x42027ff1:0x3fcf4110 0x4200e2ef:0x3fcf4130 0x4200d558:0x3fcf4150 0x403862e5:0x3fcf4180
+
+
+
+
+ELF file SHA256: d733bbd8e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40385599
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=161ad4h (1448660) map[0m
+[0;32mI (338) esp_image: segment 1: paddr=00171afc vaddr=3fca5400 size=0857ch ( 34172) load[0m
+[0;32mI (345) esp_image: segment 2: paddr=0017a080 vaddr=40374000 size=05f98h ( 24472) load[0m
+[0;32mI (351) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aa34h (1419828) map[0m
+[0;32mI (606) esp_image: segment 4: paddr=002daa5c vaddr=40379f98 size=1b3fch (111612) load[0m
+[0;32mI (631) esp_image: segment 5: paddr=002f5e60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (645) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (651) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (651) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (651) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (653) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (658) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (662) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (666) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (671) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (676) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (680) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (686) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (690) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (695) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (698) esp_psram: Speed: 80MHz[0m
+[0;32mI (701) cpu_start: Multicore app[0m
+[0;32mI (1136) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1144) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1145) cpu_start: Pro cpu start user code[0m
+[0;32mI (1145) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1147) app_init: Application information:[0m
+[0;32mI (1151) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1156) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1160) app_init: Compile time:     Nov 30 2026 20:44:56[0m
+[0;32mI (1165) app_init: ELF file SHA256:  d733bbd8e...[0m
+[0;32mI (1170) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1174) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1177) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1182) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1186) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1192) heap_init: At 3FCC4268 len 000254A8 (149 KiB): RAM[0m
+[0;32mI (1197) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1202) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1208) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1213) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1221) spi_flash: detected chip: generic[0m
+[0;32mI (1223) spi_flash: flash io: dio[0m
+[0;32mI (1227) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1233) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1248) main_task: Started on CPU0[0m
+[0;32mI (1248) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1258) main_task: Calling app_main()[0m
+[0;32mI (1258) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1268) BOARD: Board initialized[0m
+[0;32mI (1268) APP: Scanning I2C bus[0m
+[0;32mI (1268) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1278) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1298) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1298) DISPLAY: Initializing LCD[0m
+[0;32mI (1468) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1618) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1618) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1618) DISPLAY: Touch initialized[0m
+[0;32mI (1618) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1628) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1958) UI: All ten screens created[0m
+[0;32mI (1958) UI: QMI dashboard initialized[0m
+[0;32mI (1958) UI: BMP dashboard initialized[0m
+[0;32mI (1958) UI: MAX dashboard initialized[0m
+[0;32mI (1958) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1958) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1968) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1968) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1978) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1978) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1978) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1988) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1988) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1998) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1998) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1998) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2008) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2008) APP: Initializing Wi-Fi service[0m
+[0;32mI (2008) APP: Audio task started[0m
+[0;32mI (2028) pp: pp rom version: e7ae62f[0m
+[0;32mI (2028) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (2038) wifi:wifi driver task: 3fce6140, prio:23, stack:6656, core=0[0m
+[0;32mI (2038) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (2038) wifi:wifi certification version: v7.0[0m
+[0;32mI (2038) wifi:config NVS flash: enabled[0m
+[0;32mI (2038) wifi:config nano formatting: disabled[0m
+[0;32mI (2048) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2048) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2058) wifi:Init management short buffer num: 32[0m
+[0;32mI (2058) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2068) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (2068) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2068) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2078) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2078) wifi_init: rx ba win: 6[0m
+[0;32mI (2088) wifi_init: accept mbox: 6[0m
+[0;32mI (2088) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2088) wifi_init: udp mbox: 6[0m
+[0;32mI (2088) wifi_init: tcp mbox: 6[0m
+[0;32mI (2098) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp mss: 1440[0m
+[0;32mI (2108) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2108) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (2128) APP: Wi-Fi service initialized successfully[0m
+[0;32mI (2128) APP: Wi-Fi UI control enabled[0m
+[0;32mI (2128) APP: Wi-Fi waiting for user activation[0m
+[0;32mI (2138) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (2138) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (2148) BLE_SERVICE: Internal heap before BLE: 49427 bytes[0m
+[0;32mI (2148) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (2158) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (2158) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (2168) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (2178) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (2238) BLE_INIT: hci inits failed[0m
+
+[1;31mE (2238) BLE_INIT: nimble host init failed[0m
+
+[1;31mE (2238) BLE_SERVICE: NimBLE initialization failed: ESP_FAIL[0m
+[0;33mW (2238) APP: BLE service failed: ESP_FAIL[0m
+[0;32mI (2238) APP: Voice recognition started[0m
+[0;32mI (2248) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2248) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2248) APP: GUI task started[0m
+[0;32mI (2258) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2268) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (2248) APP: ========================================[0m
+[0;32mI (2378) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (2378) APP: QMI8658, BMP280 and MAX30100 UI ready[0m
+[0;32mI (2378) APP: Bluetooth service: Unavailable[0m
+[0;32mI (2388) APP: Wi-Fi service: Ready[0m
+[0;32mI (2388) APP: GUI task running on Core 0[0m
+[0;32mI (2398) APP: Audio task assigned to Core 1[0m
+[0;32mI (2398) APP: ========================================[0m
+[0;32mI (2398) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3128) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3218) VOICE_RECOGNITION: Six phrases registered successfully[0m
+[0;32mI (3218) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3218) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3218) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3228) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3228) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3238) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3238) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3248) MN_COMMAND: ---------------------------------------------------------[0m
+
+[1;31mE (3258) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (3258) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (3268) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (3278) i2s_common: i2s_channel_disable(1378): the channel has not been enabled yet[0m
+[1;31mE (3288) VOICE_RECOGNITION: Microphone initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (3298) MN_COMMAND: esp_mn_commands_clear(69): The mn commands is not initialized[0m
+[0;32mI (64768) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (64768) APP: State change: 0 -> 1[0m
+[0;32mI (64768) APP: Speaker active[0m
+[0;32mI (64768) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (64768) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (64768) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (65548) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (65958) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (65988) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (65988) APP: State change: 1 -> 6[0m
+[0;32mI (66358) APP: Speaker finished; microphone enabled[0m
+[0;32mI (73178) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (73178) APP: State change: 6 -> 7[0m
+[0;32mI (73178) APP: Wi-Fi screen opened[0m
+[0;32mI (76338) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (76338) APP: Wi-Fi switch requested: ON[0m
+[0;32mI (76348) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (76348) wifi:enable tsf[0m
+[0;32mI (76348) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (76358) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (85448) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (85448) APP: State change: 7 -> 8[0m
+[0;32mI (85448) APP: Wi-Fi scan request accepted[0m
+[0;32mI (85518) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (88308) WIFI_SERVICE: Scan completed: 15 networks[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4201d6db  PS      : 0x00060230  A0      : 0x8201fab5  A1      : 0x3fcf3ab0  
+A2      : 0x00000000  A3      : 0x3fcf3ad0  A4      : 0x00000001  A5      : 0x3fcf3bb4  
+A6      : 0x00000080  A7      : 0x3fcb003c  A8      : 0x8201d6d5  A9      : 0x00000000  
+A10     : 0x00000000  A11     : 0x00000000  A12     : 0x00004000  A13     : 0x00000000  
+A14     : 0x3fcba748  A15     : 0x000000b0  SAR     : 0x0000001e  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000008  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4201d6d8:0x3fcf3ab0 0x4201fab2:0x3fcf3ad0 0x420135c1:0x3fcf3be0 0x4201447e:0x3fcf3cf0 0x421412c9:0x3fcf3d30 0x4201592c:0x3fcf3d50 0x42015a2a:0x3fcf3d70 0x4201be52:0x3fcf3db0 0x4201bb19:0x3fcf3f10 0x4201c168:0x3fcf4000 0x4201c2ca:0x3fcf4020 0x4201c3d8:0x3fcf4050 0x4201c5ea:0x3fcf4090 0x4201c72e:0x3fcf40d0 0x42027f41:0x3fcf40f0 0x42027ff1:0x3fcf4110 0x4200e2ef:0x3fcf4130 0x4200d558:0x3fcf4150 0x403862e5:0x3fcf4180
+
+
+
+
+ELF file SHA256: d733bbd8e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40385599
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov 25 2026 12:21:52[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (38) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (57) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=161ad4h (1448660) map[0m
+[0;32mI (338) esp_image: segment 1: paddr=00171afc vaddr=3fca5400 size=0857ch ( 34172) load[0m
+[0;32mI (345) esp_image: segment 2: paddr=0017a080 vaddr=40374000 size=05f98h ( 24472) load[0m
+[0;32mI (351) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aa34h (1419828) map[0m
+[0;32mI (606) esp_image: segment 4: paddr=002daa5c vaddr=40379f98 size=1b3fch (111612) load[0m
+[0;32mI (631) esp_image: segment 5: paddr=002f5e60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (645) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (651) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (651) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (651) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (653) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (658) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (662) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (666) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (671) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (676) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (680) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (686) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (690) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (695) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (698) esp_psram: Speed: 80MHz[0m
+[0;32mI (701) cpu_start: Multicore app[0m
+[0;32mI (1136) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1144) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1145) cpu_start: Pro cpu start user code[0m
+[0;32mI (1145) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1147) app_init: Application information:[0m
+[0;32mI (1151) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1156) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1160) app_init: Compile time:     Nov 30 2026 20:44:56[0m
+[0;32mI (1165) app_init: ELF file SHA256:  d733bbd8e...[0m
+[0;32mI (1170) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1174) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1177) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1182) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1186) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1192) heap_init: At 3FCC4268 len 000254A8 (149 KiB): RAM[0m
+[0;32mI (1197) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1202) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1208) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1213) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1221) spi_flash: detected chip: generic[0m
+[0;32mI (1223) spi_flash: flash io: dio[0m
+[0;32mI (1227) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1233) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1248) main_task: Started on CPU0[0m
+[0;32mI (1248) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1258) main_task: Calling app_main()[0m
+[0;32mI (1258) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1268) BOARD: Board initialized[0m
+[0;32mI (1268) APP: Scanning I2C bus[0m
+[0;32mI (1268) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1278) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1288) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1298) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1298) DISPLAY: Initializing LCD[0m
+[0;32mI (1468) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1618) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1618) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1618) DISPLAY: Touch initialized[0m
+[0;32mI (1618) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1628) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1958) UI: All ten screens created[0m
+[0;32mI (1958) UI: QMI dashboard initialized[0m
+[0;32mI (1958) UI: BMP dashboard initialized[0m
+[0;32mI (1958) UI: MAX dashboard initialized[0m
+[0;32mI (1958) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1958) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1968) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1968) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (1978) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (1978) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (1978) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (1988) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (1988) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (1998) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (1998) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (1998) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2008) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2008) APP: Initializing Wi-Fi service[0m
+[0;32mI (2008) APP: Audio task started[0m
+[0;32mI (2028) pp: pp rom version: e7ae62f[0m
+[0;32mI (2028) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (2038) wifi:wifi driver task: 3fce6140, prio:23, stack:6656, core=0[0m
+[0;32mI (2038) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (2038) wifi:wifi certification version: v7.0[0m
+[0;32mI (2038) wifi:config NVS flash: enabled[0m
+[0;32mI (2038) wifi:config nano formatting: disabled[0m
+[0;32mI (2048) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (2048) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (2058) wifi:Init management short buffer num: 32[0m
+[0;32mI (2058) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (2068) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (2068) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (2068) wifi:Init static rx buffer num: 10[0m
+[0;32mI (2078) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (2078) wifi_init: rx ba win: 6[0m
+[0;32mI (2088) wifi_init: accept mbox: 6[0m
+[0;32mI (2088) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2088) wifi_init: udp mbox: 6[0m
+[0;32mI (2088) wifi_init: tcp mbox: 6[0m
+[0;32mI (2098) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2098) wifi_init: tcp mss: 1440[0m
+[0;32mI (2108) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2108) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (2118) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (2128) APP: Wi-Fi service initialized successfully[0m
+[0;32mI (2128) APP: Wi-Fi UI control enabled[0m
+[0;32mI (2128) APP: Wi-Fi waiting for user activation[0m
+[0;32mI (2138) APP: Starting Bluetooth Low Energy service[0m
+[0;32mI (2138) BLE_SERVICE: Initializing BLE service[0m
+[0;32mI (2148) BLE_SERVICE: Internal heap before BLE: 49427 bytes[0m
+[0;32mI (2148) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (2158) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (2158) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (2168) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (2178) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[1;31mE (2228) BLE_INIT: hci inits failed[0m
+
+[1;31mE (2238) BLE_INIT: nimble host init failed[0m
+
+[1;31mE (2238) BLE_SERVICE: NimBLE initialization failed: ESP_FAIL[0m
+[0;33mW (2238) APP: BLE service failed: ESP_FAIL[0m
+[0;32mI (2238) APP: Voice recognition started[0m
+[0;32mI (2238) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2238) APP: GUI task started[0m
+[0;32mI (2248) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2258) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2258) VOICE_RECOGNITION: Selected model: mn7_en[0m
+[0;32mI (2238) APP: ========================================[0m
+[0;32mI (2368) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (2368) APP: QMI8658, BMP280 and MAX30100 UI ready[0m
+[0;32mI (2368) APP: Bluetooth service: Unavailable[0m
+[0;32mI (2378) APP: Wi-Fi service: Ready[0m
+[0;32mI (2378) APP: GUI task running on Core 0[0m
+[0;32mI (2378) APP: Audio task assigned to Core 1[0m
+[0;32mI (2388) APP: ========================================[0m
+[0;32mI (2388) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3118) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3208) VOICE_RECOGNITION: Six phrases registered successfully[0m
+[0;32mI (3208) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3208) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3218) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3218) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3228) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3228) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3238) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3238) MN_COMMAND: ---------------------------------------------------------[0m
+
+[1;31mE (3248) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (3248) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (3258) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (3268) i2s_common: i2s_channel_disable(1378): the channel has not been enabled yet[0m
+[1;31mE (3278) VOICE_RECOGNITION: Microphone initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (3288) MN_COMMAND: esp_mn_commands_clear(69): The mn commands is not initialized[0m

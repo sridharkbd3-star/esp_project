@@ -198,6 +198,7 @@ $<TARGET_FILE:idf::voice_recognition>
 $<TARGET_FILE:__idf_espressif__esp-sr>
 $<TARGET_FILE:idf::ble_service>
 $<TARGET_FILE:__idf_sensor_service>
+$<TARGET_FILE:idf::wifi_service>
 $<TARGET_FILE:idf::espressif__esp_io_expander>
 $<TARGET_FILE:idf::main>
 $<TARGET_FILE:__idf_display>
@@ -207,4 +208,5 @@ $<TARGET_FILE:__idf_speaker_test>
 $<TARGET_FILE:__idf_microphone>
 $<TARGET_FILE:__idf_voice_recognition>
 $<TARGET_FILE:__idf_ble_service>
+$<TARGET_FILE:__idf_wifi_service>
 $<TARGET_FILE:__idf_espressif__esp_io_expander>

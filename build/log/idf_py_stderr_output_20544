@@ -1,0 +1,86 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM4 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM4 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x42008066: s_test_psram at C:/esp/v5.5.6/esp-idf/components/esp_psram/system_layer/esp_psram.c:706
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4201d6db: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x4201d6d8: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x4201fab2: lv_draw_rect at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw_rect.c:275
+--- 0x420135c1: lv_obj_draw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1650
+--- 0x4201447e: lv_obj_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1980
+--- 0x421412c9: lv_obj_event_base at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:96
+--- 0x4201592c: event_send_core at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:367
+--- 0x42015a2a: lv_obj_send_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:70
+--- 0x4201be52: lv_obj_redraw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:132
+--- 0x4201bb19: lv_obj_refr at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:537
+--- 0x4201c168: refr_obj_and_children at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1140
+--- 0x4201c2ca: refr_configured_layer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1104
+--- 0x4201c3d8: refr_area at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:945
+--- 0x4201c5ea: refr_invalid_areas at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:846
+--- 0x4201c72e: lv_display_refr_timer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:431
+--- 0x42027f41: lv_timer_exec at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:355
+--- 0x42027ff1: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:102
+--- 0x4200e2ef: display_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/display/display.c:743
+--- 0x4200d558: app_gui_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2326
+--- 0x403862e5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40385599: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4201d6db: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x4201d6d8: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x4201fab2: lv_draw_rect at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw_rect.c:275
+--- 0x420135c1: lv_obj_draw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1650
+--- 0x4201447e: lv_obj_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1980
+--- 0x421412c9: lv_obj_event_base at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:96
+--- 0x4201592c: event_send_core at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:367
+--- 0x42015a2a: lv_obj_send_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:70
+--- 0x4201be52: lv_obj_redraw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:132
+--- 0x4201bb19: lv_obj_refr at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:537
+--- 0x4201c168: refr_obj_and_children at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1140
+--- 0x4201c2ca: refr_configured_layer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1104
+--- 0x4201c3d8: refr_area at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:945
+--- 0x4201c5ea: refr_invalid_areas at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:846
+--- 0x4201c72e: lv_display_refr_timer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:431
+--- 0x42027f41: lv_timer_exec at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:355
+--- 0x42027ff1: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:102
+--- 0x4200e2ef: display_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/display/display.c:743
+--- 0x4200d558: app_gui_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2326
+--- 0x403862e5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40385599: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4201d6db: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x40056f5c: memcpy in ROM
+--- 0x40056f72: memcpy in ROM
+--- 0x4201d6d8: lv_draw_add_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw.c:100
+--- 0x4201fab2: lv_draw_rect at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/draw/lv_draw_rect.c:275
+--- 0x420135c1: lv_obj_draw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1650
+--- 0x4201447e: lv_obj_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj.c:1980
+--- 0x421412c9: lv_obj_event_base at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:96
+--- 0x4201592c: event_send_core at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:367
+--- 0x42015a2a: lv_obj_send_event at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_obj_event.c:70
+--- 0x4201be52: lv_obj_redraw at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:132
+--- 0x4201bb19: lv_obj_refr at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:537
+--- 0x4201c168: refr_obj_and_children at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1140
+--- 0x4201c2ca: refr_configured_layer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:1104
+--- 0x4201c3d8: refr_area at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:945
+--- 0x4201c5ea: refr_invalid_areas at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:846
+--- 0x4201c72e: lv_display_refr_timer at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/core/lv_refr.c:431
+--- 0x42027f41: lv_timer_exec at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:355
+--- 0x42027ff1: lv_timer_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/src/misc/lv_timer.c:102
+--- 0x4200e2ef: display_handler at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/display/display.c:743
+--- 0x4200d558: app_gui_task at C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/main/app.c:2326
+--- 0x403862e5: vPortTaskWrapper at C:/esp/v5.5.6/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40385599: esp_restart_noos at C:/esp/v5.5.6/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:164
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8918: call_start_cpu0 at C:/esp/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- ERROR: ClearCommError failed (PermissionError(13, 'The device does not recognize the command.', None, 22))
+--- Waiting for the device to reconnect.............................................................................................................................
+

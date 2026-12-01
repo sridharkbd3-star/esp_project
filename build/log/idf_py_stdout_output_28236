@@ -1,0 +1,63 @@
+Command: ninja all
+[1/17] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D "C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\esp-idf\esptool_py" && C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:/esp/v5.5.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin""
+Bootloader binary size 0x4ff0 bytes. 0x3010 bytes (38%) free.
+[2/17] No install step for 'bootloader'
+[3/17] Completed 'bootloader'
+[4/17] Building C object esp-idf/voice_recognition/CMakeFiles/__idf_voice_recognition.dir/voice_recognition.c.obj
+[5/17] Linking C static library esp-idf\voice_recognition\libvoice_recognition.a
+[6/17] Building C object esp-idf/ui/CMakeFiles/__idf_ui.dir/ui.c.obj
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c: In function 'ui_create_back_button':
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:658:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+  658 |     lv_obj_add_flag(
+      |     ^~~~~~~~~~~~~~~
+In file included from C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/lvgl.h:21,
+                 from C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/lvgl.h:1,
+                 from C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:11:
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/core/lv_obj.h:239:6: note: declared here
+  239 | void lv_obj_add_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c: In function 'ui_create_dashboard_tile':
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:999:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+  999 |     lv_obj_add_flag(
+      |     ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/core/lv_obj.h:239:6: note: declared here
+  239 | void lv_obj_add_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c: In function 'ui_create_wifi_network_item':
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:2442:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+ 2442 |     lv_obj_add_flag(button, LV_OBJ_FLAG_HIDDEN);
+      |     ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/core/lv_obj.h:239:6: note: declared here
+  239 | void lv_obj_add_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c: In function 'ui_render_wifi_page':
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:2455:13: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+ 2455 |             lv_obj_add_flag(row, LV_OBJ_FLAG_HIDDEN);
+      |             ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/core/lv_obj.h:239:6: note: declared here
+  239 | void lv_obj_add_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/components/ui/ui.c:2468:9: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+ 2468 |         lv_obj_remove_flag(row, LV_OBJ_FLAG_HIDDEN);
+      |         ^~~~~~~~~~~~~~~~~~
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/managed_components/lvgl__lvgl/include/lvgl/core/lv_obj.h:248:6: note: declared here
+  248 | void lv_obj_remove_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~~~~
+[7/17] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj
+[8/17] Linking C static library esp-idf\ui\libui.a
+[9/17] Building C object esp-idf/wifi_service/CMakeFiles/__idf_wifi_service.dir/wifi_service.c.obj
+[10/17] Building C object esp-idf/ble_service/CMakeFiles/__idf_ble_service.dir/ble_service.c.obj
+[11/17] Linking C static library esp-idf\ble_service\libble_service.a
+[12/17] Linking C static library esp-idf\wifi_service\libwifi_service.a
+[13/17] Linking C static library esp-idf\main\libmain.a
+[14/17] Generating esp-idf/esp_system/ld/sections.ld
+[15/17] Linking CXX executable my_first_esp32.elf
+[16/17] Generating binary image from built executable
+esptool.py v4.12.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/my_first_esp32.bin
+[17/17] C:\Windows\system32\cmd.exe /C "cd /D "C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\esp-idf\esptool_py" && C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:/esp/v5.5.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/partition_table/partition-table.bin" "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/my_first_esp32.bin""
+my_first_esp32.bin binary size 0x2d5c60 bytes. Smallest app partition is 0x400000 bytes. 0x12a3a0 bytes (29%) free.

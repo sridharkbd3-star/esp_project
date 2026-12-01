@@ -17,6 +17,7 @@ idf_component_register(
         esp_driver_i2c
         voice_recognition
         ble_service
+        wifi_service
         freertos
         log
 )

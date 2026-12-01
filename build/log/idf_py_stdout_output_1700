@@ -1,0 +1,1954 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42008041
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  1 2026 13:29:04[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=162244h (1450564) map[0m
+[0;32mI (339) esp_image: segment 1: paddr=0017226c vaddr=3fca5600 size=0857ch ( 34172) load[0m
+[0;32mI (346) esp_image: segment 2: paddr=0017a7f0 vaddr=40374000 size=05828h ( 22568) load[0m
+[0;32mI (352) esp_image: segment 3: paddr=00180020 vaddr=42000020 size=15aef8h (1421048) map[0m
+[0;32mI (607) esp_image: segment 4: paddr=002daf20 vaddr=40379828 size=1bcd8h (113880) load[0m
+[0;32mI (632) esp_image: segment 5: paddr=002f6c00 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (646) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (652) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (652) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (652) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (654) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (659) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (663) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (667) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (672) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (677) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (681) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (687) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (691) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (696) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (699) esp_psram: Speed: 80MHz[0m
+[0;32mI (702) cpu_start: Multicore app[0m
+[0;32mI (1137) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1145) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1146) cpu_start: Pro cpu start user code[0m
+[0;32mI (1146) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1148) app_init: Application information:[0m
+[0;32mI (1152) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1157) app_init: App version:      db70d0e-dirty[0m
+[0;32mI (1161) app_init: Compile time:     Dec  1 2026 21:17:24[0m
+[0;32mI (1166) app_init: ELF file SHA256:  9a1cec51b...[0m
+[0;32mI (1171) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1175) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1178) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1183) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1187) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1193) heap_init: At 3FCB4490 len 00035280 (212 KiB): RAM[0m
+[0;32mI (1198) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1203) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1209) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1214) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1222) spi_flash: detected chip: generic[0m
+[0;32mI (1224) spi_flash: flash io: dio[0m
+[0;32mI (1228) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1234) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1249) main_task: Started on CPU0[0m
+[0;32mI (1249) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1259) main_task: Calling app_main()[0m
+[0;32mI (1259) APP: ========================================[0m
+[0;32mI (1269) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1269) APP: Memory-priority startup enabled[0m
+[0;32mI (1279) APP: ========================================[0m
+[0;32mI (1279) APP: Initial memory | Internal: 258447 | Largest: 163840 | DMA: 250659 | PSRAM: 8386156[0m
+[0;32mI (1289) BOARD: Board initialized[0m
+[0;32mI (1289) APP: After board init | Internal: 257523 | Largest: 163840 | DMA: 249735 | PSRAM: 8385820[0m
+[0;32mI (1299) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1309) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1319) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1319) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1319) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1329) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1329) DISPLAY: Initializing LCD[0m
+[0;32mI (1499) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1649) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1649) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1649) DISPLAY: Touch initialized[0m
+[0;32mI (1649) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1659) APP: After display init | Internal: 180167 | Largest: 94208 | DMA: 172379 | PSRAM: 8383888[0m
+[0;32mI (1659) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1929) UI: Nine screens created; password screen deferred[0m
+[0;32mI (1939) UI: QMI dashboard initialized[0m
+[0;32mI (1939) UI: BMP dashboard initialized[0m
+[0;32mI (1939) UI: MAX dashboard initialized[0m
+[0;32mI (1939) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1939) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1949) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1949) APP: After UI init | Internal: 131143 | Largest: 57344 | DMA: 123355 | PSRAM: 8383888[0m
+[0;32mI (1959) APP: GUI task started on Core 0[0m
+[0;32mI (1959) APP: GUI task created successfully[0m
+[0;32mI (2049) APP: After GUI task creation | Internal: 116251 | Largest: 40960 | DMA: 108463 | PSRAM: 8383888[0m
+[1;31mE (2069) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (2069) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (2069) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (2069) SPD2010: read_data(161): read data failed[0m
+[0;32mI (2149) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (2149) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (2149) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (2149) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (2149) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (2149) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (2159) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (2159) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (2169) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2169) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2169) APP: Sensor service initialized[0m
+[0;32mI (2179) APP: After sensor service | Internal: 109591 | Largest: 34816 | DMA: 101803 | PSRAM: 8383836[0m
+[0;32mI (2189) APP: Audio task started on Core 1[0m
+[0;32mI (2189) APP: After audio task | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2199) APP: Starting offline voice recognition[0m
+[0;32mI (2199) APP: Before voice recognition | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2209) VOICE_RECOGNITION: Before voice task creation | Internal: 104951 | Largest: 31744 | DMA: 97163 | PSRAM: 8383836[0m
+[0;32mI (2219) VOICE_RECOGNITION: Voice recognition task created successfully[0m
+[0;32mI (2219) VOICE_RECOGNITION: Voice recognition running on Core 1[0m
+[0;32mI (2229) APP: Voice recognition task created[0m
+[0;32mI (2239) VOICE_RECOGNITION: Voice task started | Internal: 96399 | Largest: 31744 | DMA: 88611 | PSRAM: 8383836[0m
+[0;32mI (2249) VOICE_RECOGNITION: Before microphone initialization | Internal: 96399 | Largest: 31744 | DMA: 88611 | PSRAM: 8383836[0m
+[0;32mI (2259) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2269) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (2269) VOICE_RECOGNITION: After microphone initialization | Internal: 87919 | Largest: 31744 | DMA: 80131 | PSRAM: 8383324[0m
+[0;32mI (2279) VOICE_RECOGNITION: Before MultiNet initialization | Internal: 87919 | Largest: 31744 | DMA: 80131 | PSRAM: 8383324[0m
+[0;32mI (2289) MODEL_LOADER: The storage free size is 21696 KB[0m
+[0;32mI (2299) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2299) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2309) VOICE_RECOGNITION: Selected model: mn7_en[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3009) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3119) VOICE_RECOGNITION: 9 speech phrases registered successfully[0m
+[0;32mI (3119) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3129) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3129) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3139) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3139) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3149) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3149) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3159) MN_COMMAND: Command ID6, phrase ID6: open bluetooth[0m
+[0;32mI (3159) MN_COMMAND: Command ID6, phrase ID7: open bee el ee[0m
+[0;32mI (3169) MN_COMMAND: Command ID7, phrase ID8: open wi fi[0m
+[0;32mI (3169) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (3179) VOICE_RECOGNITION: Raw audio buffer in PSRAM: 4096 bytes[0m
+[0;32mI (3189) VOICE_RECOGNITION: MultiNet buffer in PSRAM: 1024 bytes[0m
+[0;32mI (3189) VOICE_RECOGNITION: After MultiNet initialization | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336548[0m
+[0;32mI (3199) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3209) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (3209) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (3219) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (3219) VOICE_RECOGNITION: Voice navigation enabled[0m
+[0;32mI (3229) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (3229) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (3239) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (3239) VOICE_RECOGNITION: 2. Open QMI / Open Motion[0m
+[0;32mI (3239) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (3249) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (3249) VOICE_RECOGNITION: 5. Go Back[0m
+[0;32mI (3249) VOICE_RECOGNITION: 6. Open Bluetooth / Open BLE[0m
+[0;32mI (3259) VOICE_RECOGNITION: 7. Open Wi-Fi[0m
+[0;32mI (3259) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3269) VOICE_RECOGNITION: Voice recognition ready | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336536[0m
+[0;32mI (5239) APP: After voice startup interval | Internal: 68975 | Largest: 23552 | DMA: 61187 | PSRAM: 5336568[0m
+[0;32mI (5239) APP: Initializing lightweight Wi-Fi service[0m
+[0;32mI (5239) WIFI_SERVICE: Before Wi-Fi service init | Internal: 68919 | Largest internal: 23552 | DMA: 61131 | PSRAM: 5331280[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (5259) WIFI_SERVICE: Wi-Fi driver initialization deferred[0m
+[0;32mI (5269) WIFI_SERVICE: After Wi-Fi service init | Internal: 56979 | Largest internal: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5279) APP: Wi-Fi service ready; radio OFF[0m
+[0;32mI (5279) APP: After Wi-Fi service | Internal: 56923 | Largest: 19456 | DMA: 49135 | PSRAM: 5330224[0m
+[0;32mI (5289) APP: Before Bluetooth | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;33mW (5299) APP: Bluetooth startup skipped: insufficient internal memory[0m
+[0;33mW (5299) APP: Internal free: 56979, largest block: 19456[0m
+[0;32mI (5309) APP: After Bluetooth startup | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5319) APP: ========================================[0m
+[0;32mI (5319) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (5329) APP: GUI: READY[0m
+[0;32mI (5329) APP: Sensor service: READY[0m
+[0;32mI (5329) APP: Voice task: CREATED[0m
+[0;32mI (5339) APP: Bluetooth: UNAVAILABLE[0m
+[0;32mI (5339) APP: Wi-Fi: READY - RADIO OFF[0m
+[0;32mI (5339) APP: GUI assigned to Core 0[0m
+[0;32mI (5349) APP: Audio assigned to Core 1[0m
+[0;32mI (5349) APP: Final startup memory | Internal: 56979 | Largest: 19456 | DMA: 49191 | PSRAM: 5336568[0m
+[0;32mI (5359) APP: ========================================[0m
+[0;32mI (5359) main_task: Returned from app_main()[0m
+[0;32mI (8219) VOICE_RECOGNITION: Listening | Rate: 15923 Hz | Average: 577 | Peak: 7064 | Clipped: 0[0m
+[0;32mI (8219) VOICE_RECOGNITION: MultiNet processing: avg 13.01 ms, max 26.18 ms, frame 32.00 ms[0m
+[0;32mI (8229) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (13029) VOICE_RECOGNITION: ================================[0m
+[0;32mI (13029) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (13029) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (13039) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (13039) VOICE_RECOGNITION: Confidence: 0.157[0m
+[0;32mI (13039) VOICE_RECOGNITION: ================================[0m
+[0;32mI (13049) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (13079) APP: VOICE EVENT: 1[0m
+[0;32mI (13079) APP: State change: 0 -> 1[0m
+[0;32mI (13079) APP: Speaker active[0m
+[0;32mI (13079) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (13079) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (13079) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (13089) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (13859) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (14259) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (14659) APP: Speaker finished[0m
+[0;32mI (14659) VOICE_RECOGNITION: Before microphone initialization | Internal: 69607 | Largest: 19456 | DMA: 61819 | PSRAM: 5337052[0m
+[0;32mI (14659) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (14669) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (14669) VOICE_RECOGNITION: After microphone initialization | Internal: 61151 | Largest: 19456 | DMA: 53363 | PSRAM: 5336516[0m
+[0;32mI (14689) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (15869) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (15869) APP: State change: 1 -> 6[0m
+[0;32mI (16859) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (16859) APP: State change: 6 -> 7[0m
+[0;32mI (16859) APP: Wi-Fi screen opened[0m
+[0;32mI (17829) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (17829) APP: Wi-Fi requested: ON[0m
+[0;32mI (17829) APP: Before Wi-Fi ON request | Internal: 60419 | Largest: 19456 | DMA: 52631 | PSRAM: 5336544[0m
+[0;32mI (17849) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 60667 | Largest internal: 19456 | DMA: 52879 | PSRAM: 5336536[0m
+[0;32mI (17849) pp: pp rom version: e7ae62f[0m
+[0;32mI (17849) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (17859) wifi:wifi driver task: 3fce5b9c, prio:23, stack:6656, core=0[0m
+[0;32mI (17859) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (17869) wifi:wifi certification version: v7.0[0m
+[0;32mI (17869) wifi:config NVS flash: enabled[0m
+[0;32mI (17869) wifi:config nano formatting: disabled[0m
+[0;32mI (17879) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (17879) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (17889) wifi:Init management short buffer num: 32[0m
+[0;32mI (17889) wifi:Init static tx buffer num: 6[0m
+[0;32mI (17899) wifi:Init tx cache buffer num: 32[0m
+[0;32mI (17899) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (17899) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (17909) wifi:Init static rx buffer num: 6[0m
+[0;32mI (17909) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (17919) wifi_init: rx ba win: 6[0m
+[0;32mI (17919) wifi_init: accept mbox: 6[0m
+[0;32mI (17929) wifi_init: tcpip mbox: 32[0m
+[0;32mI (17929) wifi_init: udp mbox: 6[0m
+[0;32mI (17929) wifi_init: tcp mbox: 6[0m
+[0;32mI (17929) wifi_init: tcp tx win: 5760[0m
+[0;32mI (17929) wifi_init: tcp rx win: 5760[0m
+[0;32mI (17939) wifi_init: tcp mss: 1440[0m
+[0;32mI (17939) wifi_init: WiFi/LWIP prefer SPIRAM[0m
+[0;32mI (17939) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (17949) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (17949) WIFI_SERVICE: After Wi-Fi driver init | Internal: 16075 | Largest internal: 7680 | DMA: 8287 | PSRAM: 5268844[0m
+[0;32mI (17959) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[0;32mI (18019) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (18019) wifi:enable tsf[0m
+[0;32mI (18019) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (18019) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (18019) WIFI_SERVICE: After Wi-Fi start | Internal: 15847 | Largest internal: 7680 | DMA: 8059 | PSRAM: 5271472[0m
+[0;32mI (19699) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 249 | Peak: 1972 | Clipped: 0[0m
+[0;32mI (19699) VOICE_RECOGNITION: MultiNet processing: avg 13.76 ms, max 34.52 ms, frame 32.00 ms[0m
+[0;32mI (19699) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (21649) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (21649) APP: State change: 7 -> 8[0m
+[0;32mI (21649) APP: Wi-Fi scan request accepted[0m
+[0;32mI (21649) APP: After Wi-Fi scan request | Internal: 16079 | Largest: 7680 | DMA: 8291 | PSRAM: 5271492[0m
+[0;32mI (21739) WIFI_SERVICE: Before Wi-Fi scan | Internal: 16059 | Largest internal: 7680 | DMA: 8271 | PSRAM: 5265148[0m
+[0;32mI (21749) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (24139) WIFI_SERVICE: Scan completed: 1 networks[0m
+[0;32mI (24139) WIFI_SERVICE: After Wi-Fi scan | Internal: 16095 | Largest internal: 7680 | DMA: 8307 | PSRAM: 5271472[0m
+[0;32mI (24169) UI: Wi-Fi list: 1 networks, 3 reusable rows[0m
+[0;32mI (24719) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 232 | Peak: 3856 | Clipped: 0[0m
+[0;32mI (24719) VOICE_RECOGNITION: MultiNet processing: avg 13.44 ms, max 43.32 ms, frame 32.00 ms[0m
+[0;32mI (24729) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (28939) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (28939) APP: Network selected: Airtel_Sri[0m
+[0;32mI (28939) APP: State change: 8 -> 9[0m
+[0;32mI (29739) VOICE_RECOGNITION: Listening | Rate: 15815 Hz | Average: 177 | Peak: 2720 | Clipped: 0[0m
+[0;32mI (29739) VOICE_RECOGNITION: MultiNet processing: avg 13.68 ms, max 57.65 ms, frame 32.00 ms[0m
+[0;32mI (29749) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (34749) VOICE_RECOGNITION: Listening | Rate: 15957 Hz | Average: 174 | Peak: 2164 | Clipped: 0[0m
+[0;32mI (34749) VOICE_RECOGNITION: MultiNet processing: avg 13.55 ms, max 49.43 ms, frame 32.00 ms[0m
+[0;32mI (34749) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (39759) VOICE_RECOGNITION: Listening | Rate: 16020 Hz | Average: 214 | Peak: 2484 | Clipped: 0[0m
+[0;32mI (39759) VOICE_RECOGNITION: MultiNet processing: avg 14.17 ms, max 39.28 ms, frame 32.00 ms[0m
+[0;32mI (39769) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (44769) VOICE_RECOGNITION: Listening | Rate: 15734 Hz | Average: 165 | Peak: 1292 | Clipped: 0[0m
+[0;32mI (44779) VOICE_RECOGNITION: MultiNet processing: avg 14.30 ms, max 48.57 ms, frame 32.00 ms[0m
+[0;32mI (44779) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (45549) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (45549) APP: State change: 9 -> 8[0m
+[0;32mI (49789) VOICE_RECOGNITION: Listening | Rate: 15923 Hz | Average: 249 | Peak: 4684 | Clipped: 0[0m
+[0;32mI (49789) VOICE_RECOGNITION: MultiNet processing: avg 13.51 ms, max 46.97 ms, frame 32.00 ms[0m
+[0;32mI (49799) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (54809) VOICE_RECOGNITION: Listening | Rate: 16018 Hz | Average: 189 | Peak: 2068 | Clipped: 0[0m
+[0;32mI (54809) VOICE_RECOGNITION: MultiNet processing: avg 13.01 ms, max 23.18 ms, frame 32.00 ms[0m
+[0;32mI (54819) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (58239) VOICE_RECOGNITION: ================================[0m
+[0;32mI (58239) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (58239) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (58249) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (58249) VOICE_RECOGNITION: Confidence: 0.139[0m
+[0;32mI (58249) VOICE_RECOGNITION: ================================[0m
+[0;32mI (58259) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (58279) APP: VOICE EVENT: 5[0m
+[0;32mI (58279) APP: State change: 8 -> 7[0m
+[0;32mI (59829) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 330 | Peak: 15552 | Clipped: 0[0m
+[0;32mI (59829) VOICE_RECOGNITION: MultiNet processing: avg 13.38 ms, max 23.31 ms, frame 32.00 ms[0m
+[0;32mI (59839) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (60089) VOICE_RECOGNITION: ================================[0m
+[0;32mI (60089) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (60089) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (60089) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (60089) VOICE_RECOGNITION: Confidence: 0.166[0m
+[0;32mI (60099) VOICE_RECOGNITION: ================================[0m
+[0;32mI (60099) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (60129) APP: VOICE EVENT: 5[0m
+[0;32mI (60129) APP: State change: 7 -> 6[0m
+[0;32mI (61489) APP: TOUCHSCREEN EVENT: 9[0m
+[0;32mI (61489) APP: State change: 6 -> 1[0m
+[0;32mI (62439) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (62439) APP: State change: 1 -> 5[0m
+[0;32mI (62439) APP: Bluetooth screen opened[0m
+[0;32mI (64849) VOICE_RECOGNITION: Listening | Rate: 16035 Hz | Average: 185 | Peak: 2064 | Clipped: 0[0m
+[0;32mI (64849) VOICE_RECOGNITION: MultiNet processing: avg 13.84 ms, max 28.14 ms, frame 32.00 ms[0m
+[0;32mI (64849) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (69869) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 189 | Peak: 1992 | Clipped: 0[0m
+[0;32mI (69879) VOICE_RECOGNITION: MultiNet processing: avg 13.09 ms, max 23.75 ms, frame 32.00 ms[0m
+[0;32mI (69879) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (74899) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 172 | Peak: 1844 | Clipped: 0[0m
+[0;32mI (74899) VOICE_RECOGNITION: MultiNet processing: avg 13.10 ms, max 23.80 ms, frame 32.00 ms[0m
+[0;32mI (74899) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (79919) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 154 | Peak: 1588 | Clipped: 0[0m
+[0;32mI (79919) VOICE_RECOGNITION: MultiNet processing: avg 13.07 ms, max 22.89 ms, frame 32.00 ms[0m
+[0;32mI (79929) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (83289) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (83289) APP: State change: 5 -> 1[0m
+[0;32mI (84279) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (84279) APP: State change: 1 -> 5[0m
+[0;32mI (84279) APP: Bluetooth screen opened[0m
+[0;32mI (84959) VOICE_RECOGNITION: Listening | Rate: 15860 Hz | Average: 243 | Peak: 3544 | Clipped: 0[0m
+[0;32mI (84959) VOICE_RECOGNITION: MultiNet processing: avg 14.41 ms, max 53.44 ms, frame 32.00 ms[0m
+[0;32mI (84969) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (89979) VOICE_RECOGNITION: Listening | Rate: 16018 Hz | Average: 273 | Peak: 4284 | Clipped: 0[0m
+[0;32mI (89979) VOICE_RECOGNITION: MultiNet processing: avg 12.94 ms, max 22.64 ms, frame 32.00 ms[0m
+[0;32mI (89979) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (94999) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 163 | Peak: 2000 | Clipped: 0[0m
+[0;32mI (94999) VOICE_RECOGNITION: MultiNet processing: avg 13.06 ms, max 23.75 ms, frame 32.00 ms[0m
+[0;32mI (95009) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (97809) VOICE_RECOGNITION: ================================[0m
+[0;32mI (97809) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (97809) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (97819) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (97819) VOICE_RECOGNITION: Confidence: 0.389[0m
+[0;32mI (97819) VOICE_RECOGNITION: ================================[0m
+[0;32mI (97829) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (97859) APP: VOICE EVENT: 5[0m
+[0;32mI (97859) APP: State change: 5 -> 1[0m
+[0;32mI (98659) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (98659) APP: State change: 1 -> 6[0m
+[0;32mI (100009) VOICE_RECOGNITION: Listening | Rate: 16035 Hz | Average: 483 | Peak: 32768 | Clipped: 17[0m
+[0;32mI (100019) VOICE_RECOGNITION: MultiNet processing: avg 13.60 ms, max 29.94 ms, frame 32.00 ms[0m
+[0;32mI (100019) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (100789) APP: TOUCHSCREEN EVENT: 10[0m
+[0;32mI (100789) APP: State change: 6 -> 7[0m
+[0;32mI (100789) APP: Wi-Fi screen opened[0m
+[0;32mI (104949) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (104949) APP: State change: 7 -> 8[0m
+[0;32mI (104949) APP: Wi-Fi scan request accepted[0m
+[0;32mI (104949) APP: After Wi-Fi scan request | Internal: 11603 | Largest: 7680 | DMA: 3815 | PSRAM: 5271472[0m
+[0;32mI (105019) WIFI_SERVICE: Before Wi-Fi scan | Internal: 11651 | Largest internal: 7680 | DMA: 3863 | PSRAM: 5271476[0m
+[0;32mI (105019) VOICE_RECOGNITION: Listening | Rate: 15956 Hz | Average: 228 | Peak: 3080 | Clipped: 0[0m
+[0;32mI (105019) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (105029) VOICE_RECOGNITION: MultiNet processing: avg 13.47 ms, max 36.54 ms, frame 32.00 ms[0m
+[0;32mI (105039) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (108219) WIFI_SERVICE: Scan completed: 7 networks[0m
+[0;32mI (108219) WIFI_SERVICE: After Wi-Fi scan | Internal: 11635 | Largest internal: 7680 | DMA: 3847 | PSRAM: 5271484[0m
+[0;32mI (108319) UI: Wi-Fi list: 7 networks, 3 reusable rows[0m
+[0;32mI (110039) VOICE_RECOGNITION: Listening | Rate: 16017 Hz | Average: 158 | Peak: 1156 | Clipped: 0[0m
+[0;32mI (110039) VOICE_RECOGNITION: MultiNet processing: avg 13.91 ms, max 32.66 ms, frame 32.00 ms[0m
+[0;32mI (110049) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (115039) VOICE_RECOGNITION: Listening | Rate: 15971 Hz | Average: 161 | Peak: 1140 | Clipped: 0[0m
+[0;32mI (115039) VOICE_RECOGNITION: MultiNet processing: avg 13.08 ms, max 23.27 ms, frame 32.00 ms[0m
+[0;32mI (115049) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (120059) VOICE_RECOGNITION: Listening | Rate: 16022 Hz | Average: 184 | Peak: 1756 | Clipped: 0[0m
+[0;32mI (120059) VOICE_RECOGNITION: MultiNet processing: avg 13.02 ms, max 23.27 ms, frame 32.00 ms[0m
+[0;32mI (120059) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (124679) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (124679) APP: Wi-Fi scan request accepted[0m
+[0;32mI (124679) APP: After Wi-Fi scan request | Internal: 11563 | Largest: 7680 | DMA: 3775 | PSRAM: 5271472[0m
+[0;32mI (124709) WIFI_SERVICE: Before Wi-Fi scan | Internal: 11611 | Largest internal: 7680 | DMA: 3823 | PSRAM: 5271472[0m
+[0;32mI (124719) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (125079) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 148 | Peak: 1028 | Clipped: 0[0m
+[0;32mI (125079) VOICE_RECOGNITION: MultiNet processing: avg 13.11 ms, max 23.27 ms, frame 32.00 ms[0m
+[0;32mI (125089) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (127909) WIFI_SERVICE: Scan completed: 7 networks[0m
+[0;32mI (127909) WIFI_SERVICE: After Wi-Fi scan | Internal: 11595 | Largest internal: 7680 | DMA: 3807 | PSRAM: 5271484[0m
+[0;32mI (127949) UI: Wi-Fi list: 7 networks, 3 reusable rows[0m
+[0;32mI (129389) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (129389) APP: Network selected: realme C21[0m
+[0;32mI (129389) APP: State change: 8 -> 9[0m
+[0;32mI (130089) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 181 | Peak: 2032 | Clipped: 0[0m
+[0;32mI (130099) VOICE_RECOGNITION: MultiNet processing: avg 13.66 ms, max 39.51 ms, frame 32.00 ms[0m
+[0;32mI (130099) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (135119) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 186 | Peak: 1636 | Clipped: 0[0m
+[0;32mI (135119) VOICE_RECOGNITION: MultiNet processing: avg 15.00 ms, max 26.90 ms, frame 32.00 ms[0m
+[0;32mI (135129) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (140149) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 189 | Peak: 1792 | Clipped: 0[0m
+[0;32mI (140149) VOICE_RECOGNITION: MultiNet processing: avg 14.19 ms, max 23.62 ms, frame 32.00 ms[0m
+[0;32mI (140149) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (145149) VOICE_RECOGNITION: Listening | Rate: 15967 Hz | Average: 176 | Peak: 1788 | Clipped: 0[0m
+[0;32mI (145149) VOICE_RECOGNITION: MultiNet processing: avg 13.65 ms, max 40.73 ms, frame 32.00 ms[0m
+[0;32mI (145159) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (150179) VOICE_RECOGNITION: Listening | Rate: 15995 Hz | Average: 172 | Peak: 2288 | Clipped: 0[0m
+[0;32mI (150179) VOICE_RECOGNITION: MultiNet processing: avg 13.45 ms, max 39.64 ms, frame 32.00 ms[0m
+[0;32mI (150179) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (151879) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (151879) APP: State change: 9 -> 8[0m
+[0;32mI (153069) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (153069) APP: Network selected: realme C21[0m
+[0;32mI (153069) APP: State change: 8 -> 9[0m
+[0;32mI (155189) VOICE_RECOGNITION: Listening | Rate: 15913 Hz | Average: 191 | Peak: 2060 | Clipped: 0[0m
+[0;32mI (155199) VOICE_RECOGNITION: MultiNet processing: avg 13.90 ms, max 46.52 ms, frame 32.00 ms[0m
+[0;32mI (155199) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (156259) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (156259) APP: State change: 9 -> 8[0m
+[0;32mI (159579) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (159579) APP: Network selected: Airtel_abir_7475[0m
+[0;32mI (159579) APP: State change: 8 -> 9[0m
+[0;32mI (160209) VOICE_RECOGNITION: Listening | Rate: 16026 Hz | Average: 202 | Peak: 1412 | Clipped: 0[0m
+[0;32mI (160209) VOICE_RECOGNITION: MultiNet processing: avg 14.52 ms, max 40.62 ms, frame 32.00 ms[0m
+[0;32mI (160219) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (165229) VOICE_RECOGNITION: Listening | Rate: 15998 Hz | Average: 379 | Peak: 18536 | Clipped: 0[0m
+[0;32mI (165239) VOICE_RECOGNITION: MultiNet processing: avg 13.26 ms, max 23.67 ms, frame 32.00 ms[0m
+[0;32mI (165239) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (165589) VOICE_RECOGNITION: ================================[0m
+[0;32mI (165589) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (165589) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (165599) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (165599) VOICE_RECOGNITION: Confidence: 0.203[0m
+[0;32mI (165609) VOICE_RECOGNITION: ================================[0m
+[0;32mI (165609) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (170259) VOICE_RECOGNITION: Listening | Rate: 15985 Hz | Average: 193 | Peak: 1684 | Clipped: 0[0m
+[0;32mI (170259) VOICE_RECOGNITION: MultiNet processing: avg 13.53 ms, max 26.08 ms, frame 32.00 ms[0m
+[0;32mI (170269) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (175279) VOICE_RECOGNITION: Listening | Rate: 16012 Hz | Average: 195 | Peak: 2904 | Clipped: 0[0m
+[0;32mI (175279) VOICE_RECOGNITION: MultiNet processing: avg 13.35 ms, max 24.76 ms, frame 32.00 ms[0m
+[0;32mI (175289) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (176929) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (176929) APP: State change: 9 -> 8[0m
+[0;32mI (178199) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (178199) APP: Network selected: realme C21[0m
+[0;32mI (178199) APP: State change: 8 -> 9[0m
+[0;32mI (180299) VOICE_RECOGNITION: Listening | Rate: 15925 Hz | Average: 148 | Peak: 952 | Clipped: 0[0m
+[0;32mI (180299) VOICE_RECOGNITION: MultiNet processing: avg 13.69 ms, max 38.17 ms, frame 32.00 ms[0m
+[0;32mI (180309) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (184949) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (184949) APP: State change: 9 -> 8[0m
+[0;32mI (185309) VOICE_RECOGNITION: Listening | Rate: 15954 Hz | Average: 201 | Peak: 2068 | Clipped: 0[0m
+[0;32mI (185309) VOICE_RECOGNITION: MultiNet processing: avg 13.26 ms, max 42.89 ms, frame 32.00 ms[0m
+[0;32mI (185309) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (190319) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 186 | Peak: 2128 | Clipped: 0[0m
+[0;32mI (190319) VOICE_RECOGNITION: MultiNet processing: avg 14.12 ms, max 30.11 ms, frame 32.00 ms[0m
+[0;32mI (190329) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (192369) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (192369) APP: Network selected: realme C21[0m
+[0;32mI (192369) APP: State change: 8 -> 9[0m
+[0;32mI (195349) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 165 | Peak: 3584 | Clipped: 0[0m
+[0;32mI (195349) VOICE_RECOGNITION: MultiNet processing: avg 13.45 ms, max 27.12 ms, frame 32.00 ms[0m
+[0;32mI (195349) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (200369) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 202 | Peak: 1804 | Clipped: 0[0m
+[0;32mI (200369) VOICE_RECOGNITION: MultiNet processing: avg 13.27 ms, max 27.26 ms, frame 32.00 ms[0m
+[0;32mI (200379) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (205399) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 218 | Peak: 2088 | Clipped: 0[0m
+[0;32mI (205399) VOICE_RECOGNITION: MultiNet processing: avg 13.21 ms, max 27.80 ms, frame 32.00 ms[0m
+[0;32mI (205399) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (210399) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 218 | Peak: 2420 | Clipped: 0[0m
+[0;32mI (210399) VOICE_RECOGNITION: MultiNet processing: avg 13.06 ms, max 24.50 ms, frame 32.00 ms[0m
+[0;32mI (210409) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (215419) VOICE_RECOGNITION: Listening | Rate: 16017 Hz | Average: 214 | Peak: 2948 | Clipped: 0[0m
+[0;32mI (215419) VOICE_RECOGNITION: MultiNet processing: avg 13.71 ms, max 23.12 ms, frame 32.00 ms[0m
+[0;32mI (215419) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (220429) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 225 | Peak: 7348 | Clipped: 0[0m
+[0;32mI (220429) VOICE_RECOGNITION: MultiNet processing: avg 13.22 ms, max 27.19 ms, frame 32.00 ms[0m
+[0;32mI (220439) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (225459) VOICE_RECOGNITION: Listening | Rate: 15988 Hz | Average: 198 | Peak: 3304 | Clipped: 0[0m
+[0;32mI (225459) VOICE_RECOGNITION: MultiNet processing: avg 13.40 ms, max 35.49 ms, frame 32.00 ms[0m
+[0;32mI (225459) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (228279) VOICE_RECOGNITION: ================================[0m
+[0;32mI (228279) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (228279) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (228279) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (228289) VOICE_RECOGNITION: Confidence: 0.137[0m
+[0;32mI (228289) VOICE_RECOGNITION: ================================[0m
+[0;32mI (228299) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (230479) VOICE_RECOGNITION: Listening | Rate: 16013 Hz | Average: 154 | Peak: 2076 | Clipped: 0[0m
+[0;32mI (230479) VOICE_RECOGNITION: MultiNet processing: avg 15.98 ms, max 53.27 ms, frame 32.00 ms[0m
+[0;32mI (230479) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (235489) VOICE_RECOGNITION: Listening | Rate: 15934 Hz | Average: 184 | Peak: 2816 | Clipped: 0[0m
+[0;32mI (235489) VOICE_RECOGNITION: MultiNet processing: avg 14.59 ms, max 43.89 ms, frame 32.00 ms[0m
+[0;32mI (235499) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (240509) VOICE_RECOGNITION: Listening | Rate: 15918 Hz | Average: 144 | Peak: 1856 | Clipped: 0[0m
+[0;32mI (240509) VOICE_RECOGNITION: MultiNet processing: avg 15.87 ms, max 55.69 ms, frame 32.00 ms[0m
+[0;32mI (240519) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (244769) APP: TOUCHSCREEN EVENT: 15[0m
+[0;32mI (244769) APP: Connection requested for SSID: realme C21[0m
+[0;32mI (244769) APP: State change: 9 -> 7[0m
+[0;32mI (244859) WIFI_SERVICE: Connecting to: realme C21[0m
+[0;32mI (245539) VOICE_RECOGNITION: Listening | Rate: 15991 Hz | Average: 183 | Peak: 2752 | Clipped: 0[0m
+[0;32mI (245539) VOICE_RECOGNITION: MultiNet processing: avg 13.35 ms, max 35.64 ms, frame 32.00 ms[0m
+[0;32mI (245539) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (247329) wifi:new:<13,0>, old:<1,0>, ap:<255,255>, sta:<13,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (247329) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (247329) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (247339) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (250359) wifi:state: run -> init (0xf00)[0m
+[0;33mW (250359) WIFI_SERVICE: Wi-Fi disconnected, reason: 15[0m
+[0;32mI (250559) VOICE_RECOGNITION: Listening | Rate: 16007 Hz | Average: 195 | Peak: 3976 | Clipped: 0[0m
+[0;32mI (250559) VOICE_RECOGNITION: MultiNet processing: avg 13.07 ms, max 23.36 ms, frame 32.00 ms[0m
+[0;32mI (250559) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (253459) WIFI_SERVICE: Reconnect attempt 1/5[0m
+[0;32mI (255579) VOICE_RECOGNITION: Listening | Rate: 16011 Hz | Average: 215 | Peak: 3468 | Clipped: 0[0m
+[0;32mI (255579) VOICE_RECOGNITION: MultiNet processing: avg 13.13 ms, max 24.68 ms, frame 32.00 ms[0m
+[0;32mI (255579) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (255869) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (255879) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (255889) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (258899) wifi:state: run -> init (0xf00)[0m
+[0;33mW (258899) WIFI_SERVICE: Wi-Fi disconnected, reason: 15[0m
+[0;32mI (260589) VOICE_RECOGNITION: Listening | Rate: 16034 Hz | Average: 194 | Peak: 4716 | Clipped: 0[0m
+[0;32mI (260589) VOICE_RECOGNITION: MultiNet processing: avg 13.09 ms, max 23.07 ms, frame 32.00 ms[0m
+[0;32mI (260599) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (262059) WIFI_SERVICE: Reconnect attempt 2/5[0m
+[0;32mI (264469) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (264479) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (264489) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (265619) VOICE_RECOGNITION: Listening | Rate: 15989 Hz | Average: 285 | Peak: 3948 | Clipped: 0[0m
+[0;32mI (265619) VOICE_RECOGNITION: MultiNet processing: avg 14.00 ms, max 23.40 ms, frame 32.00 ms[0m
+[0;32mI (265619) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (267499) wifi:state: run -> init (0xf00)[0m
+[0;33mW (267509) WIFI_SERVICE: Wi-Fi disconnected, reason: 15[0m
+[0;32mI (270639) VOICE_RECOGNITION: Listening | Rate: 15996 Hz | Average: 256 | Peak: 5512 | Clipped: 0[0m
+[0;32mI (270639) VOICE_RECOGNITION: MultiNet processing: avg 13.17 ms, max 23.65 ms, frame 32.00 ms[0m
+[0;32mI (270649) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (270659) WIFI_SERVICE: Reconnect attempt 3/5[0m
+[0;32mI (273079) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (273079) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (273089) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (275649) VOICE_RECOGNITION: Listening | Rate: 15955 Hz | Average: 254 | Peak: 3676 | Clipped: 0[0m
+[0;32mI (275649) VOICE_RECOGNITION: MultiNet processing: avg 13.28 ms, max 24.81 ms, frame 32.00 ms[0m
+[0;32mI (275659) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (275719) APP: TOUCHSCREEN EVENT: 12[0m
+[0;32mI (275719) APP: Wi-Fi requested: OFF[0m
+[0;32mI (275719) APP: Before Wi-Fi OFF request | Internal: 10991 | Largest: 7680 | DMA: 3203 | PSRAM: 5271292[0m
+[1;31mE (275739) wifi:sta is connecting, cannot stop scan process[0m
+[0;32mI (275739) wifi:state: run -> init (0x0)[0m
+[0;32mI (275739) wifi:flush txq[0m
+[0;32mI (275739) wifi:stop sw txq[0m
+[0;32mI (275739) wifi:lmac stop hw txq[0m
+[0;32mI (275739) WIFI_SERVICE: Wi-Fi station stopped[0m
+[0;32mI (275749) wifi:Deinit lldesc rx mblock:6[0m
+[0;32mI (275759) WIFI_SERVICE: Wi-Fi driver deinitialized[0m
+[0;32mI (275759) WIFI_SERVICE: Wi-Fi disabled[0m
+[0;32mI (275779) WIFI_SERVICE: After Wi-Fi deinit | Internal: 43987 | Largest internal: 12288 | DMA: 36199 | PSRAM: 5336320[0m
+[0;32mI (276479) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (276479) APP: Wi-Fi requested: ON[0m
+[0;32mI (276479) APP: Before Wi-Fi ON request | Internal: 43699 | Largest: 12288 | DMA: 35911 | PSRAM: 5336324[0m
+[0;32mI (276499) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 43987 | Largest internal: 12288 | DMA: 36199 | PSRAM: 5336324[0m
+[0;32mI (276499) pp: pp rom version: e7ae62f[0m
+[0;32mI (276499) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (276509) wifi:wifi driver task: 3fcc0b38, prio:23, stack:6656, core=0[0m
+[0;32mI (276509) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (276519) wifi:wifi certification version: v7.0[0m
+[0;32mI (276519) wifi:config NVS flash: enabled[0m
+[0;32mI (276519) wifi:config nano formatting: disabled[0m
+[0;32mI (276529) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (276529) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (276539) wifi:Init management short buffer num: 32[0m
+[0;32mI (276539) wifi:Init static tx buffer num: 6[0m
+[0;32mI (276549) wifi:Init tx cache buffer num: 32[0m
+[0;32mI (276549) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (276549) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (276559) wifi:Init static rx buffer num: 6[0m
+[0;32mI (276559) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (276569) wifi_init: rx ba win: 6[0m
+[0;32mI (276569) wifi_init: accept mbox: 6[0m
+[0;32mI (276579) wifi_init: tcpip mbox: 32[0m
+[0;32mI (276579) wifi_init: udp mbox: 6[0m
+[0;32mI (276579) wifi_init: tcp mbox: 6[0m
+[0;32mI (276579) wifi_init: tcp tx win: 5760[0m
+[0;32mI (276589) wifi_init: tcp rx win: 5760[0m
+[0;32mI (276589) wifi_init: tcp mss: 1440[0m
+[0;32mI (276589) wifi_init: WiFi/LWIP prefer SPIRAM[0m
+[0;32mI (276599) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (276599) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (276599) WIFI_SERVICE: After Wi-Fi driver init | Internal: 11139 | Largest internal: 7680 | DMA: 3351 | PSRAM: 5267784[0m
+[0;32mI (276619) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (276619) wifi:enable tsf[0m
+[0;32mI (276619) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (276629) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (276629) WIFI_SERVICE: After Wi-Fi start | Internal: 11171 | Largest internal: 7680 | DMA: 3355 | PSRAM: 5271468[0m
+[0;32mI (278319) APP: TOUCHSCREEN EVENT: 12[0m
+[0;32mI (278319) APP: Wi-Fi requested: OFF[0m
+[0;32mI (278319) APP: Before Wi-Fi OFF request | Internal: 11063 | Largest: 7680 | DMA: 3275 | PSRAM: 5271468[0m
+[0;32mI (278339) WIFI_SERVICE: Wi-Fi station stopped[0m
+[0;32mI (278339) wifi:flush txq[0m
+[0;32mI (278339) wifi:stop sw txq[0m
+[0;32mI (278339) wifi:lmac stop hw txq[0m
+[0;32mI (278339) wifi:Deinit lldesc rx mblock:6[0m
+[0;32mI (278349) WIFI_SERVICE: Wi-Fi driver deinitialized[0m
+[0;32mI (278349) WIFI_SERVICE: Wi-Fi disabled[0m
+[0;32mI (278349) WIFI_SERVICE: After Wi-Fi deinit | Internal: 43991 | Largest internal: 12288 | DMA: 36203 | PSRAM: 5336324[0m
+[0;32mI (279299) APP: TOUCHSCREEN EVENT: 11[0m
+[0;32mI (279299) APP: Wi-Fi requested: ON[0m
+[0;32mI (279299) APP: Before Wi-Fi ON request | Internal: 43707 | Largest: 12288 | DMA: 35919 | PSRAM: 5336288[0m
+[0;32mI (279319) WIFI_SERVICE: Before Wi-Fi driver init | Internal: 43991 | Largest internal: 12288 | DMA: 36203 | PSRAM: 5336288[0m
+[0;32mI (279319) pp: pp rom version: e7ae62f[0m
+[0;32mI (279319) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (279339) wifi:wifi driver task: 3fcc0b38, prio:23, stack:6656, core=0[0m
+[0;32mI (279339) wifi:wifi firmware version: c6dceae[0m
+[0;32mI (279339) wifi:wifi certification version: v7.0[0m
+[0;32mI (279339) wifi:config NVS flash: enabled[0m
+[0;32mI (279339) wifi:config nano formatting: disabled[0m
+[0;32mI (279349) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (279349) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (279359) wifi:Init management short buffer num: 32[0m
+[0;32mI (279359) wifi:Init static tx buffer num: 6[0m
+[0;32mI (279369) wifi:Init tx cache buffer num: 32[0m
+[0;32mI (279369) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (279369) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (279379) wifi:Init static rx buffer num: 6[0m
+[0;32mI (279379) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (279389) wifi_init: rx ba win: 6[0m
+[0;32mI (279399) wifi_init: accept mbox: 6[0m
+[0;32mI (279399) wifi_init: tcpip mbox: 32[0m
+[0;32mI (279399) wifi_init: udp mbox: 6[0m
+[0;32mI (279399) wifi_init: tcp mbox: 6[0m
+[0;32mI (279399) wifi_init: tcp tx win: 5760[0m
+[0;32mI (279409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (279409) wifi_init: tcp mss: 1440[0m
+[0;32mI (279409) wifi_init: WiFi/LWIP prefer SPIRAM[0m
+[0;32mI (279419) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (279419) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (279429) WIFI_SERVICE: After Wi-Fi driver init | Internal: 11143 | Largest internal: 7680 | DMA: 3355 | PSRAM: 5267748[0m
+[0;32mI (279439) wifi:mode : sta (28:84:85:56:28:38)[0m
+[0;32mI (279439) wifi:enable tsf[0m
+[0;32mI (279449) WIFI_SERVICE: Wi-Fi enabled[0m
+[0;32mI (279449) WIFI_SERVICE: Wi-Fi station started[0m
+[0;32mI (279449) WIFI_SERVICE: After Wi-Fi start | Internal: 11011 | Largest internal: 7680 | DMA: 3223 | PSRAM: 5265088[0m
+[0;32mI (280669) VOICE_RECOGNITION: Listening | Rate: 16006 Hz | Average: 197 | Peak: 2052 | Clipped: 0[0m
+[0;32mI (280669) VOICE_RECOGNITION: MultiNet processing: avg 13.74 ms, max 32.28 ms, frame 32.00 ms[0m
+[0;32mI (280679) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (280839) APP: TOUCHSCREEN EVENT: 13[0m
+[0;32mI (280839) APP: State change: 7 -> 8[0m
+[0;32mI (280839) APP: Wi-Fi scan request accepted[0m
+[0;32mI (280839) APP: After Wi-Fi scan request | Internal: 11459 | Largest: 7680 | DMA: 3671 | PSRAM: 5271464[0m
+[0;32mI (280909) WIFI_SERVICE: Before Wi-Fi scan | Internal: 11491 | Largest internal: 7680 | DMA: 3703 | PSRAM: 5271456[0m
+[0;32mI (280909) WIFI_SERVICE: Scanning nearby networks[0m
+[0;32mI (283709) WIFI_SERVICE: Scan completed: 5 networks[0m
+[0;32mI (283709) WIFI_SERVICE: After Wi-Fi scan | Internal: 11483 | Largest internal: 7680 | DMA: 3695 | PSRAM: 5271464[0m
+[0;32mI (283849) UI: Wi-Fi list: 5 networks, 3 reusable rows[0m
+[0;32mI (284929) APP: TOUCHSCREEN EVENT: 14[0m
+[0;32mI (284929) APP: Network selected: realme C21[0m
+[0;32mI (284929) APP: State change: 8 -> 9[0m
+[0;32mI (285689) VOICE_RECOGNITION: Listening | Rate: 16021 Hz | Average: 242 | Peak: 4324 | Clipped: 0[0m
+[0;32mI (285689) VOICE_RECOGNITION: MultiNet processing: avg 13.64 ms, max 49.42 ms, frame 32.00 ms[0m
+[0;32mI (285699) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (290699) VOICE_RECOGNITION: Listening | Rate: 15954 Hz | Average: 183 | Peak: 1592 | Clipped: 0[0m
+[0;32mI (290699) VOICE_RECOGNITION: MultiNet processing: avg 14.77 ms, max 45.89 ms, frame 32.00 ms[0m
+[0;32mI (290699) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (295719) VOICE_RECOGNITION: Listening | Rate: 15913 Hz | Average: 227 | Peak: 4072 | Clipped: 0[0m
+[0;32mI (295719) VOICE_RECOGNITION: MultiNet processing: avg 15.37 ms, max 54.25 ms, frame 32.00 ms[0m
+[0;32mI (295719) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (300449) APP: TOUCHSCREEN EVENT: 15[0m
+[0;32mI (300449) APP: Connection requested for SSID: realme C21[0m
+[0;32mI (300449) APP: State change: 9 -> 7[0m
+[0;32mI (300539) WIFI_SERVICE: Connecting to: realme C21[0m
+[0;32mI (300719) VOICE_RECOGNITION: Listening | Rate: 15960 Hz | Average: 169 | Peak: 2036 | Clipped: 0[0m
+[0;32mI (300719) VOICE_RECOGNITION: MultiNet processing: avg 13.49 ms, max 28.75 ms, frame 32.00 ms[0m
+[0;32mI (300729) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (303009) wifi:new:<13,0>, old:<1,0>, ap:<255,255>, sta:<13,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (303009) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (303009) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (303019) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (303049) wifi:connected with realme C21, aid = 1, channel 13, BW20, bssid = 7e:d7:86:8f:e6:0c[0m
+[0;32mI (303049) wifi:security: WPA2-PSK, phy: bgn, rssi: -23, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (303049) wifi:pm start, type: 1[0m
+
+[0;32mI (303059) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (303069) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (303069) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (303079) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (303089) WIFI_SERVICE: Associated with access point[0m
+[0;32mI (304119) esp_netif_handlers: sta ip: 10.216.215.231, mask: 255.255.255.0, gw: 10.216.215.162[0m
+[0;32mI (304119) WIFI_SERVICE: IP acquired: 10.216.215.231[0m
+[0;32mI (304169) WIFI_SERVICE: Wi-Fi credentials saved[0m
+[0;32mI (304169) WIFI_SERVICE: Before HTTPS internet check | Internal: 11139 | Largest internal: 7680 | DMA: 3351 | PSRAM: 5270716[0m
+[1;31mE (304299) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00[0m
+[1;31mE (304299) esp-tls: create_ssl_handle failed[0m
+[1;31mE (304299) esp-tls: Failed to open new connection[0m
+[1;31mE (304309) transport_base: Failed to open a new connection[0m
+[1;31mE (304309) HTTP_CLIENT: Connection failed, sock < 0[0m
+[0;33mW (304319) WIFI_SERVICE: Internet test failed: ESP_ERR_HTTP_CONNECT[0m
+[0;32mI (304319) WIFI_SERVICE: Internet check: NOT VERIFIED[0m
+[0;32mI (304329) WIFI_SERVICE: After HTTPS internet check | Internal: 10975 | Largest internal: 7680 | DMA: 3187 | PSRAM: 5270204[0m
+[0;32mI (305739) VOICE_RECOGNITION: Listening | Rate: 15996 Hz | Average: 213 | Peak: 2412 | Clipped: 0[0m
+[0;32mI (305749) VOICE_RECOGNITION: MultiNet processing: avg 13.50 ms, max 35.71 ms, frame 32.00 ms[0m
+[0;32mI (305749) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (310749) VOICE_RECOGNITION: Listening | Rate: 16072 Hz | Average: 217 | Peak: 2608 | Clipped: 0[0m
+[0;32mI (310749) VOICE_RECOGNITION: MultiNet processing: avg 13.77 ms, max 23.73 ms, frame 32.00 ms[0m
+[0;32mI (310749) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (315749) VOICE_RECOGNITION: Listening | Rate: 15972 Hz | Average: 198 | Peak: 2528 | Clipped: 0[0m
+[0;32mI (315749) VOICE_RECOGNITION: MultiNet processing: avg 13.25 ms, max 23.47 ms, frame 32.00 ms[0m
+[0;32mI (315749) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (320769) VOICE_RECOGNITION: Listening | Rate: 15999 Hz | Average: 244 | Peak: 3716 | Clipped: 0[0m
+[0;32mI (320769) VOICE_RECOGNITION: MultiNet processing: avg 13.29 ms, max 28.23 ms, frame 32.00 ms[0m
+[0;32mI (320779) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (325799) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 268 | Peak: 3420 | Clipped: 0[0m
+[0;32mI (325799) VOICE_RECOGNITION: MultiNet processing: avg 13.23 ms, max 23.61 ms, frame 32.00 ms[0m
+[0;32mI (325799) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (330799) VOICE_RECOGNITION: Listening | Rate: 15963 Hz | Average: 218 | Peak: 1776 | Clipped: 0[0m
+[0;32mI (330799) VOICE_RECOGNITION: MultiNet processing: avg 13.15 ms, max 23.32 ms, frame 32.00 ms[0m
+[0;32mI (330809) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (335819) VOICE_RECOGNITION: Listening | Rate: 16016 Hz | Average: 246 | Peak: 3620 | Clipped: 0[0m
+[0;32mI (335819) VOICE_RECOGNITION: MultiNet processing: avg 13.66 ms, max 24.19 ms, frame 32.00 ms[0m
+[0;32mI (335819) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (340829) VOICE_RECOGNITION: Listening | Rate: 16036 Hz | Average: 216 | Peak: 2436 | Clipped: 0[0m
+[0;32mI (340829) VOICE_RECOGNITION: MultiNet processing: avg 13.20 ms, max 24.04 ms, frame 32.00 ms[0m
+[0;32mI (340839) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (345859) VOICE_RECOGNITION: Listening | Rate: 15985 Hz | Average: 198 | Peak: 1636 | Clipped: 0[0m
+[0;32mI (345859) VOICE_RECOGNITION: MultiNet processing: avg 13.28 ms, max 23.74 ms, frame 32.00 ms[0m
+[0;32mI (345869) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (350879) VOICE_RECOGNITION: Listening | Rate: 16002 Hz | Average: 214 | Peak: 3360 | Clipped: 0[0m
+[0;32mI (350879) VOICE_RECOGNITION: MultiNet processing: avg 13.20 ms, max 24.54 ms, frame 32.00 ms[0m
+[0;32mI (350889) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (355909) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 249 | Peak: 4508 | Clipped: 0[0m
+[0;32mI (355909) VOICE_RECOGNITION: MultiNet processing: avg 13.25 ms, max 23.99 ms, frame 32.00 ms[0m
+[0;32mI (355909) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (360909) VOICE_RECOGNITION: Listening | Rate: 15960 Hz | Average: 200 | Peak: 1664 | Clipped: 0[0m
+[0;32mI (360909) VOICE_RECOGNITION: MultiNet processing: avg 13.76 ms, max 23.55 ms, frame 32.00 ms[0m
+[0;32mI (360919) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (365929) VOICE_RECOGNITION: Listening | Rate: 16016 Hz | Average: 203 | Peak: 2564 | Clipped: 0[0m
+[0;32mI (365929) VOICE_RECOGNITION: MultiNet processing: avg 13.07 ms, max 24.04 ms, frame 32.00 ms[0m
+[0;32mI (365939) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (370919) VOICE_RECOGNITION: ================================[0m
+[0;32mI (370919) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (370919) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (370919) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (370929) VOICE_RECOGNITION: Confidence: 0.276[0m
+[0;32mI (370929) VOICE_RECOGNITION: ================================[0m
+[0;32mI (370939) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (370939) VOICE_RECOGNITION: Listening | Rate: 15935 Hz | Average: 294 | Peak: 6420 | Clipped: 0[0m
+[0;32mI (370949) APP: VOICE EVENT: 5[0m
+[0;32mI (370949) VOICE_RECOGNITION: MultiNet processing: avg 13.44 ms, max 24.14 ms, frame 32.00 ms[0m
+[0;32mI (370949) APP: State change: 7 -> 6[0m
+[0;32mI (370959) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (375949) VOICE_RECOGNITION: Listening | Rate: 16038 Hz | Average: 232 | Peak: 7288 | Clipped: 0[0m
+[0;32mI (375959) VOICE_RECOGNITION: MultiNet processing: avg 13.12 ms, max 24.41 ms, frame 32.00 ms[0m
+[0;32mI (375959) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (377969) APP: TOUCHSCREEN EVENT: 9[0m
+[0;32mI (377969) APP: State change: 6 -> 1[0m
+[0;32mI (378729) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (378729) APP: State change: 1 -> 5[0m
+[0;32mI (378729) APP: Bluetooth screen opened[0m
+[0;32mI (380979) VOICE_RECOGNITION: Listening | Rate: 15896 Hz | Average: 200 | Peak: 2956 | Clipped: 0[0m
+[0;32mI (380979) VOICE_RECOGNITION: MultiNet processing: avg 13.79 ms, max 45.89 ms, frame 32.00 ms[0m
+[0;32mI (380989) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (385979) VOICE_RECOGNITION: Listening | Rate: 15974 Hz | Average: 182 | Peak: 1456 | Clipped: 0[0m
+[0;32mI (385979) VOICE_RECOGNITION: MultiNet processing: avg 13.15 ms, max 23.55 ms, frame 32.00 ms[0m
+[0;32mI (385989) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (391009) VOICE_RECOGNITION: Listening | Rate: 15987 Hz | Average: 217 | Peak: 3324 | Clipped: 0[0m
+[0;32mI (391009) VOICE_RECOGNITION: MultiNet processing: avg 13.90 ms, max 24.12 ms, frame 32.00 ms[0m
+[0;32mI (391009) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (396009) VOICE_RECOGNITION: Listening | Rate: 16054 Hz | Average: 197 | Peak: 2028 | Clipped: 0[0m
+[0;32mI (396019) VOICE_RECOGNITION: MultiNet processing: avg 13.64 ms, max 23.60 ms, frame 32.00 ms[0m
+[0;32mI (396019) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (401039) VOICE_RECOGNITION: Listening | Rate: 15987 Hz | Average: 212 | Peak: 3096 | Clipped: 0[0m
+[0;32mI (401039) VOICE_RECOGNITION: MultiNet processing: avg 13.22 ms, max 23.84 ms, frame 32.00 ms[0m
+[0;32mI (401049) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (406069) VOICE_RECOGNITION: Listening | Rate: 15996 Hz | Average: 229 | Peak: 2612 | Clipped: 0[0m
+[0;32mI (406069) VOICE_RECOGNITION: MultiNet processing: avg 13.20 ms, max 23.61 ms, frame 32.00 ms[0m
+[0;32mI (406069) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (410109) VOICE_RECOGNITION: ================================[0m
+[0;32mI (410109) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (410109) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (410109) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (410109) VOICE_RECOGNITION: Confidence: 0.182[0m
+[0;32mI (410119) VOICE_RECOGNITION: ================================[0m
+[0;32mI (410119) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (410149) APP: VOICE EVENT: 5[0m
+[0;32mI (410149) APP: State change: 5 -> 1[0m
+[0;32mI (411099) VOICE_RECOGNITION: Listening | Rate: 15982 Hz | Average: 397 | Peak: 7356 | Clipped: 0[0m
+[0;32mI (411099) VOICE_RECOGNITION: MultiNet processing: avg 12.84 ms, max 23.61 ms, frame 32.00 ms[0m
+[0;32mI (411099) VOICE_RECOGNITION: Voice task stack remaining: 5308[0m
+[0;32mI (411619) VOICE_RECOGNITION: ================================[0m
+[0;32mI (411619) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (411619) VOICE_RECOGNITION: Command ID: 5[0m
+[0;32mI (411619) VOICE_RECOGNITION: Command name: GO BACK[0m
+[0;32mI (411629) VOICE_RECOGNITION: Confidence: 0.495[0m
+[0;32mI (411629) VOICE_RECOGNITION: ================================[0m
+[0;32mI (411639) VOICE_RECOGNITION: Executing voice command: GO BACK[0m
+[0;32mI (411659) APP: VOICE EVENT: 5[0m
+[0;32mI (411659) APP: State change: 1 -> 0[0m
+[0;32mI (413169) VOICE_RECOGNITION: ================================[0m
+[0;32mI (413169) VOICE_RECOGNITION: COMMAND DETECTED[0m
+[0;32mI (413169) VOICE_RECOGNITION: Command ID: 1[0m
+[0;32mI (413179) VOICE_RECOGNITION: Command name: START[0m
+[0;32mI (413179) VOICE_RECOGNITION: Confidence: 0.399[0m
+[0;32mI (413189) VOICE_RECOGNITION: ================================[0m
+[0;32mI (413189) VOICE_RECOGNITION: Executing voice command: START[0m
+[0;32mI (413219) APP: VOICE EVENT: 1[0m
+[0;32mI (413219) APP: State change: 0 -> 1[0m
+[0;32mI (413219) APP: Speaker active[0m
+[1;31mE (413219) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (413219) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (413229) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (413239) SPEAKER_TEST: Speaker open failed: ESP_ERR_NO_MEM[0m
+[0;33mW (413239) APP: Speaker error: ESP_ERR_NO_MEM[0m
+[0;32mI (413249) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (413649) APP: Speaker finished[0m
+[0;32mI (413649) VOICE_RECOGNITION: Before microphone initialization | Internal: 19399 | Largest: 7680 | DMA: 11611 | PSRAM: 5270824[0m
+[0;32mI (413649) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (413659) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (413659) VOICE_RECOGNITION: After microphone initialization | Internal: 10967 | Largest: 7680 | DMA: 3179 | PSRAM: 5270296[0m
+[0;32mI (413679) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (414309) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (414309) APP: State change: 1 -> 2[0m
+[0;32mI (414309) APP: Speaker active[0m
+[1;31mE (414309) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (414309) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (414319) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (414329) SPEAKER_TEST: Speaker open failed: ESP_ERR_NO_MEM[0m
+[0;33mW (414339) APP: Speaker error: ESP_ERR_NO_MEM[0m
+[0;32mI (414349) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (414739) APP: Speaker finished[0m
+[0;32mI (414749) VOICE_RECOGNITION: Before microphone initialization | Internal: 19215 | Largest: 7680 | DMA: 11427 | PSRAM: 5270828[0m
+[1;31mE (414749) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (414759) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (414769) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (414769) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (414779) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (415289) VOICE_RECOGNITION: Before microphone initialization | Internal: 19215 | Largest: 7680 | DMA: 11427 | PSRAM: 5270816[0m
+[1;31mE (415289) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (415299) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (415309) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (415319) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (415319) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (415829) VOICE_RECOGNITION: Before microphone initialization | Internal: 18763 | Largest: 7680 | DMA: 11031 | PSRAM: 5270816[0m
+[1;31mE (415839) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (415839) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (415849) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (415859) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (415859) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (416369) VOICE_RECOGNITION: Before microphone initialization | Internal: 19215 | Largest: 7680 | DMA: 11427 | PSRAM: 5270816[0m
+[1;31mE (416369) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (416379) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (416389) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (416399) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (416399) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (416909) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (416909) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (416919) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (416929) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (416939) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (416939) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (417449) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (417449) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (417459) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (417469) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (417479) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (417479) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (417989) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (417989) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (417999) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (418009) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (418019) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (418019) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (418529) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (418529) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (418539) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (418549) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (418559) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (418559) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (419069) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (419069) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (419079) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (419089) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (419099) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (419099) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (419609) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (419609) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (419619) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (419629) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (419639) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (419639) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (420149) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5270816[0m
+[1;31mE (420149) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (420159) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (420169) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (420179) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (420179) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (420689) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270816[0m
+[1;31mE (420689) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (420699) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (420709) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (420719) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (420719) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (421069) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (421069) APP: State change: 2 -> 1[0m
+[0;32mI (421229) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270816[0m
+[1;31mE (421229) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (421239) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (421249) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (421259) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (421259) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (421769) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270816[0m
+[1;31mE (421769) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (421779) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (421789) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (421799) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (421799) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (422309) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270816[0m
+[1;31mE (422309) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (422319) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (422329) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (422339) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (422339) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (422849) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270816[0m
+[1;31mE (422849) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (422859) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (422869) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (422879) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (422879) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (423389) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270840[0m
+[1;31mE (423389) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (423399) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (423409) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (423419) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (423419) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (423929) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270844[0m
+[1;31mE (423929) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (423939) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (423949) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (423959) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (423959) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (424469) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5270844[0m
+[1;31mE (424469) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (424479) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (424489) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (424499) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (424499) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (425009) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (425009) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (425019) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (425029) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (425039) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (425039) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (425549) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (425549) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (425559) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (425569) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (425579) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (425579) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (426089) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (426089) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (426099) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (426109) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (426119) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (426119) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (426629) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (426629) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (426639) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (426649) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (426659) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (426659) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (427169) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (427169) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (427179) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (427189) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (427199) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (427199) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (427709) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (427709) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (427719) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (427729) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (427739) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (427739) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (428149) APP: TOUCHSCREEN EVENT: 3[0m
+[0;32mI (428149) APP: State change: 1 -> 4[0m
+[0;32mI (428149) APP: Speaker active[0m
+[0;32mI (428149) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (428149) SPEAKER_TEST: Playing voice: Opened MAX[0m
+[0;32mI (428159) SPEAKER_TEST: Samples: 16896, duration: 1.06 seconds[0m
+[0;32mI (429369) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (429769) SPEAKER_TEST: Voice playback completed: Opened MAX[0m
+[0;32mI (430169) APP: Speaker finished[0m
+[0;32mI (430169) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (430169) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (430179) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (430189) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (430199) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (430199) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (430709) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (430709) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (430719) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (430729) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (430739) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (430739) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (431249) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (431249) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (431259) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (431269) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (431279) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (431279) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (431789) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (431789) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (431799) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (431809) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (431819) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (431819) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (432329) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (432329) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (432339) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (432349) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (432359) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (432359) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (432869) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (432869) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (432879) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (432889) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (432899) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (432899) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (433409) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (433409) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (433419) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (433429) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (433439) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (433439) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (433949) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (433949) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (433959) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (433969) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (433979) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (433979) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (434489) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (434489) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (434499) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (434509) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (434519) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (434519) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (435029) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (435029) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (435039) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (435049) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (435059) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (435059) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (435569) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (435569) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (435579) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (435589) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (435599) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (435599) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (436109) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (436109) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (436119) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (436129) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (436139) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (436139) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (436649) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (436649) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (436659) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (436669) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (436679) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (436679) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (437189) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (437189) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (437199) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (437209) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (437219) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (437219) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (437729) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (437729) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (437739) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (437749) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (437759) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (437759) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (438269) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (438269) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (438279) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (438289) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (438299) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (438299) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (438799) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (438799) APP: State change: 4 -> 1[0m
+[0;32mI (438809) VOICE_RECOGNITION: Before microphone initialization | Internal: 18675 | Largest: 7680 | DMA: 10927 | PSRAM: 5271088[0m
+[1;31mE (438819) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (438819) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (438829) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (438839) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (438849) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (439349) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (439349) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (439359) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (439369) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (439379) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (439379) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (439889) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (439889) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (439899) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (439909) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (439919) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (439919) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (440429) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (440429) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (440439) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (440449) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (440459) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (440459) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (440969) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (440969) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (440979) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (440989) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (440999) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (440999) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (441509) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (441509) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (441519) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (441529) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (441539) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (441539) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (442049) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (442049) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (442059) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (442069) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (442079) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (442079) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (442589) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (442589) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (442599) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (442609) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (442619) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (442619) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (443129) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (443129) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (443139) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (443149) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (443159) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (443159) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (443649) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (443649) APP: State change: 1 -> 2[0m
+[0;32mI (443649) APP: Speaker active[0m
+[0;32mI (443649) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (443649) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (443659) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (445029) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (445439) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (445839) APP: Speaker finished[0m
+[0;32mI (445849) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (445849) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (445859) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (445869) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (445869) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (445879) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (446389) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (446389) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (446399) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (446409) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (446419) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (446419) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (446929) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (446929) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (446939) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (446949) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (446959) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (446959) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (447469) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (447469) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (447479) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (447489) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (447499) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (447499) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (448009) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (448009) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (448019) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (448029) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (448039) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (448039) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (448549) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (448549) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (448559) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (448569) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (448579) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (448579) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (449089) VOICE_RECOGNITION: Before microphone initialization | Internal: 19147 | Largest: 7680 | DMA: 11359 | PSRAM: 5271088[0m
+[1;31mE (449089) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (449099) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (449109) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (449119) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (449119) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (449619) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (449619) APP: State change: 2 -> 1[0m
+[0;32mI (449629) VOICE_RECOGNITION: Before microphone initialization | Internal: 18303 | Largest: 7680 | DMA: 11019 | PSRAM: 5271088[0m
+[1;31mE (449639) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (449639) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (449649) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (449659) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (449669) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (450169) VOICE_RECOGNITION: Before microphone initialization | Internal: 19135 | Largest: 7680 | DMA: 11347 | PSRAM: 5271088[0m
+[1;31mE (450169) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (450179) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (450189) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (450199) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (450199) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (450709) VOICE_RECOGNITION: Before microphone initialization | Internal: 19099 | Largest: 7680 | DMA: 11311 | PSRAM: 5271088[0m
+[1;31mE (450709) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (450719) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (450729) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (450739) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (450739) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (450959) APP: TOUCHSCREEN EVENT: 2[0m
+[0;32mI (450959) APP: State change: 1 -> 3[0m
+[0;32mI (450959) APP: Speaker active[0m
+[0;32mI (450959) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (450959) SPEAKER_TEST: Playing voice: Opened BMP[0m
+[0;32mI (450969) SPEAKER_TEST: Samples: 18048, duration: 1.13 seconds[0m
+[0;32mI (452249) SPEAKER_TEST: Audio peak amplitude: 10256[0m
+[0;32mI (452639) SPEAKER_TEST: Voice playback completed: Opened BMP[0m
+[0;32mI (453039) APP: Speaker finished[0m
+[0;32mI (453049) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (453049) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (453059) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (453069) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (453069) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (453079) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (453589) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (453589) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (453599) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (453609) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (453619) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (453619) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (454129) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (454129) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (454139) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (454149) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (454159) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (454159) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (454669) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (454669) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (454679) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (454689) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (454699) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (454699) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (455209) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (455209) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (455219) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (455229) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (455239) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (455239) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (455749) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (455749) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (455759) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (455769) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (455779) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (455779) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (456289) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (456289) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (456299) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (456309) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (456319) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (456319) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (456829) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (456829) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (456839) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (456849) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (456859) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (456859) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (457369) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (457369) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (457379) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (457389) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (457399) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (457399) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (457689) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (457689) APP: State change: 3 -> 1[0m
+[0;32mI (457909) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (457909) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (457919) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (457929) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (457939) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (457939) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (458449) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (458449) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (458459) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (458469) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (458479) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (458479) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (458989) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (458989) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (458999) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (459009) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (459019) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (459019) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (459299) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (459299) APP: State change: 1 -> 5[0m
+[0;32mI (459299) APP: Bluetooth screen opened[0m
+[0;32mI (459529) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (459529) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (459539) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (459549) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (459559) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (459559) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (460069) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (460069) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (460079) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (460089) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (460099) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (460099) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (460609) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (460609) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (460619) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (460629) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (460639) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (460639) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (461149) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (461149) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (461159) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (461169) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (461179) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (461179) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (461689) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (461689) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (461699) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (461709) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (461719) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (461719) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (462229) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (462229) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (462239) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (462249) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (462259) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (462259) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (462769) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (462769) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (462779) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (462789) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (462799) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (462799) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (463309) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (463309) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (463319) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (463329) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (463339) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (463339) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (463849) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (463849) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (463859) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (463869) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (463879) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (463879) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (464039) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (464039) APP: State change: 5 -> 1[0m
+[0;32mI (464389) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (464389) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (464399) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (464409) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (464419) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (464419) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (464799) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (464799) APP: State change: 1 -> 2[0m
+[0;32mI (464799) APP: Speaker active[0m
+[0;32mI (464799) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (464799) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (464809) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (466179) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (466589) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (466989) APP: Speaker finished[0m
+[0;32mI (466989) VOICE_RECOGNITION: Before microphone initialization | Internal: 19063 | Largest: 7680 | DMA: 11275 | PSRAM: 5271088[0m
+[1;31mE (466989) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (466999) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (467009) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (467019) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (467019) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (467529) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (467529) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (467539) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (467549) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (467559) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (467559) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (468069) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (468069) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (468079) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (468089) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (468099) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (468099) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (468609) VOICE_RECOGNITION: Before microphone initialization | Internal: 18743 | Largest: 7680 | DMA: 10743 | PSRAM: 5271088[0m
+[1;31mE (468619) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (468619) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (468629) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (468639) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (468649) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (469149) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (469149) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (469159) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (469169) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (469179) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (469179) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (469689) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (469689) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (469699) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (469709) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (469719) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (469719) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (470229) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (470229) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (470239) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (470249) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (470259) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (470259) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (470769) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (470769) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (470779) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (470789) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (470799) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (470799) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (471309) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (471309) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (471319) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (471329) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (471339) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (471339) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (471849) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (471849) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (471859) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (471869) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (471879) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (471879) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (472389) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (472389) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (472399) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (472409) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (472419) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (472419) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (472929) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (472929) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (472939) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (472949) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (472959) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (472959) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (473469) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (473469) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (473479) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (473489) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (473499) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (473499) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (474009) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (474009) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (474019) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (474029) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (474039) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (474039) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (474549) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (474549) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (474559) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (474569) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (474579) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (474579) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (475089) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (475089) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (475099) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (475109) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (475119) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (475119) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (475629) VOICE_RECOGNITION: Before microphone initialization | Internal: 18459 | Largest: 7680 | DMA: 10883 | PSRAM: 5271088[0m
+[1;31mE (475639) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (475639) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (475649) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (475659) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (475669) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (476169) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (476169) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (476179) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (476189) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (476199) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (476199) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (476709) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (476709) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (476719) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (476729) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (476739) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (476739) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (477249) VOICE_RECOGNITION: Before microphone initialization | Internal: 18671 | Largest: 7680 | DMA: 10883 | PSRAM: 5271088[0m
+[1;31mE (477259) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (477259) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (477269) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (477279) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (477289) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (477789) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (477789) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (477799) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (477809) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (477819) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (477819) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (478329) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (478329) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (478339) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (478349) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (478359) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (478359) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (478869) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (478869) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (478879) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (478889) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (478899) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (478899) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (479409) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (479409) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (479419) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (479429) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (479439) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (479439) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (479949) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (479949) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (479959) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (479969) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (479979) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (479979) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (480229) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (480229) APP: State change: 2 -> 1[0m
+[0;32mI (480489) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (480489) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (480499) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (480509) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (480519) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (480519) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (480559) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (480559) APP: State change: 1 -> 0[0m
+[0;32mI (481029) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (481029) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (481039) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (481049) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (481059) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (481059) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (481569) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (481569) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (481579) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (481589) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (481599) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (481599) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (482109) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (482109) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (482119) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (482129) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (482139) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (482139) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (482369) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (482369) APP: State change: 0 -> 1[0m
+[0;32mI (482369) APP: Speaker active[0m
+[0;32mI (482369) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (482369) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (482379) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (483149) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (483559) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (483959) APP: Speaker finished[0m
+[0;32mI (483969) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (483969) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (483979) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (483989) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (483989) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (483999) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (484509) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (484509) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (484519) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (484529) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (484539) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (484539) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (485049) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (485049) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (485059) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (485069) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (485079) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (485079) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (485589) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (485589) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (485599) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (485609) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (485619) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (485619) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (486129) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (486129) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (486139) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (486149) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (486159) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (486159) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (486669) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (486669) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (486679) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (486689) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (486699) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (486699) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (487209) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (487209) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (487219) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (487229) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (487239) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (487239) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (487749) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (487749) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (487759) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (487769) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (487779) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (487779) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (488289) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (488289) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (488299) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (488309) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (488319) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (488319) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (488829) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (488829) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (488839) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (488849) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (488859) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (488859) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (489369) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (489369) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (489379) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (489389) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (489399) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (489399) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (489909) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (489909) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (489919) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (489929) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (489939) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (489939) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (490449) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (490449) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (490459) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (490469) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (490479) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (490479) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (490989) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (490989) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (490999) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (491009) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (491019) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (491019) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (491529) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (491529) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (491539) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (491549) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (491559) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (491559) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (492069) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (492069) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (492079) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (492089) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (492099) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (492099) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (492609) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (492609) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (492619) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (492629) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (492639) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (492639) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (493149) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (493149) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (493159) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (493169) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (493179) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (493179) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (493339) APP: TOUCHSCREEN EVENT: 1[0m
+[0;32mI (493339) APP: State change: 1 -> 2[0m
+[0;32mI (493339) APP: Speaker active[0m
+[0;32mI (493339) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (493339) SPEAKER_TEST: Playing voice: Opened QMI[0m
+[0;32mI (493349) SPEAKER_TEST: Samples: 19584, duration: 1.22 seconds[0m
+[0;32mI (494719) SPEAKER_TEST: Audio peak amplitude: 13646[0m
+[0;32mI (495129) SPEAKER_TEST: Voice playback completed: Opened QMI[0m
+[0;32mI (495529) APP: Speaker finished[0m
+[0;32mI (495529) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (495529) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (495539) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (495549) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (495559) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (495559) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (496069) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (496069) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (496079) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (496089) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (496099) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (496099) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (496609) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (496609) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (496619) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (496629) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (496639) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (496639) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (497149) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (497149) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (497159) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (497169) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (497179) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (497179) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (497689) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (497689) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (497699) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (497709) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (497719) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (497719) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (498229) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (498229) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (498239) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (498249) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (498259) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (498259) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (498769) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (498769) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (498779) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (498789) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (498799) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (498799) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (499309) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (499309) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (499319) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (499329) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (499339) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (499339) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (499849) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (499849) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (499859) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (499869) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (499879) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (499879) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (500389) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (500389) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (500399) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (500409) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (500419) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (500419) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (500929) VOICE_RECOGNITION: Before microphone initialization | Internal: 19139 | Largest: 7680 | DMA: 11351 | PSRAM: 5271088[0m
+[1;31mE (500929) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (500939) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (500949) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (500959) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (500959) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (501469) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (501469) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (501479) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (501489) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (501499) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (501499) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (501539) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (501539) APP: State change: 2 -> 1[0m
+[0;32mI (502009) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (502009) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (502019) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (502029) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (502039) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (502039) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (502309) APP: TOUCHSCREEN EVENT: 8[0m
+[0;32mI (502309) APP: State change: 1 -> 6[0m
+[0;32mI (502549) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (502549) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (502559) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (502569) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (502579) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (502579) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (503089) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (503089) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (503099) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (503109) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (503119) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (503119) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (503629) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (503629) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (503639) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (503649) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (503659) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (503659) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (504169) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (504169) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (504179) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (504189) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (504199) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (504199) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (504709) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (504709) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (504719) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (504729) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (504739) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (504739) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (505249) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (505249) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (505259) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (505269) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (505279) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (505279) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (505789) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (505789) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (505799) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (505809) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (505819) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (505819) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (506329) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (506329) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (506339) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (506349) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (506359) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (506359) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (506869) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (506869) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (506879) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (506889) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (506899) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (506899) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (507409) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (507409) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (507419) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (507429) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (507439) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (507439) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (507949) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (507949) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (507959) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (507969) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (507979) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (507979) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (508489) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (508489) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (508499) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (508509) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (508519) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (508519) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (508679) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (508679) APP: State change: 6 -> 1[0m
+[0;32mI (509029) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (509029) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (509039) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (509049) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (509059) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (509059) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (509569) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (509569) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (509579) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (509589) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (509599) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (509599) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (510109) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (510109) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (510119) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (510129) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (510139) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (510139) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (510209) APP: TOUCHSCREEN EVENT: 4[0m
+[0;32mI (510209) APP: State change: 1 -> 0[0m
+[0;32mI (510649) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (510649) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (510659) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (510669) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (510679) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (510679) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (511189) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (511189) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (511199) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (511209) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (511219) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (511219) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (511729) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (511729) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (511739) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (511749) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (511759) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (511759) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (512269) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (512269) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (512279) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (512289) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (512299) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (512299) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (512809) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (512809) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (512819) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (512829) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (512839) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (512839) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (513349) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (513349) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (513359) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (513369) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (513379) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (513379) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (513889) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (513889) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (513899) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (513909) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (513919) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (513919) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (514429) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (514429) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (514439) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (514449) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (514459) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (514459) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (514969) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (514969) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (514979) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (514989) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (514999) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (514999) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (515509) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (515509) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (515519) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (515529) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (515539) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (515539) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (516049) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (516049) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (516059) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (516069) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (516079) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (516079) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (516589) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (516589) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (516599) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (516609) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (516619) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (516619) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (517129) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (517129) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (517139) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (517149) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (517159) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (517159) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (517669) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (517669) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (517679) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (517689) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (517699) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (517699) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
+[0;32mI (518209) VOICE_RECOGNITION: Before microphone initialization | Internal: 19127 | Largest: 7680 | DMA: 11339 | PSRAM: 5271088[0m
+[1;31mE (518209) i2s_common: i2s_alloc_dma_desc(657): allocate DMA buffer failed[0m
+[1;31mE (518219) i2s_std: i2s_std_set_slot(144): allocate memory for dma descriptor failed[0m
+[1;31mE (518229) i2s_std: i2s_channel_init_std_mode(326): initialize channel failed while setting slot[0m
+[1;31mE (518239) VOICE_RECOGNITION: I2S standard mode initialization failed: ESP_ERR_NO_MEM[0m
+[1;31mE (518239) VOICE_RECOGNITION: Microphone restart failed: ESP_ERR_NO_MEM[0m
