@@ -18,6 +18,8 @@ idf_component_register(
         voice_recognition
         ble_service
         wifi_service
+        ota_service
+        app_update
         freertos
         log
 )

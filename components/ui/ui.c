@@ -1,4 +1,3 @@
-
 #include "ui.h"
 
 #include <stddef.h>
@@ -51,6 +50,25 @@ static lv_obj_t *s_bluetooth_screen = NULL;
 static lv_obj_t *s_wifi_screen = NULL;
 static lv_obj_t *s_wifi_scan_screen = NULL;
 static lv_obj_t *s_wifi_password_screen = NULL;
+
+/* OTA widgets are allocated on demand, not at boot. */
+static lv_obj_t *s_ota_screen = NULL;
+static lv_obj_t *s_ota_network_label = NULL;
+static lv_obj_t *s_ota_current_label = NULL;
+static lv_obj_t *s_ota_latest_label = NULL;
+static lv_obj_t *s_ota_notes_label = NULL;
+static lv_obj_t *s_ota_check_button = NULL;
+static lv_obj_t *s_ota_progress_label = NULL;
+static lv_obj_t *s_ota_progress_track = NULL;
+static lv_obj_t *s_ota_progress_fill = NULL;
+static lv_obj_t *s_ota_bytes_label = NULL;
+static lv_obj_t *s_ota_message_label = NULL;
+static lv_obj_t *s_ota_start_button = NULL;
+static lv_obj_t *s_ota_back_button = NULL;
+static bool s_ota_busy = false;
+static bool s_ota_connected = false;
+static bool s_ota_available = false;
+static bool s_ota_message_override = false;
 
 /* =====================================================
  * QMI8658 OBJECTS
@@ -174,7 +192,8 @@ typedef enum {
     UI_ICON_TEMPERATURE,
     UI_ICON_OPTICAL,
     UI_ICON_BLUETOOTH,
-    UI_ICON_WIFI
+    UI_ICON_WIFI,
+    UI_ICON_OTA
 } ui_icon_t;
 
 /* =====================================================
@@ -265,6 +284,12 @@ static void ui_wifi_clicked(lv_event_t *event)
 {
     (void)event;
     ui_emit_event(UI_EVENT_WIFI);
+}
+
+static void ui_ota_clicked(lv_event_t *event)
+{
+    (void)event;
+    ui_emit_event(UI_EVENT_OTA);
 }
 
 static void ui_wifi_scan_clicked(lv_event_t *event)
@@ -938,6 +963,18 @@ static void ui_draw_icon(
             break;
         }
 
+        case UI_ICON_OTA:
+        {
+            static const lv_point_precise_t arrow[] = {
+                {20, 2}, {20, 25}, {12, 17}, {20, 25}, {28, 17}
+            };
+            static const lv_point_precise_t tray[] = {
+                {5, 24}, {5, 36}, {35, 36}, {35, 24}
+            };
+            ui_draw_line(parent, arrow, 5, color, 3);
+            ui_draw_line(parent, tray, 4, color, 3);
+            break;
+        }
         default:
             break;
     }
@@ -1321,6 +1358,16 @@ static void ui_build_menu_page_2(void)
         UI_WIFI_COLOR,
         UI_ICON_WIFI,
         ui_wifi_clicked
+    );
+
+    ui_create_dashboard_tile(
+        s_menu_page_2,
+        212, 104,
+        "OTA",
+        "Firmware",
+        UI_PRIMARY_COLOR,
+        UI_ICON_OTA,
+        ui_ota_clicked
     );
 
     ui_create_label(
@@ -2747,6 +2794,205 @@ static void ui_build_wifi_password_screen(void)
     );
 }
 
+
+/* =====================================================
+ * OTA SCREEN - LAZY ALLOCATION, GUI TASK ONLY
+ * ===================================================== */
+
+static void ui_ota_apply_controls(void)
+{
+    if (s_ota_screen == NULL) return;
+    ui_set_button_enabled(s_ota_check_button, s_ota_connected && !s_ota_busy);
+    ui_set_button_enabled(s_ota_start_button,
+        s_ota_connected && !s_ota_busy && s_ota_available);
+    ui_set_button_enabled(s_ota_back_button, !s_ota_busy);
+}
+
+static void ui_ota_check_clicked(lv_event_t *event)
+{
+    (void)event;
+    if (s_ota_busy || !s_ota_connected) return;
+    s_ota_message_override = false;
+    ui_emit_event(UI_EVENT_OTA_CHECK);
+}
+
+static void ui_ota_start_clicked(lv_event_t *event)
+{
+    (void)event;
+    if (s_ota_busy || !s_ota_connected || !s_ota_available) return;
+    s_ota_message_override = false;
+    ui_emit_event(UI_EVENT_OTA_START);
+}
+
+static void ui_ota_back_clicked(lv_event_t *event)
+{
+    (void)event;
+    if (!s_ota_busy) ui_emit_event(UI_EVENT_BACK);
+}
+
+static void ui_build_ota_screen(void)
+{
+    s_ota_screen = ui_create_screen();
+    if (s_ota_screen == NULL) return;
+
+    ui_create_label(s_ota_screen, "Software Update", 245, 43,
+        UI_TEXT_COLOR, &lv_font_montserrat_24);
+    s_ota_network_label = ui_create_label(s_ota_screen,
+        "Connect to Wi-Fi first", 270, 76,
+        UI_MUTED_COLOR, &lv_font_montserrat_16);
+
+    ui_create_panel(s_ota_screen, 280, 78, 66, 100, 15, UI_CARD_COLOR);
+    s_ota_current_label = ui_create_label(s_ota_screen, "Installed: --", 260, 111,
+        UI_TEXT_COLOR, &lv_font_montserrat_18);
+    s_ota_latest_label = ui_create_label(s_ota_screen, "Latest: Not checked", 260, 144,
+        UI_MUTED_COLOR, &lv_font_montserrat_18);
+    lv_label_set_long_mode(s_ota_current_label, LV_LABEL_LONG_MODE_CLIP);
+    lv_label_set_long_mode(s_ota_latest_label, LV_LABEL_LONG_MODE_CLIP);
+
+    s_ota_notes_label = ui_create_label(s_ota_screen, "", 280, 184,
+        UI_MUTED_COLOR, &lv_font_montserrat_14);
+    lv_label_set_long_mode(s_ota_notes_label, LV_LABEL_LONG_MODE_WRAP);
+    lv_obj_set_height(s_ota_notes_label, 54);
+    lv_obj_set_scrollable(s_ota_notes_label, false);
+
+    s_ota_progress_label = ui_create_label(s_ota_screen, "0%", 260, 183,
+        UI_PRIMARY_COLOR, &lv_font_montserrat_24);
+    s_ota_progress_track = ui_create_panel(s_ota_screen, 260, 12, 76, 215,
+        6, UI_BORDER_COLOR);
+    s_ota_progress_fill = ui_create_panel(s_ota_progress_track, 1, 12, 0, 0,
+        6, UI_PRIMARY_COLOR);
+    s_ota_bytes_label = ui_create_label(s_ota_screen, "", 270, 230,
+        UI_MUTED_COLOR, &lv_font_montserrat_14);
+    lv_obj_set_hidden(s_ota_progress_label, true);
+    lv_obj_set_hidden(s_ota_progress_track, true);
+    lv_obj_set_hidden(s_ota_progress_fill, true);
+    lv_obj_set_hidden(s_ota_bytes_label, true);
+
+    s_ota_message_label = ui_create_label(s_ota_screen, "Check for updates", 280, 250,
+        UI_MUTED_COLOR, &lv_font_montserrat_14);
+    lv_label_set_long_mode(s_ota_message_label, LV_LABEL_LONG_MODE_WRAP);
+    lv_obj_set_height(s_ota_message_label, 38);
+    lv_obj_set_scrollable(s_ota_message_label, false);
+
+    s_ota_check_button = ui_create_button(s_ota_screen, "Check for Updates", 140, 42, 294,
+        UI_CARD_COLOR, UI_TEXT_COLOR, &lv_font_montserrat_14, ui_ota_check_clicked);
+    lv_obj_align(s_ota_check_button, LV_ALIGN_TOP_MID, -73, 294);
+    ui_add_border(s_ota_check_button, UI_BORDER_COLOR);
+    s_ota_start_button = ui_create_button(s_ota_screen, "Install Update", 140, 42, 294,
+        UI_PRIMARY_COLOR, UI_BG_COLOR, &lv_font_montserrat_14, ui_ota_start_clicked);
+    lv_obj_align(s_ota_start_button, LV_ALIGN_TOP_MID, 73, 294);
+    s_ota_back_button = ui_create_button(s_ota_screen, LV_SYMBOL_LEFT " Back", 120, 42, 344,
+        UI_CARD_COLOR, UI_TEXT_COLOR, &lv_font_montserrat_20, ui_ota_back_clicked);
+    ui_add_border(s_ota_back_button, UI_BORDER_COLOR);
+    ui_ota_apply_controls();
+}
+
+void ui_show_ota(void)
+{
+    ui_clear_wifi_password();
+    if (s_ota_screen == NULL) ui_build_ota_screen();
+    if (s_ota_screen == NULL) return;
+    s_ota_message_override = false;
+    lv_screen_load(s_ota_screen);
+    ESP_LOGI(TAG, "GitHub OTA screen opened");
+}
+
+void ui_set_ota_message(const char *message, bool is_error)
+{
+    if (s_ota_message_label == NULL) return;
+    s_ota_message_override = message != NULL && message[0] != '\0';
+    ui_update_label(s_ota_message_label, message ? message : "");
+    ui_update_label_color(s_ota_message_label, is_error ? UI_MAX_COLOR : UI_MUTED_COLOR);
+}
+
+void ui_set_ota_status(const ui_ota_status_t *status)
+{
+    if (status == NULL || s_ota_screen == NULL) return;
+    s_ota_connected = status->wifi_connected;
+    s_ota_busy = status->running || status->completed || status->state == UI_OTA_STATE_SUCCESS;
+    s_ota_available = status->update_available && status->state == UI_OTA_STATE_UPDATE_AVAILABLE;
+    ui_ota_apply_controls();
+    ui_update_label(s_ota_network_label,
+        s_ota_connected ? "Wi-Fi connected" : "Connect to Wi-Fi first");
+    ui_update_label_color(s_ota_network_label,
+        s_ota_connected ? UI_SUCCESS_COLOR : UI_MAX_COLOR);
+
+    char text[96];
+    snprintf(text, sizeof(text), "Installed: %.31s",
+        status->current_version[0] ? status->current_version : "--");
+    ui_update_label(s_ota_current_label, text);
+    snprintf(text, sizeof(text), "Latest: %.31s",
+        status->latest_version[0] ? status->latest_version :
+        status->state == UI_OTA_STATE_CHECKING ? "Checking..." : "Not checked");
+    ui_update_label(s_ota_latest_label, text);
+    ui_update_label_color(s_ota_latest_label, s_ota_available ? UI_SUCCESS_COLOR : UI_MUTED_COLOR);
+
+    bool transfer = status->state == UI_OTA_STATE_CONNECTING ||
+        status->state == UI_OTA_STATE_DOWNLOADING ||
+        status->state == UI_OTA_STATE_VERIFYING || status->state == UI_OTA_STATE_SUCCESS;
+    lv_obj_set_hidden(s_ota_notes_label, transfer);
+    lv_obj_set_hidden(s_ota_progress_label, !transfer);
+    lv_obj_set_hidden(s_ota_progress_track, !transfer);
+    lv_obj_set_hidden(s_ota_bytes_label, !transfer);
+    if (!transfer) {
+        /* Bounded preview; the complete notes remain in service metadata. */
+        ui_update_label(s_ota_notes_label, s_ota_available && status->release_notes[0]
+            ? status->release_notes : "");
+    }
+
+    unsigned progress = status->completed || status->state == UI_OTA_STATE_SUCCESS
+        ? 100U : (unsigned)status->progress;
+    if (progress > 100U) progress = 100U;
+    if (!status->completed && status->state != UI_OTA_STATE_SUCCESS && progress > 99U) progress = 99U;
+    snprintf(text, sizeof(text), "%u%%", progress);
+    ui_update_label(s_ota_progress_label, text);
+    uint32_t color = status->failed ? UI_MAX_COLOR :
+        status->completed ? UI_SUCCESS_COLOR : UI_PRIMARY_COLOR;
+    ui_update_label_color(s_ota_progress_label, color);
+    unsigned width = (260U * progress) / 100U;
+    lv_obj_set_hidden(s_ota_progress_fill, !transfer || width == 0);
+    if (width > 0) lv_obj_set_width(s_ota_progress_fill, (int32_t)width);
+    if (!lv_color_eq(lv_obj_get_style_bg_color(s_ota_progress_fill, 0), lv_color_hex(color))) {
+        lv_obj_set_style_bg_color(s_ota_progress_fill, lv_color_hex(color), 0);
+    }
+    long downloaded = status->bytes_downloaded > 0 ? (long)status->bytes_downloaded : 0L;
+    if (status->total_bytes > 0) {
+        snprintf(text, sizeof(text), "%ld / %ld KiB", downloaded / 1024L,
+            (long)status->total_bytes / 1024L);
+    } else {
+        snprintf(text, sizeof(text), "%ld KiB downloaded", downloaded / 1024L);
+    }
+    ui_update_label(s_ota_bytes_label, text);
+
+    if (s_ota_busy) s_ota_message_override = false;
+    if (!s_ota_message_override) {
+        const char *message = status->message;
+        if (message == NULL || message[0] == '\0') {
+            switch (status->state) {
+                case UI_OTA_STATE_CHECKING: message = "Checking GitHub..."; break;
+                case UI_OTA_STATE_UP_TO_DATE: message = "No update available"; break;
+                case UI_OTA_STATE_UPDATE_AVAILABLE: message = "New firmware available"; break;
+                case UI_OTA_STATE_CONNECTING: message = "Connecting..."; break;
+                case UI_OTA_STATE_DOWNLOADING: message = "Downloading firmware..."; break;
+                case UI_OTA_STATE_VERIFYING: message = "Verifying firmware..."; break;
+                case UI_OTA_STATE_SUCCESS: message = "Restarting..."; break;
+                case UI_OTA_STATE_FAILED: message = "Failed. Check again."; break;
+                default: message = s_ota_connected ? "Check for updates" : "Connect to Wi-Fi first"; break;
+            }
+        }
+        if (transfer && s_ota_busy && !status->completed && status->state != UI_OTA_STATE_SUCCESS) {
+            snprintf(text, sizeof(text), "%.40s\nDo not power off", message);
+            ui_update_label(s_ota_message_label, text);
+        } else {
+            ui_update_label(s_ota_message_label, message);
+        }
+        ui_update_label_color(s_ota_message_label,
+            status->failed || status->state == UI_OTA_STATE_FAILED ? UI_MAX_COLOR :
+            status->completed || s_ota_available || status->state == UI_OTA_STATE_UP_TO_DATE ? UI_SUCCESS_COLOR :
+            s_ota_busy ? UI_BMP_COLOR : UI_MUTED_COLOR);
+    }
+}
+
 /* =====================================================
  * PUBLIC UI INITIALIZATION
  * ===================================================== */
@@ -2773,11 +3019,11 @@ esp_err_t ui_init(void)
 
     ui_build_wifi_scan_screen();
 
-    /* Password screen is created on first use. */
+    /* Password and OTA screens are created on first use. */
 
     lv_screen_load(s_home_screen);
 
-    ESP_LOGI(TAG, "Nine screens created; password screen deferred");
+    ESP_LOGI(TAG, "Nine screens created; password and OTA screens deferred");
 
     ESP_LOGI(TAG, "QMI dashboard initialized");
     ESP_LOGI(TAG, "BMP dashboard initialized");

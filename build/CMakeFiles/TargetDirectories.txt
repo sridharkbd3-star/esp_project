@@ -154,6 +154,13 @@ C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_bootloader_
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_bootloader_format/CMakeFiles/install/local.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_bootloader_format/CMakeFiles/install/strip.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/__idf_app_update.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/blank_ota_data.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/read-otadata.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/read_otadata.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/erase-otadata.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/erase_otadata.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/otadata-flash.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/encrypted-otadata-flash.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/edit_cache.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/rebuild_cache.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/app_update/CMakeFiles/list_install_components.dir
@@ -1085,3 +1092,10 @@ C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/main/CMakeFiles
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/main/CMakeFiles/install.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/main/CMakeFiles/install/local.dir
 C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/main/CMakeFiles/install/strip.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/__idf_ota_service.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/edit_cache.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/rebuild_cache.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/list_install_components.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/install.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/install/local.dir
+C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/ota_service/CMakeFiles/install/strip.dir

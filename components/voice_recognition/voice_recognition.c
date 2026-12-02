@@ -63,17 +63,25 @@ static i2s_chan_handle_t s_rx = NULL;
 static bool s_mic_enabled = false;
 
 static atomic_bool s_paused = false;
+
 static atomic_uint s_generation = 0;
+
+/* Actual voice recognition readiness for OTA */
+
+static atomic_bool s_ready = false;
 
 static srmodel_list_t *s_models = NULL;
 
 static const esp_mn_iface_t *s_multinet = NULL;
+
 static model_iface_data_t *s_model_data = NULL;
 
 static int32_t *s_raw_buffer = NULL;
+
 static int16_t *s_mn_buffer = NULL;
 
 static int s_mn_chunk = 0;
+
 static int32_t s_dc = 0;
 
 static bool s_commands_allocated = false;
@@ -109,6 +117,47 @@ static void voice_log_memory(const char *stage)
             MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT
         )
     );
+}
+
+/* =====================================================
+ * OTA READINESS SIGNAL
+ * ===================================================== */
+
+bool voice_recognition_is_ready(void)
+{
+    return atomic_load(&s_ready);
+}
+
+static void voice_set_ready(bool ready)
+{
+    bool previous = atomic_exchange(
+        &s_ready,
+        ready
+    );
+
+    if (previous == ready) {
+        return;
+    }
+
+    if (ready) {
+
+        ESP_LOGI(
+            TAG,
+            "VOICE READINESS: VERIFIED"
+        );
+
+        ESP_LOGI(
+            TAG,
+            "Microphone and MultiNet processing operational"
+        );
+
+    } else {
+
+        ESP_LOGW(
+            TAG,
+            "VOICE READINESS: NOT READY"
+        );
+    }
 }
 
 /* =====================================================
@@ -226,8 +275,6 @@ static bool command_is_valid(int id)
 /* =====================================================
  * MICROPHONE DISABLE
  *
- * IMPORTANT:
- *
  * Disable I2S without deleting the channel.
  * DMA buffers remain allocated.
  * ===================================================== */
@@ -272,7 +319,6 @@ static esp_err_t microphone_disable(void)
  * MICROPHONE ENABLE
  *
  * Reuse the existing I2S channel and DMA buffers.
- * No new channel allocation is required.
  * ===================================================== */
 
 static esp_err_t microphone_enable(void)
@@ -317,9 +363,7 @@ static esp_err_t microphone_enable(void)
  * PERMANENT MICROPHONE CLEANUP
  *
  * Only used when the entire voice task terminates.
- *
- * Do not call this function during normal pause
- * or resume operations.
+ * Do not call during normal pause/resume.
  * ===================================================== */
 
 static void microphone_close(void)
@@ -510,9 +554,7 @@ static esp_err_t microphone_init(void)
 /* =====================================================
  * RESTART EXISTING MICROPHONE CHANNEL
  *
- * No i2s_del_channel().
- * No i2s_new_channel().
- * No DMA buffer reallocation.
+ * No channel deletion or DMA reallocation.
  * ===================================================== */
 
 static esp_err_t microphone_restart(void)
@@ -983,12 +1025,6 @@ static esp_err_t microphone_read_frame(
 
 /* =====================================================
  * DISCARD STALE AUDIO FRAMES
- *
- * Remove any audio captured before or during
- * speaker playback.
- *
- * Four MultiNet frames are approximately 128 ms
- * when the model chunk size is 512 samples.
  * ===================================================== */
 
 static esp_err_t microphone_discard_frames(
@@ -1006,7 +1042,9 @@ static esp_err_t microphone_discard_frames(
         }
 
         uint32_t average = 0;
+
         uint32_t peak = 0;
+
         uint32_t clipped = 0;
 
         esp_err_t err =
@@ -1117,6 +1155,10 @@ static void execute_command(
 
 static void voice_cleanup(void)
 {
+    /* Never report ready after cleanup. */
+
+    voice_set_ready(false);
+
     microphone_close();
 
     if (s_raw_buffer != NULL) {
@@ -1184,6 +1226,8 @@ static void voice_recognition_task(void *arg)
 {
     (void)arg;
 
+    voice_set_ready(false);
+
     ESP_LOGI(
         TAG,
         "Voice recognition running on Core %d",
@@ -1224,8 +1268,8 @@ static void voice_recognition_task(void *arg)
     }
 
     /*
-     * Restart the existing channel after model
-     * initialization without releasing DMA.
+     * Restart existing channel after model initialization
+     * without releasing persistent DMA.
      */
 
     err = microphone_restart();
@@ -1256,9 +1300,11 @@ static void voice_recognition_task(void *arg)
     uint32_t frame_count = 0;
 
     uint64_t processing_total = 0;
+
     uint64_t processing_max = 0;
 
     uint32_t clipping_total = 0;
+
     uint32_t interval_peak = 0;
 
     uint64_t amplitude_total = 0;
@@ -1274,7 +1320,12 @@ static void voice_recognition_task(void *arg)
 
     ESP_LOGI(
         TAG,
-        "CONTINUOUS VOICE RECOGNITION READY"
+        "CONTINUOUS VOICE RECOGNITION INITIALIZED"
+    );
+
+    ESP_LOGI(
+        TAG,
+        "Waiting for first valid processed audio frame"
     );
 
     ESP_LOGI(
@@ -1320,15 +1371,13 @@ static void voice_recognition_task(void *arg)
     );
 
     voice_log_memory(
-        "Voice recognition ready"
+        "Voice recognition initialized"
     );
 
     while (true) {
 
         /* =============================================
-         * PAUSE DURING SPEAKER PLAYBACK
-         *
-         * IMPORTANT:
+         * PAUSE DURING SPEAKER PLAYBACK OR OTA
          *
          * Do not delete the I2S channel.
          * Do not release DMA buffers.
@@ -1348,6 +1397,8 @@ static void voice_recognition_task(void *arg)
                 err = microphone_disable();
 
                 if (err != ESP_OK) {
+
+                    voice_set_ready(false);
 
                     ESP_LOGW(
                         TAG,
@@ -1376,9 +1427,6 @@ static void voice_recognition_task(void *arg)
 
         /* =============================================
          * RESUME EXISTING MICROPHONE
-         *
-         * Reuse the allocated DMA buffers instead
-         * of allocating another I2S channel.
          * ============================================= */
 
         if (
@@ -1394,6 +1442,8 @@ static void voice_recognition_task(void *arg)
             err = microphone_restart();
 
             if (err != ESP_OK) {
+
+                voice_set_ready(false);
 
                 ESP_LOGE(
                     TAG,
@@ -1424,6 +1474,8 @@ static void voice_recognition_task(void *arg)
                 resume_required = true;
 
                 if (!recognition_cancelled(generation)) {
+
+                    voice_set_ready(false);
 
                     ESP_LOGW(
                         TAG,
@@ -1506,6 +1558,8 @@ static void voice_recognition_task(void *arg)
 
             if (!recognition_cancelled(generation)) {
 
+                voice_set_ready(false);
+
                 ESP_LOGW(
                     TAG,
                     "Microphone read failed: %s",
@@ -1513,7 +1567,7 @@ static void voice_recognition_task(void *arg)
                 );
 
                 /*
-                 * Recover using the existing channel.
+                 * Recover using existing channel.
                  * Never delete DMA on a read error.
                  */
 
@@ -1573,6 +1627,51 @@ static void voice_recognition_task(void *arg)
         }
 
         if (recognition_cancelled(generation)) {
+
+            continue;
+        }
+
+        /* =============================================
+         * VERIFY ACTUAL VOICE PROCESSING
+         *
+         * Task creation alone is not enough.
+         *
+         * Reaching this point confirms microphone
+         * initialization, model loading, speech command
+         * registration, audio capture and inference.
+         * ============================================= */
+
+        if (
+            state == ESP_MN_STATE_DETECTING ||
+            state == ESP_MN_STATE_DETECTED ||
+            state == ESP_MN_STATE_TIMEOUT
+        ) {
+
+            if (!voice_recognition_is_ready()) {
+
+                voice_set_ready(true);
+
+                ESP_LOGI(
+                    TAG,
+                    "CONTINUOUS VOICE RECOGNITION READY"
+                );
+            }
+
+        } else {
+
+            voice_set_ready(false);
+
+            ESP_LOGW(
+                TAG,
+                "Unexpected MultiNet state: %d",
+                (int)state
+            );
+
+            resume_required = true;
+
+            vTaskDelay(
+                pdMS_TO_TICKS(50)
+            );
 
             continue;
         }
@@ -1746,14 +1845,14 @@ static void voice_recognition_task(void *arg)
             amplitude_total = 0;
         }
 
-        /*
-         * Allow FreeRTOS idle task execution.
-         */
+        /* Allow FreeRTOS idle task execution. */
 
         vTaskDelay(1);
     }
 
 task_exit:
+
+    voice_set_ready(false);
 
     ESP_LOGE(
         TAG,
@@ -1788,6 +1887,11 @@ esp_err_t voice_recognition_start(
     s_callback = callback;
 
     s_user_data = user_data;
+
+    atomic_store(
+        &s_ready,
+        false
+    );
 
     atomic_store(
         &s_paused,
@@ -1828,6 +1932,11 @@ esp_err_t voice_recognition_start(
         s_callback = NULL;
 
         s_user_data = NULL;
+
+        atomic_store(
+            &s_ready,
+            false
+        );
 
         ESP_LOGE(
             TAG,

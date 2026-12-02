@@ -1,6 +1,6 @@
 # ninja log v6
 228714	232075	8178498350274672	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_utility.c.obj	d0b1c4fc0263beef
-86	39994	8179009553576646	build.ninja	4b951155e608dcbf
+92	34885	8179042787969398	build.ninja	4b951155e608dcbf
 338829	356306	8178499451409956	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/vision/image/dl_image_pixel_cvt_dispatch_rgb8882gray.cpp.obj	143d8ed5d92220bc
 181609	183821	8178497879182793	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32s3/adc_periph.c.obj	8c949ef7d469a50f
 549010	557694	8178501553226326	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888_premultiplied.c.obj	c5e24f1329d8cb09
@@ -15,11 +15,11 @@
 271	419	8178493880575196	esp-idf/esp_system/ld/memory.ld	1e594831d52228da
 118787	126256	8178497250968691	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/apps/dhcpserver/dhcpserver.c.obj	be814e7588923f8e
 600430	608556	8178502067384339	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/drivers/x11/lv_x11_display.c.obj	ff8df77e222564c0
-169	1152	8173231534226047	partition_table/partition-table.bin	d1b7c65862bb33d8
+98	659	8179035961969498	partition_table/partition-table.bin	d1b7c65862bb33d8
 21319	22175	8178496276182915	esp-idf/esp_driver_pcnt/libesp_driver_pcnt.a	5f2a31688d26e448
 186	627	8173231535694893	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/project_elf_src_esp32s3.c	3f32d700748f3502
 724429	726956	8178503307381470	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/property/lv_chart_properties.c.obj	8dfcfa6a4768faa1
-169	1152	8173231534226047	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/partition_table/partition-table.bin	d1b7c65862bb33d8
+98	659	8179035961969498	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/partition_table/partition-table.bin	d1b7c65862bb33d8
 777658	787885	8178503839657227	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/libs/tiny_ttf/lv_example_tiny_ttf_1.c.obj	7f4296e2636eb08c
 25363	35748	8178496316738181	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/port/os_xtensa.c.obj	74638d405d9da7aa
 618307	626810	8178502246221728	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/font/lv_font_unscii_16.c.obj	da53b4c0c7733bdb
@@ -58,12 +58,12 @@
 135726	136360	8178497420364791	esp-idf/esp_phy/libesp_phy.a	79e7c160d5cdcceb
 2731	6154	8178496090347631	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_ws.c.obj	6acc12c416557fe6
 9332	9629	8178496156395680	esp-idf/esp-tls/libesp-tls.a	55ed9335689120fc
-269387	275517	8178498756975400	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/esp/v5.5.6/esp-idf/components/mbedtls/port/esp_ds/esp_rsa_sign_alt.c.obj	3e6235df5b898f15
-24489	31637	8178496307960965	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/esp32s3/esp_coex_adapter.c.obj	8d3c30f18afc0324
 257	2730	8178496065614138	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_parse.c.obj	de614bbfa3ef59b1
-166890	170473	8178497732046279	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/esp_clk_tree.c.obj	cbe383914d276644
-722502	724215	8178503288305571	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/led/lv_led.c.obj	4f2a9246ab3d98e8
+24489	31637	8178496307960965	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/esp32s3/esp_coex_adapter.c.obj	8d3c30f18afc0324
+269387	275517	8178498756975400	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/esp/v5.5.6/esp-idf/components/mbedtls/port/esp_ds/esp_rsa_sign_alt.c.obj	3e6235df5b898f15
 4314	8230	8178496106184276	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls.c.obj	7773f6b5d47ca153
+722502	724215	8178503288305571	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/led/lv_led.c.obj	4f2a9246ab3d98e8
+166890	170473	8178497732046279	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32s3/esp_clk_tree.c.obj	cbe383914d276644
 5737	8023	8178496120445769	esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/pcnt_legacy.c.obj	69b18ba08dd117bd
 64375	71353	8178496706719146	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/esp_supplicant/src/esp_owe.c.obj	b55636e2c953225e
 758952	760543	8178503652685088	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/layouts/flex/lv_example_flex_list.c.obj	3108dc4e8496aa00
@@ -87,8 +87,8 @@
 83462	90174	8178496897682946	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/memp.c.obj	8e85c6cb63047b7d
 238869	249891	8178498451945078	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/esp/v5.5.6/esp-idf/components/mbedtls/port/net_sockets.c.obj	a4bcce0630c77b02
 2132	4460	8178496084345724	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport_socks_proxy.c.obj	ee68d6a1b49f1aa1
-383652	383921	8178499899642238	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_depthwise_conv2d_block.S.obj	6c62c1b1e41808e4
-457	504	8178511120493759	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+1182	1496	8179036639450754	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_depthwise_conv2d_block.S.obj	6c62c1b1e41808e4
+447	488	8179037654889192	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
 111616	118590	8178497179256465	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/hooks/lwip_default_hooks.c.obj	97a4cdb44a27e2d9
 155034	155832	8178497613423715	esp-idf/esp_ringbuf/libesp_ringbuf.a	fa7ae7ea69e5acd0
 536331	540807	8178501426423297	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/renesas/dave2d/lv_draw_dave2d.c.obj	1573824e74969d90
@@ -140,7 +140,7 @@
 89095	96149	8178496954035388	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/core/ipv4/dhcp.c.obj	b44984bbc738613e
 107679	113369	8178497139893970	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppoe.c.obj	64245394d1c82e63
 690801	700944	8178502971133191	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/misc/lv_tree.c.obj	4c688de6cf453af9
-382808	382960	8178499891184543	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_conv2d.S.obj	ff6fb56f4ad23ff6
+1080	1454	8179036638429493	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_conv2d.S.obj	ff6fb56f4ad23ff6
 4835	5571	8178496111410297	esp-idf/esp-tls/CMakeFiles/__idf_esp-tls.dir/esp_tls_platform_port.c.obj	5d9e2034b3b83d22
 233149	234626	8178498394597973	esp-idf/bootloader_support/libbootloader_support.a	cb212b39e4d7bc6e
 337	4282	8178496066437181	esp-idf/tcp_transport/CMakeFiles/__idf_tcp_transport.dir/transport.c.obj	2b73aa17e458426e
@@ -234,7 +234,7 @@
 200133	201860	8178498064453248	esp-idf/hal/CMakeFiles/__idf_hal.dir/touch_sens_hal.c.obj	e5e522ae432a764b
 5487	7928	8178496117888626	esp-idf/driver/CMakeFiles/__idf_driver.dir/i2c/i2c.c.obj	b972e5234def1d77
 108053	113914	8178497143633520	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppos.c.obj	e7c57a38e915a813
-895341	906348	8178505016884583	esp-idf/espressif__esp-dl/libespressif__esp-dl.a	40b17bfcf41a7738
+1511	2596	8179036642766300	esp-idf/espressif__esp-dl/libespressif__esp-dl.a	40b17bfcf41a7738
 314526	340261	8178499208365373	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/vision/detect/dl_detect_postprocessor.cpp.obj	f2e27f8e84367134
 776337	778454	8178503826547437	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/libs/rlottie/lv_example_rlottie_1.c.obj	f4f7c72f3861a4db
 6714	9437	8178496130099873	esp-idf/driver/CMakeFiles/__idf_driver.dir/touch_sensor/touch_sensor_common.c.obj	f7bf0a7e22d7ad06
@@ -277,7 +277,7 @@
 9437	12508	8178496157390213	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder.c.obj	97d7be982755c569
 582410	587720	8178501887721922	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/drivers/nuttx/lv_nuttx_touchscreen.c.obj	ee455ef8d9f4028a
 212992	216944	8178498193013947	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32s3/apb_backup_dma.c.obj	1005afeae3b5a3bc
-383394	383649	8178499897017183	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_unaligned_conv2d.S.obj	9c65b138352fe108
+1176	1490	8179036639380745	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_unaligned_conv2d.S.obj	9c65b138352fe108
 21954	32113	8178496282589320	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/esp32s3/esp_adapter.c.obj	cff6a5e996587c1
 752567	761919	8178503589050644	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/get_started/lv_example_get_started_button.c.obj	81411b95a3472a88
 9550	12585	8178496158454970	esp-idf/esp_driver_rmt/CMakeFiles/__idf_esp_driver_rmt.dir/src/rmt_encoder_bytes.c.obj	d152361ab63f9aca
@@ -309,7 +309,7 @@
 569809	572536	8178501761539768	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/vg_lite/lv_vg_lite_pending.c.obj	6110f272ac0b273
 786607	788725	8178503929171488	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/others/gridnav/lv_example_gridnav_4.c.obj	87bd09807cc5ec27
 253440	257625	8178498597504617	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/gcm.c.obj	732426318231b473
-383690	384068	8178499899998096	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_depthwise_conv2d.S.obj	da5f69514c745a6e
+1188	1500	8179036639508475	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_depthwise_conv2d.S.obj	da5f69514c745a6e
 190740	192164	8178497970625004	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	2a9d307826adeac9
 113129	120660	8178497194384144	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/port/esp32xx/vfs_lwip.c.obj	bca9cdc3579a599c
 197060	199825	8178498033689424	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_oneshot_hal.c.obj	bdf59672b0cb48bd
@@ -412,7 +412,7 @@
 198244	200536	8178498045643736	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_slave_hal.c.obj	8a5d8cf40a2bb593
 15046	20408	8178496213543804	esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_sync.c.obj	fc5e454850d3ec10
 16530	21953	8178496228377547	esp-idf/esp_gdbstub/CMakeFiles/__idf_esp_gdbstub.dir/src/port/xtensa/gdbstub_xtensa.c.obj	2d0f3c47ddb503f0
-299715	323917	8178499060243052	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/module/src/dl_module_creator.cpp.obj	ac1268d02a8811d5
+1040	1406	8179036638025374	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/module/src/dl_module_creator.cpp.obj	ac1268d02a8811d5
 279057	285593	8178498853642367	esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/esp_crt_bundle/esp_crt_bundle.c.obj	cda34f101160d7b7
 504696	513316	8178501110057504	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/convert/helium/lv_draw_buf_convert_helium.c.obj	d23b0253f493a837
 265215	269387	8178498715253708	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha512.c.obj	e6191276e3b5fd5d
@@ -449,7 +449,7 @@
 19179	25362	8178496254825091	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/smartconfig.c.obj	f28cd1fd48ba8118
 99410	105679	8178497057192112	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/bridgeif_fdb.c.obj	5dee28877ce7738b
 785368	785880	8173241444154689	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/mbedtls/x509_crt_bundle	24e8bed9b2226bb6
-987579	988293	8178505938880832	esp-idf/main/libmain.a	d969fef7fba72c93
+7353	7579	8179009628762555	esp-idf/main/libmain.a	d969fef7fba72c93
 624087	625759	8178502304072957	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/fs/lv_fs_posix.c.obj	c2f2aec6ade7154
 21630	25851	8178496279401869	esp-idf/esp_wifi/CMakeFiles/__idf_esp_wifi.dir/src/wifi_default_ap.c.obj	c16ebcf6b8f98d5f
 658405	660999	8178502647400386	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/thorvg/tvgMath.cpp.obj	bf1d2fe27edb9e8d
@@ -607,7 +607,7 @@
 58692	66063	8178496649994659	esp-idf/wpa_supplicant/CMakeFiles/__idf_wpa_supplicant.dir/src/wps/wps_dev_attr.c.obj	5afb1c7ac2d176fa
 423542	434282	8178500298548894	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_hs_conn.c.obj	71a31154cb0ae754
 149869	155731	8178497561777072	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_rwlock.c.obj	1dfd3945ebbf4263
-921561	939358	8178505278699409	esp-idf/ble_service/CMakeFiles/__idf_ble_service.dir/ble_service.c.obj	43c92944bb49b708
+3505	7077	8179009590242150	esp-idf/ble_service/CMakeFiles/__idf_ble_service.dir/ble_service.c.obj	43c92944bb49b708
 203938	209333	8178498102475369	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/panic.c.obj	ff1641794fd809c2
 234906	240256	8178498412159400	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ticket.c.obj	96f429cbf5190993
 635603	644274	8178502419151876	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/frogfs/src/decomp_raw.c.obj	5a0f87e071300114
@@ -778,7 +778,7 @@
 126141	141815	8178497324522364	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_page.cpp.obj	fd30ef5b9b19c02c
 103260	109654	8178497095686731	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/ipv6cp.c.obj	a15a4cf67bf483f2
 236420	238321	8178498427268239	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.obj	373ae19529f30f24
-239	456	8178511118238754	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+241	446	8179037652863670	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
 105681	111833	8178497119946802	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/multilink.c.obj	59095c4bca844b87
 227297	230104	8178498336061165	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32s3/esp_efuse_table.c.obj	60984032a5a9f3c4
 107157	113053	8178497134999434	esp-idf/lwip/CMakeFiles/__idf_lwip.dir/lwip/src/netif/ppp/pppapi.c.obj	49a949a163681742
@@ -846,7 +846,7 @@
 887567	894510	8178504938787572	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/textarea/lv_example_textarea_format.c.obj	e34b5e5a972ebff0
 220935	225852	8178498272348743	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_cache_utils.c.obj	6bd15af1116e300c
 126047	141667	8178497323553949	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_cxx_api.cpp.obj	badb15ff61db7959
-504	593	8178511121765659	CMakeFiles/bootloader-complete	3639b00656938cba
+488	567	8179037656084189	CMakeFiles/bootloader-complete	3639b00656938cba
 684041	691657	8178502903538387	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/misc/lv_iter.c.obj	c2756eb471d0ab79
 570899	578558	8178501772084666	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/vg_lite/lv_vg_lite_stroke.c.obj	6e7d35a502e7af26
 148933	154740	8178497552454972	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_cond_var.c.obj	196afa40351b4783
@@ -871,7 +871,7 @@
 125526	142674	8178497318349908	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_api.cpp.obj	e5578e30607e7d5b
 130308	145915	8178497366172742	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_types.cpp.obj	43f7e894965f6965
 196111	198332	8178498024315083	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdm_hal.c.obj	15caaba2456bc44d
-239	456	8178511118238754	bootloader/bootloader.elf	8736ceebe18462c5
+241	446	8179037652863670	bootloader/bootloader.elf	8736ceebe18462c5
 126520	142349	8178497328292591	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_pagemanager.cpp.obj	dec1409fc1c56132
 134325	136445	8178497406343646	esp-idf/nvs_flash/CMakeFiles/__idf_nvs_flash.dir/src/nvs_bootloader_aes.c.obj	dd4e572f4d3a88e9
 867669	881903	8178504739826186	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/scale/lv_example_scale_label_recolor.c.obj	84700015b9462aa5
@@ -945,7 +945,7 @@
 259986	263512	8178498662944568	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_cipher.c.obj	cf86dafdf7102875
 156415	157310	8178497627179068	esp-idf/esp_timer/libesp_timer.a	1d4f409aea25a284
 158536	162906	8178497648453457	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/port_common.c.obj	d2bc30a21d0aadb3
-239509	240298	8178498458457669	esp-idf/esp_app_format/libesp_app_format.a	6878697dd6c53ee7
+852	1039	8179036636108850	esp-idf/esp_app_format/libesp_app_format.a	6878697dd6c53ee7
 949162	955422	8178505554699033	esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/port/freertos/ffsystem.c.obj	4990d8d3ff9e9554
 724041	726720	8178503303802666	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/property/lv_animimage_properties.c.obj	8f048e43c312d994
 295670	298592	8178499019794042	esp-idf/espressif__cjson/CMakeFiles/__idf_espressif__cjson.dir/cJSON/cJSON_Utils.c.obj	bcf83437d884f121
@@ -1113,7 +1113,7 @@
 195708	197915	8178498020132901	esp-idf/hal/CMakeFiles/__idf_hal.dir/uhci_hal.c.obj	ede6e82111f59c43
 607680	611272	8178502140202703	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/font/lv_font_montserrat_12.c.obj	df8f8c2d57266570
 676222	684865	8178502826101710	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/misc/cache/instance/lv_image_cache.c.obj	b5ba957fc0c10e76
-246	386	8178511118380514	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+246	381	8179037652863670	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
 195951	197883	8178498022873784	esp-idf/hal/CMakeFiles/__idf_hal.dir/gdma_hal_top.c.obj	1c6bbe6c41a4633c
 611356	619012	8178502176652175	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/font/lv_font_montserrat_24.c.obj	971ec0c6411b1e98
 195746	198110	8178498020546982	esp-idf/hal/CMakeFiles/__idf_hal.dir/twai_hal_v1.c.obj	712d17d98e002014
@@ -1158,7 +1158,7 @@
 199536	201670	8178498058474368	esp-idf/hal/CMakeFiles/__idf_hal.dir/usb_dwc_hal.c.obj	f90f74bb49ec1cf0
 822312	825426	8178504286226386	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/button/lv_example_button_event.c.obj	174fcbf7ccedf4cb
 279184	281827	8178498854929045	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	d4706e5372456455
-392378	400228	8178499986827752	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_kernel.cpp.obj	1e8d729cd52f6ce6
+1364	1511	8179036641252704	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_kernel.cpp.obj	1e8d729cd52f6ce6
 200440	202781	8178498067520231	esp-idf/hal/CMakeFiles/__idf_hal.dir/xt_wdt_hal.c.obj	52a51d9be0c70fcb
 939358	950534	8178505456664595	esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_binary.c.obj	b6d316f920a187f6
 279259	283805	8178498855880363	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_intr.c.obj	6c2c85c79566e402
@@ -1273,7 +1273,7 @@
 231492	236217	8178498378015400	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	e545440ae836f1d5
 232104	235099	8178498384097630	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/debug.c.obj	7768ac7566ad84d7
 254735	259822	8178498610446360	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/md.c.obj	b668725c6ade86d6
-232076	239193	8178498383860560	esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj	89fad6717db2b80d
+214	850	8179036629692014	esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj	6d60da098a1409c1
 529557	536059	8178501359142412	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/nema_gfx/lv_draw_nema_gfx_label.c.obj	24ea3c9b4614140e
 234663	235555	8178498409725677	esp-idf/efuse/libefuse.a	1fe993f65d3fabdb
 581660	589924	8178501879692879	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/drivers/nuttx/lv_nuttx_lcd.c.obj	a74699419163ced1
@@ -1289,6 +1289,7 @@
 233483	238355	8178498397942531	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.obj	81f5c6ed531df31d
 810667	821036	8178504170027224	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/styles/lv_example_style_transform_card.c.obj	b6f0cf7fedcdf192
 273619	276968	8178498799314031	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/CMakeFiles/p256m.dir/p256-m_driver_entrypoints.c.obj	58106af9fcc832b0
+660	1018	8179035965126771	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/partition_table/CMakeFiles/partition-table	12db2889e5e56ac3
 846572	855238	8178504528812360	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/imagebutton/lv_example_imagebutton_transition.c.obj	9edb61c681ca3d32
 235099	240521	8178498414088063	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls.c.obj	e021cd7eef5368aa
 610762	615143	8178502171042023	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/font/lv_font_montserrat_16.c.obj	eb6445446e544da1
@@ -1431,7 +1432,7 @@
 822070	835275	8173241806792074	esp-idf/espressif__dl_fft/CMakeFiles/__idf_espressif__dl_fft.dir/base/isa/esp32s3/dl_fft4r_fc32_aes3.S.obj	d5212c77d01914b5
 292221	296305	8178498985260716	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_cache.c.obj	d7e61fbf6b62fdf1
 557356	564334	8178501636844536	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/sw/lv_draw_sw_letter.c.obj	55c128c13512801c
-380377	398178	8178499866868339	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_loop.cpp.obj	6c0b11b8ca3aee17
+1051	1418	8179036638125834	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_loop.cpp.obj	6c0b11b8ca3aee17
 292393	296350	8178498987029156	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_check.c.obj	684785457fd9a683
 928544	930324	8178505348523525	esp-idf/esp_driver_cam/CMakeFiles/__idf_esp_driver_cam.dir/dvp/src/esp_cam_ctlr_dvp_cam.c.obj	edb7a13b61abf36b
 292423	296326	8178498987319852	esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_gc.c.obj	13115061a6b5acfb
@@ -1483,14 +1484,14 @@
 378465	394997	8178499847749061	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_add.cpp.obj	9f637d3c89d5b40d
 425605	436561	8178500319139673	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_att_svr.c.obj	5dc2ca5b9024e2b0
 360980	383689	8178499672879376	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/audio/speech_features/dl_fbank.cpp.obj	a28be8f1f810b971
-381486	399519	8178499877941751	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_select.cpp.obj	59bc34a779e244bd
+1073	1444	8179036638347650	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_select.cpp.obj	59bc34a779e244bd
 846217	857709	8178504525500712	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/image/lv_example_image_inner_align.c.obj	5385d2780df8fa78
-382961	383126	8178499892671245	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_conv2d.S.obj	553eb6c89f222ccf
-380441	397136	8178499867498243	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_dwconv_loop.cpp.obj	9c1a8a1c71063c67
-383127	383267	8178499894361687	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_conv2d.S.obj	cffd71fb2503fd45
+1147	1468	8179036639069260	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_conv2d.S.obj	553eb6c89f222ccf
+1060	1431	8179036638245799	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_dwconv_loop.cpp.obj	9c1a8a1c71063c67
+1153	1476	8179036639143052	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_conv2d.S.obj	cffd71fb2503fd45
 629418	634679	8178502357937696	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/indev/lv_gridnav.c.obj	81671a35e5e26575
-383268	383393	8178499895708861	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_conv2d.S.obj	c8dfbcaa1eff6e1e
-383817	384111	8178499901292706	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_depthwise_conv2d.S.obj	340e47d08a976a13
+1164	1482	8179036639289976	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_conv2d.S.obj	c8dfbcaa1eff6e1e
+1339	1504	8179036640956093	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_depthwise_conv2d.S.obj	340e47d08a976a13
 1132782	1144287	8173244914148610	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_dotprod.S.obj	49394445bec8af43
 383923	400787	8178499902388737	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_dotprod.cpp.obj	49e13c5053313d18
 650072	652841	8178502564700931	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/rle/lv_rle.c.obj	b8f77fc86056665c
@@ -1505,7 +1506,7 @@
 1140666	1152958	8173244992813447	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_mul2d.S.obj	eea6e92c9538b12
 386920	403123	8178499932309000	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_mul2d.cpp.obj	557c5b245a58c7
 1142350	1156506	8173245009644385	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_mul2d.S.obj	ab417882fbdb20ea
-457	504	8178511120493759	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
+447	488	8179037654889192	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
 1144288	1157101	8173245028847979	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_rms_normalization.S.obj	8d4f58e7618b87a3
 390622	407095	8178499969314068	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_norm.cpp.obj	783dde3892369672
 452539	472859	8178500588776404	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_uuid.c.obj	7d9266c1f1e9740f
@@ -1685,7 +1686,7 @@
 564734	572452	8178501710547032	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/vg_lite/lv_draw_vg_lite_fill.c.obj	1c6446e045075061
 565145	574003	8178501715217656	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/vg_lite/lv_draw_vg_lite_img.c.obj	36bcd09618b8a491
 890347	892711	8178504966762314	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/textarea/lv_example_textarea_placeholder.c.obj	b55bd959f11c5c05
-239	456	8178511118238754	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
+241	446	8179037652863670	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
 565724	574777	8178501720332374	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/draw/vg_lite/lv_draw_vg_lite_label.c.obj	923ac1ad542f1e85
 712586	725094	8178503188996604	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/calendar/lv_calendar_chinese.c.obj	1e162a101b479f65
 423345	425575	8178500296526903	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_cs.c.obj	f38e1a04e1f7ee56
@@ -1808,7 +1809,7 @@
 643953	652597	8178502502755526	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/gltf/gltf_environment/lv_gltf_ibl_sampler.c.obj	16493fa67f46288e
 736624	744616	8178503429926278	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/widgets/tabview/lv_tabview.c.obj	916da626920b6fef
 637842	645714	8178502441838324	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/gltf/gltf_data/lv_gltf_data_mesh.cpp.obj	2d4920f4e3a25597
-1091249	1092078	8178506983738371	.bin_timestamp	8882ccb8b613646
+36997	37542	8179037002817236	.bin_timestamp	8882ccb8b613646
 645636	653189	8178502519485779	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/gltf/gltf_view/lv_gltf_view_shader.cpp.obj	dd0b82551b72d429
 646142	652707	8178502524537458	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/nanovg/nanovg.c.obj	e87830c9722763ab
 674459	677015	8178502807768837	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/logging/lv_log.c.obj	65a887304bd2c96d
@@ -1830,7 +1831,7 @@
 654141	657064	8178502604539026	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/thorvg/tvgLottieModifier.cpp.obj	cb6257cf52e4b432
 658687	660812	8178502649959548	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/thorvg/tvgPicture.cpp.obj	ab9d82266087d8af
 455494	462257	8178500618082926	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_hs_adv.c.obj	1635cba9d424fb7a
-593	44427	8178511121850136	CMakeFiles/flash	98295e6a5cc0523
+568	43781	8179037656125172	CMakeFiles/flash	98295e6a5cc0523
 817814	820376	8178504241360754	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/widgets/arc/lv_example_arc_rotation.c.obj	eeeaa19cd549da48
 660015	666091	8178502663824288	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/src/libs/thorvg/tvgRender.cpp.obj	ff1b9c89daf1b618
 788726	795115	8178503950366201	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/others/observer/lv_example_observer_6.c.obj	4cda728ab2591c17
@@ -1942,7 +1943,7 @@
 742978	749416	8178503492868013	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/assets/font_example_large.c.obj	c78459f038672d1c
 921422	923442	8178505277319906	esp-idf/espressif__esp-sr/libespressif__esp-sr.a	be38e58185117c2a
 742316	746396	8178503486394767	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/assets/animimg003.c.obj	e3c5bc63a1f270c0
-239	456	8178511118238754	bootloader/bootloader.map	8736ceebe18462c5
+241	446	8179037652863670	bootloader/bootloader.map	8736ceebe18462c5
 743070	750230	8178503494353287	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/assets/img_arc_bg.c.obj	d05810f23f68b9f3
 743994	753313	8178503503064845	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/assets/img_bar_bg.c.obj	d0ef89dd1a0d4d97
 743528	753645	8178503498406996	esp-idf/lvgl__lvgl/CMakeFiles/__idf_lvgl__lvgl.dir/examples/assets/img_arc_indicator.c.obj	6d7dd15869082832
@@ -2187,28 +2188,28 @@
 982481	982993	8178505887899615	esp-idf/mqtt/libmqtt.a	ddab35e28d6f0ebd
 977235	978638	8178505835479467	esp-idf/perfmon/libperfmon.a	1217d1e49e18b592
 824601	836251	8173748670738964	esp-idf/bt/CMakeFiles/__idf_bt.dir/common/tinycrypt/src/cbc_mode.c.obj	89f70eabdd12d269
-239	456	8178511118238754	bootloader/bootloader.bin	8736ceebe18462c5
-239	456	8178511118238754	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
-239	456	8178511118238754	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
-239	456	8178511118238754	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
+241	446	8179037652863670	bootloader/bootloader.bin	8736ceebe18462c5
+241	446	8179037652863670	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+241	446	8179037652863670	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
+241	446	8179037652863670	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
 977842	979209	8178505841547748	esp-idf/rt/librt.a	e51fc92f8e198cd4
 978638	980286	8178505849822373	esp-idf/usb/libusb.a	3483065c7f1da677
 978068	979825	8178505843922853	esp-idf/touch_element/libtouch_element.a	a8eada4a9ac585b8
 983111	983825	8178505894263069	esp-idf/wifi_provisioning/libwifi_provisioning.a	9d6657e8576a39f7
-972368	983492	8178505786820003	esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj	3993f4d849a9a820
+3514	6722	8179009590377131	esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj	3993f4d849a9a820
 445337	450415	8178500516538755	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/nimble/host/src/ble_att_cmd.c.obj	de627674b457bc5c
-504	593	8178511121765659	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-504	593	8178511121765659	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
-504	593	8178511121765659	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-988293	1036377	8178506422958900	esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
-988293	1036377	8178506422958900	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
+488	567	8179037656084189	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+488	567	8179037656084189	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
+488	567	8179037656084189	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
+2597	20196	8179036828565967	esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
+2597	20196	8179036828565967	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
 80743	82978	8178104680436802	CMakeFiles/my_first_esp32.elf.dir/project_elf_src_esp32s3.c.obj	f74a242e3ffef190
-1036377	1091244	8178506426852804	my_first_esp32.elf	669c23bf84e49f38
-1091249	1092078	8178506983738371	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/.bin_timestamp	8882ccb8b613646
-246	386	8178511118380514	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
-593	44427	8178511121850136	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/flash	98295e6a5cc0523
-103	70987	8178492647544865	CMakeFiles/menuconfig	d95a0fd4bf9c025d
-103	70987	8178492647544865	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/menuconfig	d95a0fd4bf9c025d
+20197	36996	8179036829521654	my_first_esp32.elf	669c23bf84e49f38
+36997	37542	8179037002817236	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/.bin_timestamp	8882ccb8b613646
+246	381	8179037652863670	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
+568	43781	8179037656125172	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/flash	98295e6a5cc0523
+86	48614	8179039529540631	CMakeFiles/menuconfig	d95a0fd4bf9c025d
+86	48614	8179039529540631	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/menuconfig	d95a0fd4bf9c025d
 23479	25981	8178496297869995	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/src/coexist.c.obj	2287d3b4c2b7212f
 24309	27796	8178496306170586	esp-idf/esp_coex/CMakeFiles/__idf_esp_coex.dir/src/lib_printf.c.obj	410e6d39b19ea256
 394998	402826	8178500013075231	esp-idf/bt/CMakeFiles/__idf_bt.dir/common/api/esp_blufi_api.c.obj	66b8a705472f2360
@@ -2281,66 +2282,34 @@
 474061	489630	8178500803798869	esp-idf/bt/CMakeFiles/__idf_bt.dir/host/nimble/nimble/porting/nimble/src/os_msys_init.c.obj	4b8fc0577e2da175
 896093	906698	8178505024062886	esp-idf/bt/libbt.a	16480008404481fc
 932030	953797	8178505384570396	esp-idf/esp_hid/CMakeFiles/__idf_esp_hid.dir/src/nimble_hidh.c.obj	76e52434e369bb81
-971322	972506	8178505776600484	esp-idf/ble_service/libble_service.a	27a2da42a332f240
+7077	7352	8179009625916449	esp-idf/ble_service/libble_service.a	27a2da42a332f240
 969861	983110	8178505761763168	esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_ble.c.obj	fbce9995fb071b57
 971512	972567	8178505778297685	esp-idf/wifi_service/libwifi_service.a	14ac084eeae94514
-253	37699	8179009553576646	build.ninja	4b951155e608dcbf
-368	834	8179009558920164	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
-368	834	8179009558920164	bootloader/bootloader.elf	8736ceebe18462c5
-368	834	8179009558920164	bootloader/bootloader.bin	8736ceebe18462c5
-368	834	8179009558920164	bootloader/bootloader.map	8736ceebe18462c5
-368	834	8179009558920164	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
-368	834	8179009558920164	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
-368	834	8179009558920164	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
-368	834	8179009558920164	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
-839	1039	8179009563633230	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
-839	1039	8179009563633230	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
-1039	1311	8179009568241131	CMakeFiles/bootloader-complete	3639b00656938cba
-1039	1311	8179009568241131	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-1039	1311	8179009568241131	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
-1039	1311	8179009568241131	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-342	2469	8179009558651241	esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj	c0b8e83117a74878
-2473	2758	8179009579956878	esp-idf/esp_app_format/libesp_app_format.a	6878697dd6c53ee7
-2761	3513	8179009582875978	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/module/src/dl_module_creator.cpp.obj	ac1268d02a8811d5
-2782	3526	8179009583054977	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_loop.cpp.obj	6c0b11b8ca3aee17
-2978	3531	8179009585019891	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_dwconv_loop.cpp.obj	9c1a8a1c71063c67
-2991	3534	8179009585142373	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_base_conv_select.cpp.obj	59bc34a779e244bd
-3003	3536	8179009585177112	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_conv2d.S.obj	ff6fb56f4ad23ff6
-3013	3539	8179009585329200	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_conv2d.S.obj	553eb6c89f222ccf
-3032	3544	8179009585490480	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_conv2d.S.obj	cffd71fb2503fd45
-3041	3547	8179009585648614	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_conv2d.S.obj	c8dfbcaa1eff6e1e
-3159	3551	8179009586837268	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_w8a16_unaligned_conv2d.S.obj	9c65b138352fe108
-3337	3553	8179009588603894	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_depthwise_conv2d_block.S.obj	6c62c1b1e41808e4
-3347	3556	8179009588703884	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s8_depthwise_conv2d.S.obj	da5f69514c745a6e
-3487	3564	8179009590100200	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/isa/tie728/dl_tie728_s16_unaligned_depthwise_conv2d.S.obj	340e47d08a976a13
-3497	3607	8179009590201798	esp-idf/espressif__esp-dl/CMakeFiles/__idf_espressif__esp-dl.dir/dl/base/dl_kernel.cpp.obj	1e8d729cd52f6ce6
-3607	6039	8179009591241838	esp-idf/espressif__esp-dl/libespressif__esp-dl.a	40b17bfcf41a7738
-3514	6722	8179009590377131	esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj	3993f4d849a9a820
-3505	7077	8179009590242150	esp-idf/ble_service/CMakeFiles/__idf_ble_service.dir/ble_service.c.obj	43c92944bb49b708
-7077	7352	8179009625916449	esp-idf/ble_service/libble_service.a	27a2da42a332f240
-7353	7579	8179009628762555	esp-idf/main/libmain.a	d969fef7fba72c93
-7579	29611	8179009850266271	esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
-7579	29611	8179009850266271	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld	49922b3b5b547f7b
-29611	48221	8179009851344098	my_first_esp32.elf	669c23bf84e49f38
-48221	48649	8179010041627815	.bin_timestamp	8882ccb8b613646
-48221	48649	8179010041627815	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/.bin_timestamp	8882ccb8b613646
-48649	48823	8179010041727825	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
-48649	48823	8179010041727825	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
-217	367	8179011016625614	esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
-217	367	8179011016625614	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esptool_py/CMakeFiles/app_check_size	2beb9030814bbed5
-193	435	8179011016365361	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
-193	435	8179011016365361	bootloader/bootloader.elf	8736ceebe18462c5
-193	435	8179011016365361	bootloader/bootloader.bin	8736ceebe18462c5
-193	435	8179011016365361	bootloader/bootloader.map	8736ceebe18462c5
-193	435	8179011016365361	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
-193	435	8179011016365361	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
-193	435	8179011016365361	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
-193	435	8179011016365361	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5
-437	475	8179011018824137	bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
-437	475	8179011018824137	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	c908ec307e361c15
-475	547	8179011019857995	CMakeFiles/bootloader-complete	3639b00656938cba
-475	547	8179011019857995	bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-475	547	8179011019857995	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/bootloader-complete	3639b00656938cba
-475	547	8179011019857995	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	3639b00656938cba
-548	44261	8179011019927994	CMakeFiles/flash	98295e6a5cc0523
-548	44261	8179011019927994	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/CMakeFiles/flash	98295e6a5cc0523
+660	1018	8179035965126771	esp-idf/partition_table/CMakeFiles/partition-table	12db2889e5e56ac3
+232	359	8179036631003334	ota_data_initial.bin	19a4a841b1bb49a6
+232	359	8179036631003334	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/ota_data_initial.bin	19a4a841b1bb49a6
+149	33665	8179042787969398	build.ninja	4b951155e608dcbf
+723	2381	8179042813849194	esp-idf/esp_system/ld/memory.ld	1e594831d52228da
+723	2381	8179042813849194	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/memory.ld	1e594831d52228da
+821	2421	8179042814299381	esp-idf/esp_system/ld/sections.ld.in	1fbd748a38b0426a
+821	2421	8179042814299381	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/esp-idf/esp_system/ld/sections.ld.in	1fbd748a38b0426a
+5473	20059	8179042845611507	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_header.c.obj	1fb734d9068d72ea
+5872	20321	8179042850119045	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_utils.c.obj	72ccf29af80f8a3a
+4610	25470	8179042837043959	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/util/ctrl_sock.c.obj	4644c486c2c2a725
+2724	25554	8179042817955473	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_parse.c.obj	de614bbfa3ef59b1
+3795	25619	8179042828711207	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_uri.c.obj	5dea7caba27e1afb
+2870	26288	8179042820459416	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_sess.c.obj	51e283ba6719cd3b
+3444	26384	8179042826151115	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_txrx.c.obj	4dac22933476ee79
+5245	26475	8179042843097107	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/lib/http_auth.c.obj	391eafc289f2fa2
+2621	26706	8179042817003070	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_main.c.obj	e3e6393ac028a1cd
+2422	26728	8179042814782832	esp-idf/esp_https_ota/CMakeFiles/__idf_esp_https_ota.dir/src/esp_https_ota.c.obj	26076c63959817bf
+4146	27261	8179042832215445	esp-idf/esp_http_server/CMakeFiles/__idf_esp_http_server.dir/src/httpd_ws.c.obj	ed2a52e42b2aa258
+5024	27851	8179042841059579	esp-idf/esp_http_client/CMakeFiles/__idf_esp_http_client.dir/esp_http_client.c.obj	110e0159af77df37
+898	79139	8179042799516514	bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+898	79139	8179042799516514	bootloader/bootloader.elf	8736ceebe18462c5
+898	79139	8179042799516514	bootloader/bootloader.bin	8736ceebe18462c5
+898	79139	8179042799516514	bootloader/bootloader.map	8736ceebe18462c5
+898	79139	8179042799516514	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	8736ceebe18462c5
+898	79139	8179042799516514	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.elf	8736ceebe18462c5
+898	79139	8179042799516514	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.bin	8736ceebe18462c5
+898	79139	8179042799516514	C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build/bootloader/bootloader.map	8736ceebe18462c5

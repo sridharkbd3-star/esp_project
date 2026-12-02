@@ -21,7 +21,9 @@ typedef enum
 
     APP_STATE_WIFI_SCAN,
 
-    APP_STATE_WIFI_PASSWORD
+    APP_STATE_WIFI_PASSWORD,
+
+    APP_STATE_OTA
 
 } app_state_t;
 

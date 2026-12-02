@@ -2,4 +2,5 @@
 0x0 bootloader/bootloader.bin
 0x10000 my_first_esp32.bin
 0x8000 partition_table/partition-table.bin
-0x410000 srmodels/srmodels.bin
+0xe10000 ota_data_initial.bin
+0x810000 srmodels/srmodels.bin

@@ -36,6 +36,10 @@ void voice_recognition_resume(void);
 
 bool voice_recognition_is_paused(void);
 
+/* OTA startup diagnostics */
+
+bool voice_recognition_is_ready(void);
+
 #ifdef __cplusplus
 }
 #endif

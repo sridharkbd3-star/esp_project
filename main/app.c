@@ -15,6 +15,7 @@
 #include "esp_log.h"
 #include "esp_err.h"
 #include "esp_heap_caps.h"
+#include "esp_ota_ops.h"
 
 #include "board.h"
 #include "display.h"
@@ -25,6 +26,7 @@
 #include "voice_recognition.h"
 #include "ble_service.h"
 #include "wifi_service.h"
+#include "ota_service.h"
 
 /* Worker-owned radio readiness; implemented in wifi_service.c. */
 extern bool wifi_service_radio_idle(void);
@@ -51,6 +53,9 @@ extern bool wifi_service_radio_idle(void);
 
 #define BLE_MIN_INTERNAL_RAM       (52U * 1024U)
 #define BLE_MIN_LARGEST_BLOCK      (8U * 1024U)
+
+#define OTA_BOOT_CHECK_TIMEOUT_MS  10000
+#define OTA_BOOT_CHECK_PERIOD_MS   100
 
 static const char *TAG = "APP";
 
@@ -91,6 +96,12 @@ static atomic_bool s_sensor_initialized =
 /* =====================================================
  * WIFI APPLICATION DATA
  * ===================================================== */
+
+/* OTA session state is owned by the GUI task. */
+static bool s_ota_session = false;
+static bool s_ota_boot_allowed = false;
+static bool s_ota_initialized = false;
+static atomic_uint s_gui_heartbeat = ATOMIC_VAR_INIT(0);
 
 static ui_wifi_network_t s_selected_wifi_network;
 
@@ -280,6 +291,7 @@ static void app_audio_task(void *arg)
 
 static void app_request_voice(app_voice_t voice)
 {
+    if (s_ota_session || ota_service_is_running()) return;
     if (!atomic_load(&s_startup_complete)) {
 
         return;
@@ -1615,6 +1627,165 @@ static void app_check_wifi_internet(void)
  * SHOW CURRENT SCREEN
  * ===================================================== */
 
+static bool app_ota_wifi_connected(void)
+{
+    wifi_service_status_t status = {0};
+    return atomic_load(&s_wifi_initialized) &&
+        wifi_service_get_status(&status) == ESP_OK &&
+        status.enabled && status.connected &&
+        status.state == WIFI_SERVICE_STATE_CONNECTED &&
+        !status.scanning && status.ip_address[0] != '\0';
+}
+
+/* Service and UI enums have different numeric ordering. */
+static ui_ota_state_t app_ota_ui_state(ota_service_state_t state)
+{
+    switch (state) {
+        case OTA_SERVICE_CHECKING: return UI_OTA_STATE_CHECKING;
+        case OTA_SERVICE_UPDATE_AVAILABLE: return UI_OTA_STATE_UPDATE_AVAILABLE;
+        case OTA_SERVICE_UP_TO_DATE: return UI_OTA_STATE_UP_TO_DATE;
+        case OTA_SERVICE_CONNECTING: return UI_OTA_STATE_CONNECTING;
+        case OTA_SERVICE_DOWNLOADING: return UI_OTA_STATE_DOWNLOADING;
+        case OTA_SERVICE_VERIFYING: return UI_OTA_STATE_VERIFYING;
+        case OTA_SERVICE_SUCCESS: return UI_OTA_STATE_SUCCESS;
+        case OTA_SERVICE_FAILED: return UI_OTA_STATE_FAILED;
+        case OTA_SERVICE_IDLE:
+        default: return UI_OTA_STATE_IDLE;
+    }
+}
+
+/* All LVGL updates and OTA session transitions run on the GUI task. */
+static void app_update_ota(void)
+{
+    ota_service_status_t status = {0};
+    if (ota_service_get_status(&status) != ESP_OK) return;
+
+    /* Release the session after checking (including no-update results) or
+       a failed download. Successful installation keeps navigation locked
+       until the OTA worker reboots the device. */
+    if (s_ota_session && !status.running && status.state != OTA_SERVICE_SUCCESS) {
+        if (s_voice_queue != NULL) xQueueReset(s_voice_queue);
+        app_resume_voice();
+        s_ota_session = false;
+        app_log_memory("OTA operation ended; voice resume requested");
+    }
+
+    ui_ota_status_t ui_status = {
+        .wifi_connected = app_ota_wifi_connected(),
+        .running = status.running || s_ota_session,
+        .failed = status.state == OTA_SERVICE_FAILED,
+        .completed = status.state == OTA_SERVICE_SUCCESS,
+        .update_available = status.update_available &&
+            status.state == OTA_SERVICE_UPDATE_AVAILABLE &&
+            s_ota_boot_allowed && s_ota_initialized,
+        .state = app_ota_ui_state(status.state),
+        .progress = status.progress,
+        .bytes_downloaded = status.bytes_downloaded,
+        .total_bytes = status.total_bytes,
+        .message = status.message
+    };
+    snprintf(ui_status.current_version, sizeof(ui_status.current_version),
+        "%s", status.current_version);
+    snprintf(ui_status.latest_version, sizeof(ui_status.latest_version),
+        "%s", status.latest_version);
+    snprintf(ui_status.release_notes, sizeof(ui_status.release_notes),
+        "%s", status.release_notes);
+
+    if (!s_ota_initialized || !s_ota_boot_allowed) {
+        ui_status.state = UI_OTA_STATE_FAILED;
+        ui_status.failed = true;
+        ui_status.message = !s_ota_initialized ?
+            "OTA initialization failed" : "Current firmware not validated";
+        /* Show the embedded version even if OTA initialization failed. */
+        if (ui_status.current_version[0] == '\0') {
+            (void)ota_service_get_current_version(ui_status.current_version,
+                sizeof(ui_status.current_version));
+        }
+    } else if (!ui_status.wifi_connected && !ui_status.running) {
+        ui_status.message = "Connect to Wi-Fi first";
+    }
+
+    /* ui_set_ota_status copies label text synchronously. No stack pointers
+       are retained by the UI. */
+    ui_set_ota_status(&ui_status);
+}
+
+/* Common checks for both HTTPS operations. Do not require the optional
+ * HTTP connectivity test to have passed: the HTTPS request itself tests
+ * whether GitHub can be reached. */
+static bool app_ota_can_start(void)
+{
+    if (s_ota_session || ota_service_is_running()) return false;
+    if (!s_ota_initialized || !s_ota_boot_allowed) {
+        ui_set_ota_message("OTA unavailable: firmware not validated", true);
+        return false;
+    }
+    if (!ble_service_radio_idle()) {
+        ui_set_ota_message("Turn Bluetooth OFF first", true);
+        return false;
+    }
+    if (atomic_load(&s_audio_busy)) {
+        ui_set_ota_message("Wait for speaker to finish", true);
+        return false;
+    }
+    wifi_service_status_t wifi = {0};
+    if (!atomic_load(&s_wifi_initialized) ||
+        wifi_service_get_status(&wifi) != ESP_OK ||
+        !wifi.enabled || !wifi.connected || wifi.scanning ||
+        wifi.state != WIFI_SERVICE_STATE_CONNECTED ||
+        wifi.ip_address[0] == '\0') {
+        ui_set_ota_message("Connect to Wi-Fi first", true);
+        return false;
+    }
+    if (wifi.internet_state == WIFI_SERVICE_INTERNET_CHECKING) {
+        ui_set_ota_message("Wait for internet check to finish", true);
+        return false;
+    }
+    return true;
+}
+
+/* Only deliberate touch events can enter this function. The OTA service
+ * creates its worker task; the GUI never performs network/flash I/O. */
+static void app_begin_ota_operation(bool install)
+{
+    if (!app_ota_can_start()) return;
+    if (install && !ota_service_is_update_available()) {
+        ui_set_ota_message("Check for a newer firmware first", true);
+        return;
+    }
+
+    s_ota_session = true;
+    app_pause_voice();
+    if (s_voice_queue != NULL) xQueueReset(s_voice_queue);
+    app_log_memory(install ? "Before OTA install" : "Before GitHub check");
+
+    esp_err_t err = install ? ota_service_install_update() :
+        ota_service_check_for_update();
+    if (err != ESP_OK) {
+        s_ota_session = false;
+        if (s_voice_queue != NULL) xQueueReset(s_voice_queue);
+        app_resume_voice();
+        app_update_ota();
+        char text[96];
+        snprintf(text, sizeof(text), "Cannot %s: %s",
+            install ? "install" : "check", esp_err_to_name(err));
+        ui_set_ota_message(text, true);
+        ESP_LOGW(TAG, "%s", text);
+        return;
+    }
+    app_update_ota();
+}
+
+static void app_check_ota(void)
+{
+    app_begin_ota_operation(false);
+}
+
+static void app_start_ota(void)
+{
+    app_begin_ota_operation(true);
+}
+
 static void app_show_current_screen(void)
 {
     switch (s_current_state) {
@@ -1693,6 +1864,12 @@ static void app_show_current_screen(void)
             }
 
             break;
+
+        case APP_STATE_OTA:
+            ui_show_ota();
+            app_update_ota();
+            break;
+
 
         default:
 
@@ -1814,6 +1991,11 @@ static void app_handle_back(void)
 
             break;
 
+        case APP_STATE_OTA:
+            app_set_state(APP_STATE_SENSOR_MENU_PAGE_2);
+            break;
+
+
         default:
 
             break;
@@ -1826,6 +2008,8 @@ static void app_handle_back(void)
 
 static void app_handle_navigation(ui_event_t event)
 {
+    /* While OTA is active, no navigation or radio control is accepted. */
+    if (s_ota_session || ota_service_is_running()) return;
     switch (event) {
 
         case UI_EVENT_START:
@@ -2115,6 +2299,20 @@ static void app_handle_navigation(ui_event_t event)
 
             break;
 
+        case UI_EVENT_OTA:
+            if (s_current_state == APP_STATE_SENSOR_MENU_PAGE_2) {
+                app_set_state(APP_STATE_OTA);
+            }
+            break;
+
+        case UI_EVENT_OTA_CHECK:
+            if (s_current_state == APP_STATE_OTA) app_check_ota();
+            break;
+
+        case UI_EVENT_OTA_START:
+            if (s_current_state == APP_STATE_OTA) app_start_ota();
+            break;
+
         case UI_EVENT_BACK:
 
             app_handle_back();
@@ -2183,6 +2381,7 @@ static void app_voice_command_callback(
 
     if (
         atomic_load(&s_audio_busy) ||
+        ota_service_is_running() ||
         voice_recognition_is_paused()
     ) {
 
@@ -2213,6 +2412,8 @@ static void app_voice_command_callback(
 static void app_handle_voice_command(
     voice_command_t command)
 {
+    /* OTA screen accepts deliberate touchscreen actions only. */
+    if (s_current_state == APP_STATE_OTA || s_ota_session) return;
     if (
         atomic_load(&s_audio_busy) ||
         voice_recognition_is_paused()
@@ -2512,6 +2713,11 @@ static void app_refresh_current_screen(void)
 
             break;
 
+        case APP_STATE_OTA:
+            app_update_ota();
+            break;
+
+
         default:
 
             break;
@@ -2582,6 +2788,7 @@ static void app_gui_task(void *arg)
         }
 
         display_handler();
+        atomic_fetch_add(&s_gui_heartbeat, 1);
 
         vTaskDelay(
             pdMS_TO_TICKS(
@@ -2594,6 +2801,61 @@ static void app_gui_task(void *arg)
 /* =====================================================
  * APPLICATION INITIALIZATION
  * ===================================================== */
+
+/* Validate the new app only when the bootloader marks it pending verification.
+ * Optional external BMP/MAX sensors are not required for this board. */
+static bool app_validate_ota_boot(void)
+{
+    const esp_partition_t *running = esp_ota_get_running_partition();
+    if (running == NULL) return false;
+    esp_ota_img_states_t state;
+    esp_err_t err = esp_ota_get_state_partition(running, &state);
+    if (err == ESP_ERR_NOT_FOUND) {
+        ESP_LOGI(TAG, "Initial boot: no OTA image state recorded");
+        return true;
+    }
+    if (err != ESP_OK) {
+        ESP_LOGE(TAG, "Cannot read OTA state: %s", esp_err_to_name(err));
+        return false;
+    }
+    if (state != ESP_OTA_IMG_PENDING_VERIFY) {
+        return state == ESP_OTA_IMG_VALID || state == ESP_OTA_IMG_UNDEFINED;
+    }
+
+    ESP_LOGI(TAG, "New OTA firmware: checking startup health");
+    TickType_t started = xTaskGetTickCount();
+    unsigned int initial_heartbeat = atomic_load(&s_gui_heartbeat);
+    bool healthy = false;
+    do {
+        sensor_snapshot_t snapshot = {0};
+        healthy = s_ota_initialized &&
+            atomic_load(&s_sensor_initialized) &&
+            sensor_service_get_snapshot(&snapshot) &&
+            snapshot.qmi_status == SENSOR_STATUS_OK &&
+            atomic_load(&s_wifi_initialized) &&
+            s_audio_queue != NULL && s_voice_queue != NULL &&
+            atomic_load(&s_voice_started) && voice_recognition_is_ready() &&
+            atomic_load(&s_gui_heartbeat) != initial_heartbeat;
+        if (healthy) break;
+        vTaskDelay(pdMS_TO_TICKS(OTA_BOOT_CHECK_PERIOD_MS));
+    } while ((xTaskGetTickCount() - started) <
+             pdMS_TO_TICKS(OTA_BOOT_CHECK_TIMEOUT_MS));
+
+    if (healthy) {
+        err = ota_service_confirm_boot();
+        if (err == ESP_OK) {
+            ESP_LOGI(TAG, "OTA startup health verified; firmware accepted");
+            return true;
+        }
+        ESP_LOGE(TAG, "OTA confirmation failed: %s", esp_err_to_name(err));
+    } else {
+        ESP_LOGE(TAG, "OTA startup health check failed");
+    }
+    err = ota_service_rollback();
+    /* A successful rollback reboots and does not return. */
+    ESP_LOGE(TAG, "Rollback did not reboot: %s; new OTA blocked", esp_err_to_name(err));
+    return false;
+}
 
 void app_init(void)
 {
@@ -2646,6 +2908,10 @@ void app_init(void)
         &s_startup_complete,
         false
     );
+    atomic_store(&s_gui_heartbeat, 0);
+    s_ota_session = false;
+    s_ota_boot_allowed = false;
+    s_ota_initialized = false;
 
     atomic_store(
         &s_sensor_initialized,
@@ -2684,7 +2950,10 @@ void app_init(void)
             TAG,
             "I2C bus unavailable"
         );
-
+        const esp_partition_t *part = esp_ota_get_running_partition();
+        esp_ota_img_states_t state;
+        if (part && esp_ota_get_state_partition(part, &state) == ESP_OK &&
+            state == ESP_OTA_IMG_PENDING_VERIFY) (void)ota_service_rollback();
         return;
     }
 
@@ -2777,7 +3046,10 @@ void app_init(void)
         app_log_memory(
             "GUI allocation failure"
         );
-
+        const esp_partition_t *part = esp_ota_get_running_partition();
+        esp_ota_img_states_t state;
+        if (part && esp_ota_get_state_partition(part, &state) == ESP_OK &&
+            state == ESP_OTA_IMG_PENDING_VERIFY) (void)ota_service_rollback();
         return;
     }
 
@@ -3043,6 +3315,17 @@ void app_init(void)
     /* =================================================
      * STEP 12: ENABLE APPLICATION OPERATION
      * ================================================= */
+
+    /* Initialize version metadata before accepting a newly booted image.
+       This does not start Wi-Fi or contact GitHub. */
+    esp_err_t ota_result = ota_service_init();
+    s_ota_initialized = (ota_result == ESP_OK);
+    if (!s_ota_initialized) {
+        ESP_LOGE(TAG, "OTA initialization failed: %s", esp_err_to_name(ota_result));
+    }
+    s_ota_boot_allowed = app_validate_ota_boot();
+    s_ota_boot_allowed = s_ota_boot_allowed && s_ota_initialized;
+    ESP_LOGI(TAG, "OTA availability: %s", s_ota_boot_allowed ? "READY" : "BLOCKED");
 
     atomic_store(
         &s_startup_complete,

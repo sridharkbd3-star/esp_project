@@ -210,3 +210,4 @@ $<TARGET_FILE:__idf_voice_recognition>
 $<TARGET_FILE:__idf_ble_service>
 $<TARGET_FILE:__idf_wifi_service>
 $<TARGET_FILE:__idf_espressif__esp_io_expander>
+$<TARGET_FILE:idf::ota_service>
