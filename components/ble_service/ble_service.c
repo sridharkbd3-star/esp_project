@@ -14,6 +14,7 @@
 
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "freertos/portmacro.h"
 
 #include "nimble/nimble_port.h"
 #include "nimble/nimble_port_freertos.h"
@@ -59,7 +60,69 @@ static atomic_bool s_started = false;
 
 static atomic_bool s_advertising = false;
 
+static atomic_bool s_stopping = false;
 static uint16_t s_axis_handles[AXIS_COUNT];
+
+/* Bounded, binary-safe UART test mailboxes. No additional task. */
+static uint16_t s_rx_handle, s_tx_handle;
+static bool s_tx_subscribed;
+static portMUX_TYPE s_data_lock = portMUX_INITIALIZER_UNLOCKED;
+static uint8_t s_rx_data[BLE_DATA_MAX_SIZE];
+static uint8_t s_tx_pending[BLE_DATA_MAX_SIZE];
+static uint8_t s_tx_last[BLE_DATA_MAX_SIZE];
+static size_t s_rx_len, s_tx_pending_len, s_tx_last_len;
+
+static void ble_data_reset(void)
+{
+    portENTER_CRITICAL(&s_data_lock);
+    s_tx_subscribed = false;
+    s_rx_len = s_tx_pending_len = s_tx_last_len = 0;
+    memset(s_rx_data, 0, sizeof(s_rx_data));
+    memset(s_tx_pending, 0, sizeof(s_tx_pending));
+    memset(s_tx_last, 0, sizeof(s_tx_last));
+    portEXIT_CRITICAL(&s_data_lock);
+}
+
+static bool ble_data_connected(void)
+{
+    return atomic_load(&s_started) && atomic_load(&s_synced) &&
+           atomic_load(&s_enabled) && !atomic_load(&s_stopping) &&
+           atomic_load(&s_conn_handle) != BLE_HS_CONN_HANDLE_NONE;
+}
+
+esp_err_t ble_service_send(const uint8_t *data, size_t length)
+{
+    if (!data || !length || length > BLE_DATA_MAX_SIZE)
+        return ESP_ERR_INVALID_ARG;
+    esp_err_t err = ESP_ERR_INVALID_STATE;
+    portENTER_CRITICAL(&s_data_lock);
+    if (ble_data_connected() && s_tx_pending_len == 0) {
+        memcpy(s_tx_pending, data, length);
+        s_tx_pending_len = length;
+        err = ESP_OK;
+    }
+    portEXIT_CRITICAL(&s_data_lock);
+    return err;
+}
+
+esp_err_t ble_service_receive(uint8_t *data, size_t capacity, size_t *length)
+{
+    if (!data || !length || !capacity) return ESP_ERR_INVALID_ARG;
+    esp_err_t err;
+    portENTER_CRITICAL(&s_data_lock);
+    *length = s_rx_len;
+    if (!ble_data_connected()) err = ESP_ERR_INVALID_STATE;
+    else if (!s_rx_len) err = ESP_ERR_NOT_FOUND;
+    else if (capacity < s_rx_len) err = ESP_ERR_INVALID_SIZE;
+    else {
+        memcpy(data, s_rx_data, s_rx_len);
+        s_rx_len = 0;
+        err = ESP_OK;
+    }
+    portEXIT_CRITICAL(&s_data_lock);
+    return err;
+}
+
 
 /*
  * Replace the dedicated 4096-byte BLE data task
@@ -69,7 +132,6 @@ static uint16_t s_axis_handles[AXIS_COUNT];
 static struct ble_npl_callout s_control_callout;
 
 static bool s_callout_initialized = false;
-static atomic_bool s_stopping = false;
 static atomic_bool s_host_exited = false;
 static bool s_port_live = false;
 static bool s_host_stopped = false;
@@ -177,6 +239,13 @@ static const ble_uuid128_t s_gz_uuid =
         0x00, 0x00, 0x00, 0x00,
         0x00, 0x00, 0xAB, 0xCD
     );
+
+static const ble_uuid128_t s_uart_service_uuid =
+    BLE_UUID128_INIT(0x9e, 0xca, 0xdc, 0x24, 0x0e, 0xe5, 0xa9, 0xe0, 0x93, 0xf3, 0xa3, 0xb5, 0x01, 0x00, 0x40, 0x6e);
+static const ble_uuid128_t s_uart_rx_uuid =
+    BLE_UUID128_INIT(0x9e, 0xca, 0xdc, 0x24, 0x0e, 0xe5, 0xa9, 0xe0, 0x93, 0xf3, 0xa3, 0xb5, 0x02, 0x00, 0x40, 0x6e);
+static const ble_uuid128_t s_uart_tx_uuid =
+    BLE_UUID128_INIT(0x9e, 0xca, 0xdc, 0x24, 0x0e, 0xe5, 0xa9, 0xe0, 0x93, 0xf3, 0xa3, 0xb5, 0x03, 0x00, 0x40, 0x6e);
 
 static const ble_uuid16_t s_description_uuid =
     BLE_UUID16_INIT(0x2901);
@@ -679,6 +748,92 @@ s_sensor_characteristics[] =
  * GATT SERVICE DEFINITION
  * ===================================================== */
 
+/* UART RX writes are echoed unchanged. TX reads return latest sent packet. */
+static int uart_access_callback(uint16_t conn_handle, uint16_t attr_handle,
+                                struct ble_gatt_access_ctxt *ctxt, void *arg)
+{
+    (void)arg;
+    if (!ble_data_connected() || conn_handle != atomic_load(&s_conn_handle))
+        return BLE_ATT_ERR_UNLIKELY;
+    uint8_t data[BLE_DATA_MAX_SIZE];
+    if (attr_handle == s_rx_handle && ctxt->op == BLE_GATT_ACCESS_OP_WRITE_CHR) {
+        uint16_t len = OS_MBUF_PKTLEN(ctxt->om);
+        if (!len || len > sizeof(data)) return BLE_ATT_ERR_INVALID_ATTR_VALUE_LEN;
+        uint16_t copied = 0;
+        if (ble_hs_mbuf_to_flat(ctxt->om, data, sizeof(data), &copied) != 0 || copied != len)
+            return BLE_ATT_ERR_UNLIKELY;
+        portENTER_CRITICAL(&s_data_lock);
+        if (s_tx_pending_len || !ble_data_connected()) {
+            portEXIT_CRITICAL(&s_data_lock);
+            return BLE_ATT_ERR_INSUFFICIENT_RES;
+        }
+        memcpy(s_rx_data, data, len);
+        s_rx_len = len;
+        memcpy(s_tx_pending, data, len);
+        s_tx_pending_len = len;
+        portEXIT_CRITICAL(&s_data_lock);
+        ESP_LOGI(TAG, "BLE RX: %u bytes", (unsigned)len);
+        ESP_LOG_BUFFER_HEX(TAG, data, len);
+        return 0;
+    }
+    if (attr_handle == s_tx_handle && ctxt->op == BLE_GATT_ACCESS_OP_READ_CHR) {
+        portENTER_CRITICAL(&s_data_lock);
+        size_t len = s_tx_last_len;
+        memcpy(data, s_tx_last, len);
+        portEXIT_CRITICAL(&s_data_lock);
+        return os_mbuf_append(ctxt->om, data, len) == 0 ? 0 : BLE_ATT_ERR_INSUFFICIENT_RES;
+    }
+    return BLE_ATT_ERR_UNLIKELY;
+}
+
+/* Called only in the existing NimBLE host callout. */
+static void ble_uart_process_tx(void)
+{
+    uint8_t data[BLE_DATA_MAX_SIZE];
+    size_t len = 0;
+    bool subscribed = false;
+    uint16_t conn = atomic_load(&s_conn_handle);
+    portENTER_CRITICAL(&s_data_lock);
+    if (ble_data_connected() && s_tx_pending_len) {
+        len = s_tx_pending_len;
+        memcpy(data, s_tx_pending, len);
+        memcpy(s_tx_last, data, len);
+        s_tx_last_len = len;
+        s_tx_pending_len = 0;
+        subscribed = s_tx_subscribed;
+    }
+    portEXIT_CRITICAL(&s_data_lock);
+    if (!len) return;
+    if (!subscribed) {
+        ESP_LOGI(TAG, "BLE TX: %u bytes ready for read (not subscribed)", (unsigned)len);
+        return;
+    }
+    struct os_mbuf *om = ble_hs_mbuf_from_flat(data, len);
+    if (!om) {
+        ESP_LOGW(TAG, "BLE TX: no notification buffer; read fallback available");
+        return;
+    }
+    int rc = ble_gatts_notify_custom(conn, s_tx_handle, om);
+    if (rc) ESP_LOGW(TAG, "BLE TX notification failed: %d; read fallback available", rc);
+    else ESP_LOGI(TAG, "BLE TX: %u bytes notification queued", (unsigned)len);
+}
+
+static const struct ble_gatt_chr_def s_uart_characteristics[] = {
+    {
+        .uuid = &s_uart_rx_uuid.u,
+        .access_cb = uart_access_callback,
+        .val_handle = &s_rx_handle,
+        .flags = BLE_GATT_CHR_F_WRITE | BLE_GATT_CHR_F_WRITE_NO_RSP,
+    },
+    {
+        .uuid = &s_uart_tx_uuid.u,
+        .access_cb = uart_access_callback,
+        .val_handle = &s_tx_handle,
+        .flags = BLE_GATT_CHR_F_READ | BLE_GATT_CHR_F_NOTIFY,
+    },
+    {0}
+};
+
 static const struct ble_gatt_svc_def
 s_gatt_services[] =
 {
@@ -692,7 +847,11 @@ s_gatt_services[] =
         .characteristics =
             s_sensor_characteristics,
     },
-
+    {
+        .type = BLE_GATT_SVC_TYPE_PRIMARY,
+        .uuid = &s_uart_service_uuid.u,
+        .characteristics = s_uart_characteristics,
+    },
     {0}
 };
 
@@ -717,6 +876,7 @@ static int ble_gap_event(
 
             if (event->connect.status == 0)
             {
+                ble_data_reset();
                 atomic_store(
                     &s_notify_mask,
                     0
@@ -774,6 +934,7 @@ static int ble_gap_event(
                 false
             );
 
+            ble_data_reset();
             ESP_LOGI(
                 TAG,
                 "Mobile disconnected; reason=0x%x", event->disconnect.reason
@@ -802,6 +963,15 @@ static int ble_gap_event(
                 atomic_load(&s_conn_handle)
             )
             {
+                break;
+            }
+
+            if (event->subscribe.attr_handle == s_tx_handle) {
+                bool enabled = event->subscribe.cur_notify != 0;
+                portENTER_CRITICAL(&s_data_lock);
+                s_tx_subscribed = enabled;
+                portEXIT_CRITICAL(&s_data_lock);
+                ESP_LOGI(TAG, "BLE TX notifications: %s", enabled ? "ENABLED" : "DISABLED");
                 break;
             }
 
@@ -944,7 +1114,8 @@ static void ble_advertise(void)
 
     scan_fields.num_uuids128 = 1;
 
-    scan_fields.uuids128_is_complete = 1;
+    /* UART UUID is discoverable after connection. Keep original scan UUID. */
+    scan_fields.uuids128_is_complete = 0;
 
     rc =
         ble_gap_adv_rsp_set_fields(
@@ -1344,6 +1515,7 @@ static void ble_control_callback(
     if (atomic_load(&s_synced))
     {
         ble_apply_control();
+        ble_uart_process_tx();
 
         TickType_t now =
             xTaskGetTickCount();
@@ -1462,6 +1634,8 @@ static void ble_on_sync(void)
         );
     }
 
+    ESP_LOGI(TAG, "UART RX handle: %u, TX handle: %u", s_rx_handle, s_tx_handle);
+
     if (s_callout_initialized && !atomic_load(&s_stopping))
     {
         ble_npl_callout_reset(
@@ -1509,6 +1683,7 @@ static void ble_on_reset(int reason)
         BLE_HS_CONN_HANDLE_NONE
     );
 
+    ble_data_reset();
     ESP_LOGW(
         TAG,
         "NimBLE reset: %d",
@@ -1529,6 +1704,7 @@ static void ble_host_task(void *param)
     atomic_store(&s_enabled, false);
     atomic_store(&s_notify_mask, 0);
     atomic_store(&s_conn_handle, BLE_HS_CONN_HANDLE_NONE);
+    ble_data_reset();
     if (s_callout_initialized) {
         ble_npl_callout_stop(&s_control_callout);
         ble_npl_callout_deinit(&s_control_callout);
@@ -1599,6 +1775,8 @@ esp_err_t ble_service_set_enabled(bool enabled)
             &s_enabled,
             enabled
         );
+
+    if (!enabled) ble_data_reset();
 
     if (previous == enabled)
     {
@@ -1743,6 +1921,9 @@ esp_err_t ble_service_start(void)
         sizeof(s_axis_handles)
     );
 
+    s_rx_handle = s_tx_handle = 0;
+    ble_data_reset();
+
     /* Initialize NVS without erasing Wi-Fi credentials. */
 
     esp_err_t ret =
@@ -1811,7 +1992,7 @@ esp_err_t ble_service_start(void)
         return ESP_FAIL;
     }
 
-    /* Register original six sensor characteristics. */
+    /* Register original sensor service and UART service. */
 
     rc =
         ble_gatts_count_cfg(

@@ -1,0 +1,370 @@
+Command: C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe C:\esp\v5.5.6\esp-idf\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\my_first_esp32.elf C:\Users\Sridhar S\OneDrive\Desktop\my_first_esp32\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v5.5.6\venv\Scripts\python.exe' 'C:\esp\v5.5.6\esp-idf\tools\idf.py' '-p' 'com4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403821aa
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x13ec
+load:0x403c8700,len:0xccc
+load:0x403cb700,len:0x2edc
+entry 0x403c8918
+[0;32mI (24) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  1 2026 13:29:04[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (25) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (32) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (36) boot: Partition Table:[0m
+[0;32mI (39) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (51) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (58) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (64) boot:  3 model            Unknown data     01 40 00410000 00600000[0m
+[0;32mI (71) esp_image: segment 0: paddr=00010020 vaddr=3c160020 size=1518ach (1382572) map[0m
+[0;32mI (326) esp_image: segment 1: paddr=001618d4 vaddr=3fca5600 size=08590h ( 34192) load[0m
+[0;32mI (334) esp_image: segment 2: paddr=00169e6c vaddr=40374000 size=061ach ( 25004) load[0m
+[0;32mI (340) esp_image: segment 3: paddr=00170020 vaddr=42000020 size=15b9f8h (1423864) map[0m
+[0;32mI (596) esp_image: segment 4: paddr=002cba20 vaddr=4037a1ac size=1b424h (111652) load[0m
+[0;32mI (621) esp_image: segment 5: paddr=002e6e4c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (635) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (640) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (641) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (641) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (643) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (647) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (651) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (655) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (660) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (665) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (670) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (675) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (679) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (684) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (687) esp_psram: Speed: 80MHz[0m
+[0;32mI (690) cpu_start: Multicore app[0m
+[0;32mI (1126) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1134) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (1135) cpu_start: Pro cpu start user code[0m
+[0;32mI (1135) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (1137) app_init: Application information:[0m
+[0;32mI (1140) app_init: Project name:     my_first_esp32[0m
+[0;32mI (1145) app_init: App version:      61e4ad6-dirty[0m
+[0;32mI (1150) app_init: Compile time:     Dec  2 2026 13:19:17[0m
+[0;32mI (1155) app_init: ELF file SHA256:  5d8e5fc24...[0m
+[0;32mI (1159) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (1163) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (1167) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (1171) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (1175) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1181) heap_init: At 3FCB4500 len 00035210 (212 KiB): RAM[0m
+[0;32mI (1186) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (1192) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (1197) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (1203) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (1210) spi_flash: detected chip: generic[0m
+[0;32mI (1213) spi_flash: flash io: dio[0m
+[0;32mI (1216) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (1222) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (1238) main_task: Started on CPU0[0m
+[0;32mI (1238) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1248) main_task: Calling app_main()[0m
+[0;32mI (1248) APP: ========================================[0m
+[0;32mI (1258) APP: Starting NEXUS Sensor Hub[0m
+[0;32mI (1258) APP: Memory-priority startup enabled[0m
+[0;32mI (1268) APP: Lazy wireless initialization enabled[0m
+[0;32mI (1268) APP: ========================================[0m
+[0;32mI (1278) APP: Initial memory | Internal: 258771 | Largest: 163840 | DMA: 250983 | PSRAM: 8385720[0m
+[0;32mI (1288) BOARD: Board initialized[0m
+[0;32mI (1288) APP: After board init | Internal: 257847 | Largest: 163840 | DMA: 250059 | PSRAM: 8385384[0m
+[0;32mI (1298) I2C_SCANNER: Starting I2C bus scan...[0m
+[0;32mI (1298) I2C_SCANNER: Device found at address 0x20[0m
+[0;32mI (1308) I2C_SCANNER: Device found at address 0x51[0m
+[0;32mI (1308) I2C_SCANNER: Device found at address 0x53[0m
+[0;32mI (1318) I2C_SCANNER: Device found at address 0x6B[0m
+[0;32mI (1318) I2C_SCANNER: I2C scan completed. Devices found: 4[0m
+[0;32mI (1318) DISPLAY: Initializing LCD[0m
+[0;32mI (1498) spd2010: LCD panel create success, version: 2.0.0[0m
+[0;32mI (1648) DISPLAY: Probing touchscreen at I2C address 0x53[0m
+[0;32mI (1648) SPD2010: Touch panel create success, version: 2.1.0[0m
+[0;32mI (1648) DISPLAY: Touch initialized[0m
+[0;32mI (1648) DISPLAY: LCD and LVGL ready[0m
+[0;32mI (1658) APP: After display init | Internal: 183311 | Largest: 94208 | DMA: 175523 | PSRAM: 8380648[0m
+[0;32mI (1658) UI: Creating NEXUS smartwatch UI[0m
+[0;32mI (1938) UI: Nine screens created; password screen deferred[0m
+[0;32mI (1938) UI: QMI dashboard initialized[0m
+[0;32mI (1938) UI: BMP dashboard initialized[0m
+[0;32mI (1938) UI: MAX dashboard initialized[0m
+[0;32mI (1938) UI: Bluetooth dashboard initialized[0m
+[0;32mI (1948) UI: Wi-Fi dashboard initialized[0m
+[0;32mI (1948) UI: NEXUS UI initialized successfully[0m
+[0;32mI (1948) APP: After UI init | Internal: 134743 | Largest: 61440 | DMA: 126955 | PSRAM: 8380272[0m
+[0;32mI (1958) APP: GUI task started on Core 0[0m
+[0;32mI (1968) APP: GUI task created successfully[0m
+[0;32mI (2048) APP: After GUI task creation | Internal: 119439 | Largest: 45056 | DMA: 111651 | PSRAM: 8380648[0m
+[1;31mE (2068) lcd_panel.io.i2c: panel_io_i2c_tx_buffer(197): i2c transaction failed[0m
+[1;31mE (2068) SPD2010: write_tp_cpu_start_cmd(274): Tx failed[0m
+[1;31mE (2068) SPD2010: tp_read_data(467): Write cpu start cmd failed[0m
+[1;31mE (2068) SPD2010: read_data(161): read data failed[0m
+[0;32mI (2148) QMI8658: WHO_AM_I = 0x05[0m
+[0;32mI (2148) QMI8658: Accelerometer and gyroscope enabled[0m
+[0;32mI (2148) SENSOR_SERVICE: QMI8658: READY[0m
+[0;32mI (2148) BMP280: Searching for BMP280/BME280[0m
+[0;33mW (2148) BMP280: BMP280/BME280 not detected[0m
+[0;32mI (2148) SENSOR_SERVICE: BMP280: UNAVAILABLE[0m
+[1;31mE (2158) MAX_SENSOR: No sensor at address 0x57[0m
+[0;32mI (2158) SENSOR_SERVICE: MAX30102: UNAVAILABLE[0m
+[0;32mI (2168) SENSOR_SERVICE: Sensor task started[0m
+[0;32mI (2168) SENSOR_SERVICE: Sensor service initialized[0m
+[0;32mI (2168) APP: Sensor service initialized[0m
+[0;32mI (2178) APP: After sensor service | Internal: 112779 | Largest: 38912 | DMA: 104991 | PSRAM: 8380596[0m
+[0;32mI (2188) APP: Audio task started on Core 1[0m
+[0;32mI (2188) APP: After audio task | Internal: 108139 | Largest: 34816 | DMA: 100351 | PSRAM: 8380596[0m
+[0;32mI (2198) APP: Starting offline voice recognition[0m
+[0;32mI (2198) APP: Before voice recognition | Internal: 108139 | Largest: 34816 | DMA: 100351 | PSRAM: 8380596[0m
+[0;32mI (2208) VOICE_RECOGNITION: Before voice task creation | Internal: 108139 | Largest: 34816 | DMA: 100351 | PSRAM: 8380596[0m
+[0;32mI (2218) VOICE_RECOGNITION: Voice recognition task created successfully[0m
+[0;32mI (2218) VOICE_RECOGNITION: Voice recognition running on Core 1[0m
+[0;32mI (2228) APP: Voice recognition task created[0m
+[0;32mI (2238) VOICE_RECOGNITION: Voice task started | Internal: 99587 | Largest: 31744 | DMA: 91799 | PSRAM: 8380596[0m
+[0;32mI (2248) VOICE_RECOGNITION: Before microphone initialization | Internal: 99587 | Largest: 31744 | DMA: 91799 | PSRAM: 8380596[0m
+[0;32mI (2258) VOICE_RECOGNITION: Microphone enabled using existing DMA buffers[0m
+[0;32mI (2268) VOICE_RECOGNITION: Microphone initialized: 16000 Hz[0m
+[0;32mI (2268) VOICE_RECOGNITION: DMA descriptors: 4, frames: 256[0m
+[0;32mI (2278) VOICE_RECOGNITION: Persistent microphone DMA enabled[0m
+[0;32mI (2278) VOICE_RECOGNITION: After microphone initialization | Internal: 91111 | Largest: 31744 | DMA: 83323 | PSRAM: 8380084[0m
+[0;32mI (2288) VOICE_RECOGNITION: Before MultiNet initialization | Internal: 91111 | Largest: 31744 | DMA: 83323 | PSRAM: 8380084[0m
+[0;32mI (2308) MODEL_LOADER: The storage free size is 21760 KB[0m
+[0;32mI (2308) MODEL_LOADER: The partition size is 6144 KB[0m
+[0;32mI (2318) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (2318) VOICE_RECOGNITION: Selected model: mn7_en[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en
+Quantized MultiNet7 search method: 2, time out:6.0 s
+[0;32mI (3008) VOICE_RECOGNITION: MultiNet chunk size: 512[0m
+Build fst from commands.
+[0;32mI (3128) VOICE_RECOGNITION: 9 speech phrases registered successfully[0m
+[0;32mI (3128) MN_COMMAND: ---------------------SPEECH COMMANDS---------------------[0m
+[0;32mI (3128) MN_COMMAND: Command ID1, phrase ID0: start[0m
+[0;32mI (3128) MN_COMMAND: Command ID2, phrase ID1: open cue em eye[0m
+[0;32mI (3138) MN_COMMAND: Command ID2, phrase ID2: open motion[0m
+[0;32mI (3138) MN_COMMAND: Command ID3, phrase ID3: open max[0m
+[0;32mI (3148) MN_COMMAND: Command ID4, phrase ID4: open bee em pee[0m
+[0;32mI (3148) MN_COMMAND: Command ID5, phrase ID5: go back[0m
+[0;32mI (3158) MN_COMMAND: Command ID6, phrase ID6: open bluetooth[0m
+[0;32mI (3158) MN_COMMAND: Command ID6, phrase ID7: open bee el ee[0m
+[0;32mI (3168) MN_COMMAND: Command ID7, phrase ID8: open wi fi[0m
+[0;32mI (3168) MN_COMMAND: ---------------------------------------------------------[0m
+
+[0;32mI (3178) VOICE_RECOGNITION: Raw audio buffer in PSRAM: 4096 bytes[0m
+[0;32mI (3188) VOICE_RECOGNITION: MultiNet buffer in PSRAM: 1024 bytes[0m
+[0;32mI (3188) VOICE_RECOGNITION: After MultiNet initialization | Internal: 73735 | Largest: 25600 | DMA: 65947 | PSRAM: 5331752[0m
+[0;32mI (3198) VOICE_RECOGNITION: Microphone disabled; DMA buffers retained[0m
+[0;32mI (3208) VOICE_RECOGNITION: Microphone enabled using existing DMA buffers[0m
+[0;32mI (3218) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3218) VOICE_RECOGNITION: CONTINUOUS VOICE RECOGNITION READY[0m
+[0;32mI (3228) VOICE_RECOGNITION: Persistent microphone DMA active[0m
+[0;32mI (3228) VOICE_RECOGNITION: Microphone gain: 4[0m
+[0;32mI (3238) VOICE_RECOGNITION: Always listening mode enabled[0m
+[0;32mI (3238) VOICE_RECOGNITION: No wake word required[0m
+[0;32mI (3248) VOICE_RECOGNITION: Available commands:[0m
+[0;32mI (3248) VOICE_RECOGNITION: 1. Start[0m
+[0;32mI (3248) VOICE_RECOGNITION: 2. Open QMI / Open Motion[0m
+[0;32mI (3258) VOICE_RECOGNITION: 3. Open MAX[0m
+[0;32mI (3258) VOICE_RECOGNITION: 4. Open BMP[0m
+[0;32mI (3268) VOICE_RECOGNITION: 5. Go Back[0m
+[0;32mI (3268) VOICE_RECOGNITION: 6. Open Bluetooth / Open BLE[0m
+[0;32mI (3268) VOICE_RECOGNITION: 7. Open Wi-Fi[0m
+[0;32mI (3278) VOICE_RECOGNITION: ================================[0m
+[0;32mI (3278) VOICE_RECOGNITION: Voice recognition ready | Internal: 73735 | Largest: 25600 | DMA: 65947 | PSRAM: 5331752[0m
+[0;32mI (3288) VOICE_RECOGNITION: Microphone disabled; DMA buffers retained[0m
+[0;32mI (3298) VOICE_RECOGNITION: Microphone enabled using existing DMA buffers[0m
+[0;32mI (3428) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (3428) VOICE_RECOGNITION: Existing microphone DMA reused successfully[0m
+[0;32mI (3428) VOICE_RECOGNITION: After microphone resume | Internal: 73735 | Largest: 25600 | DMA: 65947 | PSRAM: 5331752[0m
+[0;32mI (5238) APP: After voice startup interval | Internal: 73735 | Largest: 25600 | DMA: 65947 | PSRAM: 5331768[0m
+[0;32mI (5238) APP: Initializing lightweight Wi-Fi service[0m
+[0;32mI (5238) WIFI_SERVICE: Before Wi-Fi service init | Internal: 73735 | Largest internal: 25600 | DMA: 65947 | PSRAM: 5331768[0m
+[0;32mI (5268) WIFI_SERVICE: Saved Wi-Fi credentials loaded[0m
+[0;32mI (5268) WIFI_SERVICE: Wi-Fi service running on Core 0[0m
+[0;32mI (5268) WIFI_SERVICE: Wi-Fi service initialized, default OFF[0m
+[0;32mI (5268) WIFI_SERVICE: Wi-Fi driver initialization deferred[0m
+[0;32mI (5278) WIFI_SERVICE: After Wi-Fi service init | Internal: 62083 | Largest internal: 25600 | DMA: 54295 | PSRAM: 5331252[0m
+[0;32mI (5288) APP: Wi-Fi service ready; radio OFF[0m
+[0;32mI (5288) APP: After Wi-Fi service | Internal: 62083 | Largest: 25600 | DMA: 54295 | PSRAM: 5331252[0m
+[0;32mI (5298) APP: Bluetooth default OFF[0m
+[0;32mI (5298) APP: BLE initialization deferred until ON request[0m
+[0;32mI (5308) APP: After deferred Bluetooth setup | Internal: 62083 | Largest: 25600 | DMA: 54295 | PSRAM: 5331252[0m
+[0;32mI (5318) APP: ========================================[0m
+[0;32mI (5318) APP: NEXUS Sensor Hub initialized[0m
+[0;32mI (5328) APP: GUI: READY[0m
+[0;32mI (5328) APP: Sensor service: READY[0m
+[0;32mI (5328) APP: Voice task: CREATED[0m
+[0;32mI (5338) APP: Bluetooth: OFF - initialization deferred[0m
+[0;32mI (5338) APP: Wi-Fi: READY - RADIO OFF[0m
+[0;32mI (5338) APP: GUI assigned to Core 0[0m
+[0;32mI (5348) APP: Audio assigned to Core 1[0m
+[0;32mI (5348) APP: Final startup memory | Internal: 62083 | Largest: 25600 | DMA: 54295 | PSRAM: 5331252[0m
+[0;32mI (5358) APP: ========================================[0m
+[0;32mI (5358) main_task: Returned from app_main()[0m
+[0;32mI (6218) APP: TOUCHSCREEN EVENT: 0[0m
+[0;32mI (6218) APP: State change: 0 -> 1[0m
+[0;32mI (6218) APP: Speaker active[0m
+[0;32mI (6218) SPEAKER_TEST: Speaker I2S enabled[0m
+[0;32mI (6218) SPEAKER_TEST: Playing voice: Started[0m
+[0;32mI (6228) SPEAKER_TEST: Samples: 9984, duration: 0.62 seconds[0m
+[0;32mI (6238) VOICE_RECOGNITION: Listening paused[0m
+[0;32mI (6238) VOICE_RECOGNITION: Microphone disabled; DMA buffers retained[0m
+[0;32mI (6238) VOICE_RECOGNITION: Paused with microphone DMA retained | Internal: 60143 | Largest: 25600 | DMA: 52355 | PSRAM: 5330556[0m
+[0;32mI (6908) APP: TOUCHSCREEN EVENT: 5[0m
+[0;32mI (6908) APP: State change: 1 -> 5[0m
+[0;32mI (6908) APP: Bluetooth screen opened[0m
+[0;32mI (6998) SPEAKER_TEST: Audio peak amplitude: 6973[0m
+[0;32mI (7408) SPEAKER_TEST: Voice playback completed: Started[0m
+[0;32mI (7648) APP: TOUCHSCREEN EVENT: 6[0m
+[0;32mI (7648) APP: Bluetooth requested: ON[0m
+[0;33mW (7648) APP: Cannot initialize BLE during speaker playback[0m
+[0;33mW (7648) APP: Bluetooth ON failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (7808) APP: Speaker finished[0m
+[0;32mI (7808) VOICE_RECOGNITION: Microphone enabled using existing DMA buffers[0m
+[0;32mI (7938) VOICE_RECOGNITION: Continuous listening resumed[0m
+[0;32mI (7938) VOICE_RECOGNITION: Existing microphone DMA reused successfully[0m
+[0;32mI (7938) VOICE_RECOGNITION: After microphone resume | Internal: 66387 | Largest: 25600 | DMA: 58599 | PSRAM: 5331108[0m
+[0;32mI (8418) APP: TOUCHSCREEN EVENT: 6[0m
+[0;32mI (8418) APP: Bluetooth requested: ON[0m
+[0;32mI (8418) APP: Before lazy BLE initialization | Internal: 65671 | Largest: 25600 | DMA: 57883 | PSRAM: 5331108[0m
+[0;32mI (8428) BLE_SERVICE: Initializing optimized BLE service[0m
+[0;32mI (8428) BLE_SERVICE: Before BLE initialization | Internal: 65671 | Largest: 25600 | DMA: 57883 | PSRAM: 5331108[0m
+[0;32mI (8438) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (8448) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (8448) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (8458) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (8458) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+[0;32mI (8508) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8508) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8508) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (8518) BLE_SERVICE: AX characteristic handle: 16[0m
+[0;32mI (8518) BLE_SERVICE: AY characteristic handle: 20[0m
+[0;32mI (8528) BLE_SERVICE: AZ characteristic handle: 24[0m
+[0;32mI (8528) BLE_SERVICE: GX characteristic handle: 28[0m
+[0;32mI (8528) BLE_SERVICE: GY characteristic handle: 32[0m
+[0;32mI (8538) BLE_SERVICE: GZ characteristic handle: 36[0m
+[0;32mI (8538) BLE_SERVICE: UART RX handle: 41, TX handle: 43[0m
+[0;32mI (8548) BLE_SERVICE: After NimBLE synchronization | Internal: 27007 | Largest: 15872 | DMA: 19219 | PSRAM: 5302552[0m
+[0;32mI (8558) BLE_SERVICE: After BLE initialization | Internal: 27007 | Largest: 15872 | DMA: 19219 | PSRAM: 5302548[0m
+[0;32mI (8568) BLE_SERVICE: ================================[0m
+[0;32mI (8568) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (8578) BLE_SERVICE: Device name: ESP32_SENSOR[0m
+[0;32mI (8578) BLE_SERVICE: Bluetooth default: OFF[0m
+[0;32mI (8588) BLE_SERVICE: Dedicated BLE data task removed[0m
+[0;32mI (8588) BLE_SERVICE: NimBLE event callout enabled[0m
+[0;32mI (8588) BLE_SERVICE: Sensor characteristics: 6[0m
+[0;32mI (8598) BLE_SERVICE: Notification interval: 1000 ms[0m
+[0;32mI (8598) BLE_SERVICE: ================================[0m
+[0;32mI (8608) APP: Bluetooth service initialized[0m
+[0;32mI (8608) APP: After lazy BLE initialization | Internal: 26979 | Largest: 15872 | DMA: 19191 | PSRAM: 5298320[0m
+[0;32mI (8618) BLE_SERVICE: Bluetooth requested: ON[0m
+[0;32mI (8648) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (8648) NimBLE: disc_mode=2[0m
+[0;32mI (8648) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (8658) NimBLE: [0m
+
+[0;32mI (8658) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (8978) APP: TOUCHSCREEN EVENT: 7[0m
+[0;32mI (8978) APP: Bluetooth requested: OFF[0m
+[0;32mI (8978) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8978) BLE_SERVICE: Advertising completed[0m
+[0;32mI (9008) BLE_SERVICE: After BLE shutdown | Internal: 65703 | Largest: 25600 | DMA: 57915 | PSRAM: 5325828[0m
+[0;32mI (9008) APP: BLE OFF; resources released | Internal: 65703 | Largest: 25600 | DMA: 57915 | PSRAM: 5325828[0m
+[0;32mI (9618) APP: TOUCHSCREEN EVENT: 6[0m
+[0;32mI (9618) APP: Bluetooth requested: ON[0m
+[0;32mI (9618) APP: Before lazy BLE initialization | Internal: 65411 | Largest: 25600 | DMA: 57623 | PSRAM: 5324780[0m
+[0;32mI (9628) BLE_SERVICE: Initializing optimized BLE service[0m
+[0;32mI (9628) BLE_SERVICE: Before BLE initialization | Internal: 65479 | Largest: 25600 | DMA: 57691 | PSRAM: 5331124[0m
+[0;32mI (9638) BLE_INIT: BT controller compile version [51d9dfd][0m
+[0;32mI (9648) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (9648) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (9658) BLE_INIT: Bluetooth MAC: 28:84:85:56:28:3a[0m
+[0;32mI (9668) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9668) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9668) BLE_SERVICE: NimBLE synchronized[0m
+[0;32mI (9678) BLE_SERVICE: AX characteristic handle: 16[0m
+[0;32mI (9678) BLE_SERVICE: AY characteristic handle: 20[0m
+[0;32mI (9688) BLE_SERVICE: AZ characteristic handle: 24[0m
+[0;32mI (9688) BLE_SERVICE: GX characteristic handle: 28[0m
+[0;32mI (9698) BLE_SERVICE: GY characteristic handle: 32[0m
+[0;32mI (9698) BLE_SERVICE: GZ characteristic handle: 36[0m
+[0;32mI (9698) BLE_SERVICE: UART RX handle: 41, TX handle: 43[0m
+[0;32mI (9708) BLE_SERVICE: After NimBLE synchronization | Internal: 26983 | Largest: 15872 | DMA: 19195 | PSRAM: 5302544[0m
+[0;32mI (9718) BLE_SERVICE: After BLE initialization | Internal: 26983 | Largest: 15872 | DMA: 19195 | PSRAM: 5302552[0m
+[0;32mI (9728) BLE_SERVICE: ================================[0m
+[0;32mI (9728) BLE_SERVICE: BLE SERVICE INITIALIZED[0m
+[0;32mI (9738) BLE_SERVICE: Device name: ESP32_SENSOR[0m
+[0;32mI (9738) BLE_SERVICE: Bluetooth default: OFF[0m
+[0;32mI (9748) BLE_SERVICE: Dedicated BLE data task removed[0m
+[0;32mI (9748) BLE_SERVICE: NimBLE event callout enabled[0m
+[0;32mI (9758) BLE_SERVICE: Sensor characteristics: 6[0m
+[0;32mI (9758) BLE_SERVICE: Notification interval: 1000 ms[0m
+[0;32mI (9758) BLE_SERVICE: ================================[0m
+[0;32mI (9768) APP: Bluetooth service initialized[0m
+[0;32mI (9768) APP: After lazy BLE initialization | Internal: 26983 | Largest: 15872 | DMA: 19195 | PSRAM: 5302552[0m
+[0;32mI (9778) BLE_SERVICE: Bluetooth requested: ON[0m
+[0;32mI (9808) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (9808) NimBLE: disc_mode=2[0m
+[0;32mI (9808) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (9818) NimBLE: [0m
+
+[0;32mI (9818) BLE_SERVICE: Advertising as ESP32_SENSOR[0m
+[0;32mI (12938) VOICE_RECOGNITION: Listening | Rate: 15972 Hz | Average: 366 | Peak: 3064 | Clipped: 0[0m
+[0;32mI (12938) VOICE_RECOGNITION: MultiNet processing: avg 13.80 ms, max 31.60 ms, frame 32.00 ms[0m
+[0;32mI (12948) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (15898) BLE_SERVICE: Mobile connected[0m
+[0;32mI (15898) BLE_SERVICE: Connection handle: 1[0m
+[0;32mI (17968) VOICE_RECOGNITION: Listening | Rate: 16000 Hz | Average: 292 | Peak: 5416 | Clipped: 0[0m
+[0;32mI (17968) VOICE_RECOGNITION: MultiNet processing: avg 13.43 ms, max 23.96 ms, frame 32.00 ms[0m
+[0;32mI (17968) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (22358) BLE_SERVICE: BLE TX notifications: ENABLED[0m
+[0;32mI (22968) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 259 | Peak: 2672 | Clipped: 0[0m
+[0;32mI (22968) VOICE_RECOGNITION: MultiNet processing: avg 13.30 ms, max 23.13 ms, frame 32.00 ms[0m
+[0;32mI (22978) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (27988) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 248 | Peak: 2964 | Clipped: 0[0m
+[0;32mI (27988) VOICE_RECOGNITION: MultiNet processing: avg 13.24 ms, max 23.57 ms, frame 32.00 ms[0m
+[0;32mI (27998) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (32998) VOICE_RECOGNITION: Listening | Rate: 16055 Hz | Average: 262 | Peak: 3000 | Clipped: 0[0m
+[0;32mI (32998) VOICE_RECOGNITION: MultiNet processing: avg 13.84 ms, max 23.53 ms, frame 32.00 ms[0m
+[0;32mI (33008) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (38028) VOICE_RECOGNITION: Listening | Rate: 15987 Hz | Average: 242 | Peak: 3544 | Clipped: 0[0m
+[0;32mI (38028) VOICE_RECOGNITION: MultiNet processing: avg 13.34 ms, max 23.01 ms, frame 32.00 ms[0m
+[0;32mI (38038) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (43048) VOICE_RECOGNITION: Listening | Rate: 16001 Hz | Average: 338 | Peak: 3956 | Clipped: 0[0m
+[0;32mI (43048) VOICE_RECOGNITION: MultiNet processing: avg 13.33 ms, max 23.45 ms, frame 32.00 ms[0m
+[0;32mI (43058) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (48078) VOICE_RECOGNITION: Listening | Rate: 15984 Hz | Average: 281 | Peak: 3328 | Clipped: 0[0m
+[0;32mI (48078) VOICE_RECOGNITION: MultiNet processing: avg 13.34 ms, max 23.47 ms, frame 32.00 ms[0m
+[0;32mI (48088) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (53098) VOICE_RECOGNITION: Listening | Rate: 16012 Hz | Average: 370 | Peak: 3692 | Clipped: 0[0m
+[0;32mI (53098) VOICE_RECOGNITION: MultiNet processing: avg 13.25 ms, max 22.93 ms, frame 32.00 ms[0m
+[0;32mI (53108) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (58138) VOICE_RECOGNITION: Listening | Rate: 15962 Hz | Average: 345 | Peak: 4076 | Clipped: 0[0m
+[0;32mI (58138) VOICE_RECOGNITION: MultiNet processing: avg 13.91 ms, max 23.21 ms, frame 32.00 ms[0m
+[0;32mI (58138) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (63158) VOICE_RECOGNITION: Listening | Rate: 16016 Hz | Average: 309 | Peak: 3824 | Clipped: 0[0m
+[0;32mI (63158) VOICE_RECOGNITION: MultiNet processing: avg 13.24 ms, max 23.43 ms, frame 32.00 ms[0m
+[0;32mI (63158) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (68178) VOICE_RECOGNITION: Listening | Rate: 15997 Hz | Average: 400 | Peak: 4696 | Clipped: 0[0m
+[0;32mI (68178) VOICE_RECOGNITION: MultiNet processing: avg 13.28 ms, max 23.53 ms, frame 32.00 ms[0m
+[0;32mI (68188) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m
+[0;32mI (69258) BLE_SERVICE: BLE RX: 16 bytes[0m
+[0;32mI (69258) BLE_SERVICE: 00 10 20 30 40 50 60 70 80 90 0a 0b 0c 0d 0e 0f[0m
+[0;32mI (69328) NimBLE: GATT procedure initiated: notify; [0m
+[0;32mI (69328) NimBLE: att_handle=43[0m
+
+[0;32mI (69328) BLE_SERVICE: BLE TX: 16 bytes notification queued[0m
+[0;32mI (73188) VOICE_RECOGNITION: Listening | Rate: 16042 Hz | Average: 238 | Peak: 1748 | Clipped: 0[0m
+[0;32mI (73188) VOICE_RECOGNITION: MultiNet processing: avg 13.24 ms, max 23.53 ms, frame 32.00 ms[0m
+[0;32mI (73198) VOICE_RECOGNITION: Voice task stack remaining: 5288[0m

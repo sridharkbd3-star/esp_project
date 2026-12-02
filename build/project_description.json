@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "my_first_esp32",
-    "project_version":    "db70d0e-dirty",
+    "project_version":    "61e4ad6-dirty",
     "project_path":       "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32",
     "idf_path":           "C:/esp/v5.5.6/esp-idf",
     "build_dir":          "C:/Users/Sridhar S/OneDrive/Desktop/my_first_esp32/build",
